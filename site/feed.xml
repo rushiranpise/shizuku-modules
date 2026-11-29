@@ -3,14 +3,84 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-11-28T10:59:01.197Z</updated>
+  <updated>2026-11-29T11:06:41.600Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>The412Banner/BatteryLog</title>
+      <link href="https://github.com/The412Banner/BatteryLog"/>
+      <id>https://github.com/The412Banner/BatteryLog</id>
+      <updated>2026-11-25T21:55:43.000Z</updated>
+      <summary>Android battery logger with interactive charts, battery health, per-app monitoring (root or Shizuku) and a game HUD overlay.</summary>
+    </entry>
+    <entry>
+      <title>shreyagarwal72/Spectra</title>
+      <link href="https://github.com/shreyagarwal72/Spectra"/>
+      <id>https://github.com/shreyagarwal72/Spectra</id>
+      <updated>2026-11-29T06:46:44.000Z</updated>
+      <summary>Spectra — Material 3 Expressive Android Tweak &amp; Utility Suite</summary>
+    </entry>
+    <entry>
+      <title>Coldwind1019/DS-HET</title>
+      <link href="https://github.com/Coldwind1019/DS-HET"/>
+      <id>https://github.com/Coldwind1019/DS-HET</id>
+      <updated>2026-11-28T15:49:40.000Z</updated>
+      <summary>DS-HET：把一台 Android 手机变成完整 AI 终端。本地跑 proot Ubuntu + Node 24 + DeepSeek Harness，AI 直接看屏/听声/操作；含会话分享三档、OTG ADB、插件系统。</summary>
+    </entry>
+    <entry>
+      <title>Jacklove331-source/OnmyojiAutoScript-Android</title>
+      <link href="https://github.com/Jacklove331-source/OnmyojiAutoScript-Android"/>
+      <id>https://github.com/Jacklove331-source/OnmyojiAutoScript-Android</id>
+      <updated>2026-11-29T01:02:02.000Z</updated>
+      <summary>OnmyojiAutoScript-安卓端 · 阴阳师自动化脚本安卓免 Root Shizuku 后台虚拟屏独立托管版（OASX Mobile）</summary>
+    </entry>
+    <entry>
+      <title>mojtaba-arvin/android-sim-call-recorder</title>
+      <link href="https://github.com/mojtaba-arvin/android-sim-call-recorder"/>
+      <id>https://github.com/mojtaba-arvin/android-sim-call-recorder</id>
+      <updated>2026-11-28T10:27:11.000Z</updated>
+      <summary>An open-source native Android SIM call recording project with a modular Kotlin SDK, Shizuku-based privileged capture, consent-gated automatic recording, multi-SIM diagnostics, and local audio management.</summary>
+    </entry>
+    <entry>
+      <title>ksrujankanth/LongLapse</title>
+      <link href="https://github.com/ksrujankanth/LongLapse"/>
+      <id>https://github.com/ksrujankanth/LongLapse</id>
+      <updated>2026-11-27T14:50:49.000Z</updated>
+      <summary>Android app for very long timelapses. Turns phone on for one frame, sleeps between shots, and keeps an old dedicated phone capturing for days, months, or even a year.</summary>
+    </entry>
+    <entry>
+      <title>R-Dilipkumar/shizuku-app-control</title>
+      <link href="https://github.com/R-Dilipkumar/shizuku-app-control"/>
+      <id>https://github.com/R-Dilipkumar/shizuku-app-control</id>
+      <updated>2026-11-29T03:19:54.000Z</updated>
+      <summary>See which app is using your Android phone's RAM, close paused apps, keep self-restarting apps closed, and free RAM while gaming. Uses Shizuku, no root.</summary>
+    </entry>
+    <entry>
+      <title>Val-ix/clean-phone</title>
+      <link href="https://github.com/Val-ix/clean-phone"/>
+      <id>https://github.com/Val-ix/clean-phone</id>
+      <updated>2026-11-28T05:48:36.000Z</updated>
+      <summary>Free up space and stop background apps on Android, with no ads, no fake boosts and no internet permission. One-tap clean with Shizuku.</summary>
+    </entry>
+    <entry>
+      <title>BruhMeh/pocket-nuts</title>
+      <link href="https://github.com/BruhMeh/pocket-nuts"/>
+      <id>https://github.com/BruhMeh/pocket-nuts</id>
+      <updated>2026-11-29T01:15:14.000Z</updated>
+      <summary>Pocket Nuts (Native Utility &amp; Tuning Suite): debloat and tuning for AYANEO and Konkr Android handhelds. Unofficial.</summary>
+    </entry>
+    <entry>
+      <title>Dimlos-jp/WifiConnect</title>
+      <link href="https://github.com/Dimlos-jp/WifiConnect"/>
+      <id>https://github.com/Dimlos-jp/WifiConnect</id>
+      <updated>2026-11-28T11:51:39.000Z</updated>
+      <summary>Android app that connects to a saved Wi-Fi network via Shizuku without a password, triggered by broadcast Intents (MacroDroid / Tasker).</summary>
+    </entry>
     <entry>
       <title>kpgc10kai/Shark-en</title>
       <link href="https://github.com/kpgc10kai/Shark-en"/>
       <id>https://github.com/kpgc10kai/Shark-en</id>
-      <updated>2026-11-28T10:29:11.000Z</updated>
+      <updated>2026-11-29T10:29:18.000Z</updated>
       <summary>Shark-en — English fork of Yunnijian/Shark, with OnePlus 12 6.1 support</summary>
     </entry>
     <entry>
@@ -28,20 +98,6 @@
       <summary>ColorOS (CN) FCM push guardian — Shizuku/Shevery ADB module, shell-only, no root.</summary>
     </entry>
     <entry>
-      <title>Breezecaresses/AstralParty-XingShu-Android</title>
-      <link href="https://github.com/Breezecaresses/AstralParty-XingShu-Android"/>
-      <id>https://github.com/Breezecaresses/AstralParty-XingShu-Android</id>
-      <updated>2026-11-27T07:39:14.000Z</updated>
-      <summary>AstralParty-XingShu Android (星枢手机版) — 《吉星派对》安卓端 Compose 纯启动器、工坊角色表情回应、自定义主页背景与 16 项官方功能模块</summary>
-    </entry>
-    <entry>
-      <title>hunterklewan/MicMask-Pro-TH</title>
-      <link href="https://github.com/hunterklewan/MicMask-Pro-TH"/>
-      <id>https://github.com/hunterklewan/MicMask-Pro-TH</id>
-      <updated>2026-11-27T23:19:02.000Z</updated>
-      <summary>MicMask fork with per-voice settings, Thai UI and improved floating panel. Based on Taocrypt/MicMask latest main.</summary>
-    </entry>
-    <entry>
       <title>Picazsoo/airplay-cast-bridge</title>
       <link href="https://github.com/Picazsoo/airplay-cast-bridge"/>
       <id>https://github.com/Picazsoo/airplay-cast-bridge</id>
@@ -49,11 +105,25 @@
       <summary>AirPlay to Chromecast speakers from an Android TV / Google TV box, no root. Runs AirConnect's aircast as an app.</summary>
     </entry>
     <entry>
+      <title>Breezecaresses/AstralParty-XingShu-Android</title>
+      <link href="https://github.com/Breezecaresses/AstralParty-XingShu-Android"/>
+      <id>https://github.com/Breezecaresses/AstralParty-XingShu-Android</id>
+      <updated>2026-11-28T18:38:51.000Z</updated>
+      <summary>AstralParty-XingShu Android (星枢手机版) — 《吉星派对》安卓端 Compose 纯启动器、工坊角色表情回应、自定义主页背景与 16 项官方功能模块</summary>
+    </entry>
+    <entry>
       <title>fleurdeur/Vanta</title>
       <link href="https://github.com/fleurdeur/Vanta"/>
       <id>https://github.com/fleurdeur/Vanta</id>
       <updated>2026-11-28T07:56:29.000Z</updated>
       <summary>A free, black-and-white Android tuning console. 322 snapshot-backed tweaks, Shizuku-powered, no root, no ads, no telemetry.</summary>
+    </entry>
+    <entry>
+      <title>hunterklewan/MicMask-Pro-TH</title>
+      <link href="https://github.com/hunterklewan/MicMask-Pro-TH"/>
+      <id>https://github.com/hunterklewan/MicMask-Pro-TH</id>
+      <updated>2026-11-28T15:18:05.000Z</updated>
+      <summary>MicMask fork with per-voice settings, Thai UI and improved floating panel. Based on Taocrypt/MicMask latest main.</summary>
     </entry>
     <entry>
       <title>SyHugh7/dual-audio-zh</title>
@@ -66,21 +136,21 @@
       <title>LSPosed/LSPrivilege</title>
       <link href="https://github.com/LSPosed/LSPrivilege"/>
       <id>https://github.com/LSPosed/LSPrivilege</id>
-      <updated>2026-11-27T00:57:50.000Z</updated>
+      <updated>2026-11-29T01:25:33.000Z</updated>
       <summary></summary>
     </entry>
     <entry>
       <title>bkaganovich-stack/pixel-ims-x</title>
       <link href="https://github.com/bkaganovich-stack/pixel-ims-x"/>
       <id>https://github.com/bkaganovich-stack/pixel-ims-x</id>
-      <updated>2026-11-28T07:09:58.000Z</updated>
+      <updated>2026-11-28T21:22:59.000Z</updated>
       <summary>Pixel IMS fork: auto-apply carrier config on reboot + export/import settings (no root, Shizuku/Wireless ADB)</summary>
     </entry>
     <entry>
       <title>10268697/GKD-XAP</title>
       <link href="https://github.com/10268697/GKD-XAP"/>
       <id>https://github.com/10268697/GKD-XAP</id>
-      <updated>2026-11-28T06:52:33.000Z</updated>
+      <updated>2026-11-29T08:09:16.000Z</updated>
       <summary>GKD-XAP 融合版：来自上游GKD-XA，界面全面适配 MIUIX 的 GKD-X与GKD-Plus的AI规则生成 App 开屏与弹窗广告，修复应用列表闪退BUG（Android / Kotlin Compose）</summary>
     </entry>
     <entry>
@@ -145,75 +215,5 @@
       <id>https://github.com/lizx-lzx/AppDodge</id>
       <updated>2026-11-27T08:05:37.000Z</updated>
       <summary>反人性软件 (AppDodge) — Open-source, offline-first Android app blocker. Keep your stock launcher; break phone habits with 12 mindful friction effects, random probability &amp; 24h anti-relapse cooldown.</summary>
-    </entry>
-    <entry>
-      <title>moseszz007/Chisto</title>
-      <link href="https://github.com/moseszz007/Chisto"/>
-      <id>https://github.com/moseszz007/Chisto</id>
-      <updated>2026-11-27T17:23:52.000Z</updated>
-      <summary>Chisto — лёгкий менеджер и деблоатер приложений для Android и Android TV. Отключайте и удаляйте системные приложения через Shizuku, root или ADB, без компьютера.</summary>
-    </entry>
-    <entry>
-      <title>PAuPt6490/PtFastRimeManager</title>
-      <link href="https://github.com/PAuPt6490/PtFastRimeManager"/>
-      <id>https://github.com/PAuPt6490/PtFastRimeManager</id>
-      <updated>2026-11-28T07:34:35.000Z</updated>
-      <summary>安卓Rime方案管理器</summary>
-    </entry>
-    <entry>
-      <title>MeloX-Third/MeloX-Android</title>
-      <link href="https://github.com/MeloX-Third/MeloX-Android"/>
-      <id>https://github.com/MeloX-Third/MeloX-Android</id>
-      <updated>2026-11-27T19:20:51.000Z</updated>
-      <summary>A third-party music client based on MeloX, styled after Apple Music and featuring unique functions.</summary>
-    </entry>
-    <entry>
-      <title>SysAdminDoc/RuleDeck</title>
-      <link href="https://github.com/SysAdminDoc/RuleDeck"/>
-      <id>https://github.com/SysAdminDoc/RuleDeck</id>
-      <updated>2026-11-26T20:40:57.000Z</updated>
-      <summary>Local-first, open-source Android automation with readable rules, honest permission gates, and no account or cloud runtime.</summary>
-    </entry>
-    <entry>
-      <title>kpgc10kai/Shark</title>
-      <link href="https://github.com/kpgc10kai/Shark"/>
-      <id>https://github.com/kpgc10kai/Shark</id>
-      <updated>2026-11-27T10:33:11.000Z</updated>
-      <summary>private mirror</summary>
-    </entry>
-    <entry>
-      <title>Vedjamkar/flipex</title>
-      <link href="https://github.com/Vedjamkar/flipex"/>
-      <id>https://github.com/Vedjamkar/flipex</id>
-      <updated>2026-11-22T16:50:21.000Z</updated>
-      <summary>Samsung DeX on the Galaxy Z Flip — no root. Real DeX desktop on any monitor, cover-screen trackpad, via Shizuku.</summary>
-    </entry>
-    <entry>
-      <title>Killersparrow1/clash-Trackers</title>
-      <link href="https://github.com/Killersparrow1/clash-Trackers"/>
-      <id>https://github.com/Killersparrow1/clash-Trackers</id>
-      <updated>2026-11-28T04:25:19.000Z</updated>
-      <summary>Android app and home-screen widget for Clash of Clans that tracks your Home Village and Builder Base upgrade timers, potions, and events, with multiple account support.</summary>
-    </entry>
-    <entry>
-      <title>FoxSoftware-code/BatteryWatch</title>
-      <link href="https://github.com/FoxSoftware-code/BatteryWatch"/>
-      <id>https://github.com/FoxSoftware-code/BatteryWatch</id>
-      <updated>2026-11-25T22:35:16.000Z</updated>
-      <summary>Android app that shows what drains your battery (batterystats diagnosis, charging monitor, reversible fixes). No internet permission.</summary>
-    </entry>
-    <entry>
-      <title>HamzaShaikhAI/android-ai-optimizer</title>
-      <link href="https://github.com/HamzaShaikhAI/android-ai-optimizer"/>
-      <id>https://github.com/HamzaShaikhAI/android-ai-optimizer</id>
-      <updated>2026-11-25T18:34:37.000Z</updated>
-      <summary>Zero-dependency Python 3.10+ MCP server &amp; 5-stage ADB/Shizuku optimizer for Google Antigravity. Safely audit, debloat (UAD-NG), and speed up non-rooted Android phones with 1-click rollback.</summary>
-    </entry>
-    <entry>
-      <title>Jacklove331-source/OnmyojiAutoScript-All</title>
-      <link href="https://github.com/Jacklove331-source/OnmyojiAutoScript-All"/>
-      <id>https://github.com/Jacklove331-source/OnmyojiAutoScript-All</id>
-      <updated>2026-11-27T10:57:21.000Z</updated>
-      <summary>阴阳师自动化脚本 · 电脑端 (desktop) + 安卓免 Root Shizuku 后台虚拟屏版 (mobile) 一体公开库</summary>
     </entry>
 </feed>
