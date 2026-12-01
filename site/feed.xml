@@ -3,14 +3,49 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-11-30T12:28:44.154Z</updated>
+  <updated>2026-12-01T20:01:12.584Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>heikeyangle-code/pi-android</title>
+      <link href="https://github.com/heikeyangle-code/pi-android"/>
+      <id>https://github.com/heikeyangle-code/pi-android</id>
+      <updated>2026-12-01T10:37:31.000Z</updated>
+      <summary>Android AI agent built on Pi SDK 1.7 — offline chat, Linux coding, native Media3 hardware video, AGSL GPU shaders, GPU WebView &amp; Shizuku | 手机上的 AI Agent：离线阅读、本地 Linux 编码与芯片级硬件视频/GPU 创作引擎</summary>
+    </entry>
+    <entry>
+      <title>Merrrrrrrrr/NcmDump-for-Android</title>
+      <link href="https://github.com/Merrrrrrrrr/NcmDump-for-Android"/>
+      <id>https://github.com/Merrrrrrrrr/NcmDump-for-Android</id>
+      <updated>2026-06-23T04:01:37.000Z</updated>
+      <summary>Android 端 NCM 解密工具(Shizuku + SAF):将网易云 .ncm 本地转为 MP3/FLAC</summary>
+    </entry>
+    <entry>
+      <title>system32crowdstrikewin11/PerfCat-releases</title>
+      <link href="https://github.com/system32crowdstrikewin11/PerfCat-releases"/>
+      <id>https://github.com/system32crowdstrikewin11/PerfCat-releases</id>
+      <updated>2026-12-01T16:04:44.000Z</updated>
+      <summary>A performance monitoring and tuning tool suite for Android that works with Basic, Wireless ADB, Shizuku, and Root across most devices, with extra hardware features for supported chipsets.</summary>
+    </entry>
+    <entry>
+      <title>liu14goal14-ux/XingTiao</title>
+      <link href="https://github.com/liu14goal14-ux/XingTiao"/>
+      <id>https://github.com/liu14goal14-ux/XingTiao</id>
+      <updated>2026-12-01T12:51:53.000Z</updated>
+      <summary>面向国行三星One UI 7及以上的免Root调校工具，调整隐藏设置、管理应用后台、停用预装和广告组件，每项修改都可以撤回</summary>
+    </entry>
+    <entry>
+      <title>shblock1680/peace-quality-assistant</title>
+      <link href="https://github.com/shblock1680/peace-quality-assistant"/>
+      <id>https://github.com/shblock1680/peace-quality-assistant</id>
+      <updated>2026-12-01T13:46:56.000Z</updated>
+      <summary>Peace画质助手 / PUBG 画质助手：基于 Shizuku 的安卓免 root 游戏画质与帧率解锁工具，内置 AI 助手、浏览器和下载管理。</summary>
+    </entry>
     <entry>
       <title>BugeStudioTeam/Buge-Files</title>
       <link href="https://github.com/BugeStudioTeam/Buge-Files"/>
       <id>https://github.com/BugeStudioTeam/Buge-Files</id>
-      <updated>2026-11-29T17:16:35.000Z</updated>
+      <updated>2026-12-01T14:52:23.000Z</updated>
       <summary>Buge Files is a modern Android file manager built with Material Design 3 Expressive.</summary>
     </entry>
     <entry>
@@ -56,6 +91,20 @@
       <summary>Power and performance profile manager using Shizuku for battery saver, fixed performance mode, refresh rate, animation scales, cached-app freezer, and per-app game/standby controls.</summary>
     </entry>
     <entry>
+      <title>Ziadzero0/SeparateAppSound</title>
+      <link href="https://github.com/Ziadzero0/SeparateAppSound"/>
+      <id>https://github.com/Ziadzero0/SeparateAppSound</id>
+      <updated>2026-11-29T22:19:58.000Z</updated>
+      <summary>Separate selected app audio to Bluetooth, AUX, or USB on Android 12+ powered by Shizuku</summary>
+    </entry>
+    <entry>
+      <title>YaKtoTo/LLDroid</title>
+      <link href="https://github.com/YaKtoTo/LLDroid"/>
+      <id>https://github.com/YaKtoTo/LLDroid</id>
+      <updated>2026-12-01T16:27:11.000Z</updated>
+      <summary>Autonomous AI agent for Android: Accessibility API, Kotlin/Compose UI, Python core, and a secure WSS connector for external agents</summary>
+    </entry>
+    <entry>
       <title>KIDA-Nya/android-theme-tool</title>
       <link href="https://github.com/KIDA-Nya/android-theme-tool"/>
       <id>https://github.com/KIDA-Nya/android-theme-tool</id>
@@ -63,25 +112,11 @@
       <summary>把 .theme/.mtz/.hwt/.itz 主题包真正装进手机：ColorOS 直接投递，MIUI/华为/荣耀/vivo 交给商店导入；含混搭、快照、体检</summary>
     </entry>
     <entry>
-      <title>YaKtoTo/LLDroid</title>
-      <link href="https://github.com/YaKtoTo/LLDroid"/>
-      <id>https://github.com/YaKtoTo/LLDroid</id>
-      <updated>2026-11-30T06:20:00.000Z</updated>
-      <summary>ИИ-агент для Android: Accessibility API, Kotlin/Compose и Python-ядро для ПК</summary>
-    </entry>
-    <entry>
       <title>yonukitube/YonoDuck</title>
       <link href="https://github.com/yonukitube/YonoDuck"/>
       <id>https://github.com/yonukitube/YonoDuck</id>
       <updated>2026-11-23T11:17:43.000Z</updated>
       <summary>An interactive floating Android pet with Shizuku-powered touch interaction.</summary>
-    </entry>
-    <entry>
-      <title>Ziadzero0/SeparateAppSound</title>
-      <link href="https://github.com/Ziadzero0/SeparateAppSound"/>
-      <id>https://github.com/Ziadzero0/SeparateAppSound</id>
-      <updated>2026-11-29T22:19:58.000Z</updated>
-      <summary>Separate selected app audio to Bluetooth, AUX, or USB on Android 12+ powered by Shizuku</summary>
     </entry>
     <entry>
       <title>idhdhdj6454/leimumiunlock</title>
@@ -108,7 +143,7 @@
       <title>shreyagarwal72/Spectra</title>
       <link href="https://github.com/shreyagarwal72/Spectra"/>
       <id>https://github.com/shreyagarwal72/Spectra</id>
-      <updated>2026-11-30T09:53:08.000Z</updated>
+      <updated>2026-12-01T15:32:32.000Z</updated>
       <summary>Spectra — Material 3 Expressive Android Tweak &amp; Utility Suite</summary>
     </entry>
     <entry>
@@ -122,28 +157,28 @@
       <title>BruhMeh/pocket-nuts</title>
       <link href="https://github.com/BruhMeh/pocket-nuts"/>
       <id>https://github.com/BruhMeh/pocket-nuts</id>
-      <updated>2026-11-30T10:37:22.000Z</updated>
+      <updated>2026-12-01T04:16:00.000Z</updated>
       <summary>Pocket Nuts (Native Utility &amp; Tuning Suite): debloat and tuning for AYANEO and Konkr Android handhelds. Unofficial.</summary>
     </entry>
     <entry>
       <title>Coldwind1019/DS-HET</title>
       <link href="https://github.com/Coldwind1019/DS-HET"/>
       <id>https://github.com/Coldwind1019/DS-HET</id>
-      <updated>2026-11-28T15:49:40.000Z</updated>
+      <updated>2026-11-30T17:31:29.000Z</updated>
       <summary>DS-HET：把一台 Android 手机变成完整 AI 终端。本地跑 proot Ubuntu + Node 24 + DeepSeek Harness，AI 直接看屏/听声/操作；含会话分享三档、OTG ADB、插件系统。</summary>
     </entry>
     <entry>
       <title>Jacklove331-source/OnmyojiAutoScript-Android</title>
       <link href="https://github.com/Jacklove331-source/OnmyojiAutoScript-Android"/>
       <id>https://github.com/Jacklove331-source/OnmyojiAutoScript-Android</id>
-      <updated>2026-11-29T01:02:02.000Z</updated>
+      <updated>2026-12-01T12:49:07.000Z</updated>
       <summary>OnmyojiAutoScript-安卓端 · 阴阳师自动化脚本安卓免 Root Shizuku 后台虚拟屏独立托管版（OASX Mobile）</summary>
     </entry>
     <entry>
       <title>mojtaba-arvin/android-sim-call-recorder</title>
       <link href="https://github.com/mojtaba-arvin/android-sim-call-recorder"/>
       <id>https://github.com/mojtaba-arvin/android-sim-call-recorder</id>
-      <updated>2026-11-30T11:46:30.000Z</updated>
+      <updated>2026-12-01T19:50:58.000Z</updated>
       <summary>An open-source native Android SIM call recording project with a modular Kotlin SDK, Shizuku-based privileged capture, consent-gated automatic recording, multi-SIM diagnostics, and local audio management.</summary>
     </entry>
     <entry>
@@ -178,42 +213,7 @@
       <title>kpgc10kai/Shark-en</title>
       <link href="https://github.com/kpgc10kai/Shark-en"/>
       <id>https://github.com/kpgc10kai/Shark-en</id>
-      <updated>2026-11-30T12:06:34.000Z</updated>
+      <updated>2026-12-01T15:42:39.000Z</updated>
       <summary>Shark-en — English fork of Yunnijian/Shark, with OnePlus 12 6.1 support</summary>
-    </entry>
-    <entry>
-      <title>Subtle-profound/ExtractKit</title>
-      <link href="https://github.com/Subtle-profound/ExtractKit"/>
-      <id>https://github.com/Subtle-profound/ExtractKit</id>
-      <updated>2026-11-12T15:29:07.000Z</updated>
-      <summary>Honor 内核标定 + CVE-2026-98260 提权链（Shizuku + KernelSU late-load），内置 74 条内核 profile</summary>
-    </entry>
-    <entry>
-      <title>kabukabu-a11y/coloros-fcm</title>
-      <link href="https://github.com/kabukabu-a11y/coloros-fcm"/>
-      <id>https://github.com/kabukabu-a11y/coloros-fcm</id>
-      <updated>2026-11-27T10:57:57.000Z</updated>
-      <summary>ColorOS (CN) FCM push guardian — Shizuku/Shevery ADB module, shell-only, no root.</summary>
-    </entry>
-    <entry>
-      <title>Picazsoo/airplay-cast-bridge</title>
-      <link href="https://github.com/Picazsoo/airplay-cast-bridge"/>
-      <id>https://github.com/Picazsoo/airplay-cast-bridge</id>
-      <updated>2026-11-29T15:39:34.000Z</updated>
-      <summary>AirPlay to Chromecast speakers from an Android TV / Google TV box, no root. Runs AirConnect's aircast as an app.</summary>
-    </entry>
-    <entry>
-      <title>Breezecaresses/AstralParty-XingShu-Android</title>
-      <link href="https://github.com/Breezecaresses/AstralParty-XingShu-Android"/>
-      <id>https://github.com/Breezecaresses/AstralParty-XingShu-Android</id>
-      <updated>2026-11-28T18:38:51.000Z</updated>
-      <summary>AstralParty-XingShu Android (星枢手机版) — 《吉星派对》安卓端 Compose 纯启动器、工坊角色表情回应、自定义主页背景与 16 项官方功能模块</summary>
-    </entry>
-    <entry>
-      <title>fleurdeur/Vanta</title>
-      <link href="https://github.com/fleurdeur/Vanta"/>
-      <id>https://github.com/fleurdeur/Vanta</id>
-      <updated>2026-11-28T07:56:29.000Z</updated>
-      <summary>A free, black-and-white Android tuning console. 322 snapshot-backed tweaks, Shizuku-powered, no root, no ads, no telemetry.</summary>
     </entry>
 </feed>
