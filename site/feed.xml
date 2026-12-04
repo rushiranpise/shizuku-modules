@@ -3,14 +3,91 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-03T01:10:11.629Z</updated>
+  <updated>2026-12-04T03:39:10.763Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>luqijun9/AccessibilityManager</title>
+      <link href="https://github.com/luqijun9/AccessibilityManager"/>
+      <id>https://github.com/luqijun9/AccessibilityManager</id>
+      <updated>2026-12-03T14:28:39.000Z</updated>
+      <summary>在原项目基础上新增崩溃检测功能以及UI美化。本APP可以彻底取代系统设置里的无障碍设置页面。仅需要授权本APP写入安全设置即可使用。支持无障碍保活，不耗电不主动唤醒，且保活速度极快。This app replaces system Accessibility Settings with secure settings access, offering fast low-power persistent service &amp; new crash detection.</summary>
+    </entry>
+    <entry>
+      <title>IQ200Y/Appndroid-Store</title>
+      <link href="https://github.com/IQ200Y/Appndroid-Store"/>
+      <id>https://github.com/IQ200Y/Appndroid-Store</id>
+      <updated>2026-12-03T20:52:17.000Z</updated>
+      <summary>An open-source, iOS-inspired Android App Store built with Kotlin, Jetpack Compose, and real-time Liquid Glass GPU refraction. Features multi-mirror downloads, Shizuku/Root silent installs &amp; auto-updates.</summary>
+    </entry>
+    <entry>
+      <title>system32crowdstrikewin11/PerfCat-OSS</title>
+      <link href="https://github.com/system32crowdstrikewin11/PerfCat-OSS"/>
+      <id>https://github.com/system32crowdstrikewin11/PerfCat-OSS</id>
+      <updated>2026-12-03T17:52:49.000Z</updated>
+      <summary>A performance monitoring and tuning tool suite for Android that works with Basic, Wireless ADB, Shizuku, and Root across most devices, with extra hardware features for supported chipsets.</summary>
+    </entry>
+    <entry>
+      <title>lmh-codes/shizuku</title>
+      <link href="https://github.com/lmh-codes/shizuku"/>
+      <id>https://github.com/lmh-codes/shizuku</id>
+      <updated>2026-09-29T02:56:27.000Z</updated>
+      <summary>Shizuku</summary>
+    </entry>
+    <entry>
+      <title>Kailian5922/agy-go</title>
+      <link href="https://github.com/Kailian5922/agy-go"/>
+      <id>https://github.com/Kailian5922/agy-go</id>
+      <updated>2026-12-03T15:07:42.000Z</updated>
+      <summary>Android client &amp; on-device runtime for Google Antigravity CLI (agy) — ACP, SSH, MCP phone control, PRoot Ubuntu &amp; Liquid Glass UI</summary>
+    </entry>
+    <entry>
+      <title>Abdelrahman1144/file-manager</title>
+      <link href="https://github.com/Abdelrahman1144/file-manager"/>
+      <id>https://github.com/Abdelrahman1144/file-manager</id>
+      <updated>2026-12-03T04:34:56.000Z</updated>
+      <summary>مدير ملفات أندرويد بدون إنترنت، واجهة عربية RTL بنفسجي | Offline Android file manager, Arabic RTL, violet glass UI, Shizuku</summary>
+    </entry>
+    <entry>
+      <title>bilili-syy/quest-cast</title>
+      <link href="https://github.com/bilili-syy/quest-cast"/>
+      <id>https://github.com/bilili-syy/quest-cast</id>
+      <updated>2026-12-02T12:34:38.000Z</updated>
+      <summary>星链投屏 (QuestLinkCast) - Meta Quest 3 / Android / TV / Windows 纯局域网低延迟互投、Shizuku 单应用独立窗口流转与 APK 无线快传</summary>
+    </entry>
+    <entry>
+      <title>kasimeka/shevery-power-thermal-module</title>
+      <link href="https://github.com/kasimeka/shevery-power-thermal-module"/>
+      <id>https://github.com/kasimeka/shevery-power-thermal-module</id>
+      <updated>2026-12-03T06:21:33.000Z</updated>
+      <summary>Shevery/Shizuku ADB module to toggle Android &amp; MIUI power/performance modes and monitor real CPU frequency &amp; mi_thermald caps</summary>
+    </entry>
+    <entry>
+      <title>MrRakib007rk/lava-game-turbo-ultra</title>
+      <link href="https://github.com/MrRakib007rk/lava-game-turbo-ultra"/>
+      <id>https://github.com/MrRakib007rk/lava-game-turbo-ultra</id>
+      <updated>2026-12-03T15:41:00.000Z</updated>
+      <summary>Lightweight Android 10-16 Game Space, Tactical HUD, SurfaceFlinger FPS monitor, and 1080x640 Match Telemetry suite (Java + Jetpack Compose + Shizuku)</summary>
+    </entry>
+    <entry>
+      <title>sam-ash-cy/sams-android-security-platform</title>
+      <link href="https://github.com/sam-ash-cy/sams-android-security-platform"/>
+      <id>https://github.com/sam-ash-cy/sams-android-security-platform</id>
+      <updated>2026-12-03T20:59:46.000Z</updated>
+      <summary>Offline Android app that checks your phone's security and privacy settings and fixes each one with a switch. Every change can be undone. No internet permission.</summary>
+    </entry>
+    <entry>
+      <title>yogevx/ShizuTalk</title>
+      <link href="https://github.com/yogevx/ShizuTalk"/>
+      <id>https://github.com/yogevx/ShizuTalk</id>
+      <updated>2026-12-03T19:02:44.000Z</updated>
+      <summary>Call recording for Pixel, transcribed and summarized on the phone. Runs on Shizuku, no root.</summary>
+    </entry>
     <entry>
       <title>c0d3h01/AndroidTweaker</title>
       <link href="https://github.com/c0d3h01/AndroidTweaker"/>
       <id>https://github.com/c0d3h01/AndroidTweaker</id>
-      <updated>2026-12-02T18:29:55.000Z</updated>
+      <updated>2026-12-03T09:17:02.000Z</updated>
       <summary>Battery monitor and performance tuner for Android. Live battery stats, health and alarms on any phone; kernel profiles, charge limit and thermal control with root or Shizuku. Kotlin, Jetpack Compose, Material 3.</summary>
     </entry>
     <entry>
@@ -21,18 +98,25 @@
       <summary>Everything your Android phone reports about itself, as a KDE Konsole terminal. Live home-screen widgets, status-bar value and readout notification. No ads, no tracking.</summary>
     </entry>
     <entry>
-      <title>hehe15855/DSHGoXpandh</title>
-      <link href="https://github.com/hehe15855/DSHGoXpandh"/>
-      <id>https://github.com/hehe15855/DSHGoXpandh</id>
-      <updated>2026-12-02T11:17:19.000Z</updated>
-      <summary>在别的 App 运行时改 Java 方法、抓加解密明文、注入网页 JS、解浏览器 Cookie。root（LSPosed）与免 root（NPatch / LSPatch + Shizuku）都能跑，不碰 native 的 .so。native 层交给 frida。</summary>
-    </entry>
-    <entry>
       <title>NiToot/RearCharge</title>
       <link href="https://github.com/NiToot/RearCharge"/>
       <id>https://github.com/NiToot/RearCharge</id>
-      <updated>2026-12-02T05:22:44.000Z</updated>
+      <updated>2026-12-03T08:17:24.000Z</updated>
       <summary>小米 17 Pro 背屏充电仪表盘：Shizuku 免 Root、实时功率、RGB 配色与温度提醒。</summary>
+    </entry>
+    <entry>
+      <title>hehe15855/DSHGoXpandh</title>
+      <link href="https://github.com/hehe15855/DSHGoXpandh"/>
+      <id>https://github.com/hehe15855/DSHGoXpandh</id>
+      <updated>2026-12-03T03:46:06.000Z</updated>
+      <summary>在别的 App 运行时改 Java 方法、抓加解密明文、注入网页 JS、解浏览器 Cookie。root（LSPosed）与免 root（NPatch / LSPatch + Shizuku）都能跑，不碰 native 的 .so。native 层交给 frida。</summary>
+    </entry>
+    <entry>
+      <title>aianime0012-coder/TempDeGoogle</title>
+      <link href="https://github.com/aianime0012-coder/TempDeGoogle"/>
+      <id>https://github.com/aianime0012-coder/TempDeGoogle</id>
+      <updated>2026-12-02T11:04:49.000Z</updated>
+      <summary>Temporary, reversible GrapheneOS-style de-googling for stock Android: Shizuku package freezer, local no-root VPN firewall, app tracker inspector, and Work Profile sandbox.</summary>
     </entry>
     <entry>
       <title>Foxnet-Lab/shellbox</title>
@@ -49,13 +133,6 @@
       <summary>瓦镜 Pro（WattLens Pro）：实时充电功率显示 / 系统状态 / 曲线 / 五档动效，无联网 Android 应用</summary>
     </entry>
     <entry>
-      <title>aianime0012-coder/TempDeGoogle</title>
-      <link href="https://github.com/aianime0012-coder/TempDeGoogle"/>
-      <id>https://github.com/aianime0012-coder/TempDeGoogle</id>
-      <updated>2026-12-02T11:04:49.000Z</updated>
-      <summary>Temporary, reversible GrapheneOS-style de-googling for stock Android: Shizuku package freezer, local no-root VPN firewall, app tracker inspector, and Work Profile sandbox.</summary>
-    </entry>
-    <entry>
       <title>GfxGamerLab/gfx-framemax-pro</title>
       <link href="https://github.com/GfxGamerLab/gfx-framemax-pro"/>
       <id>https://github.com/GfxGamerLab/gfx-framemax-pro</id>
@@ -66,7 +143,7 @@
       <title>hlp02140/CleanLite</title>
       <link href="https://github.com/hlp02140/CleanLite"/>
       <id>https://github.com/hlp02140/CleanLite</id>
-      <updated>2026-12-02T16:48:23.000Z</updated>
+      <updated>2026-12-03T03:51:49.000Z</updated>
       <summary>轻量化原生 Android 全盘文件检索、智能存储分析、重复文件一键清理与 Shizuku 深度清理工具（Kotlin + Jetpack Compose）</summary>
     </entry>
     <entry>
@@ -105,13 +182,6 @@
       <summary>Android 定时停止应用：为应用设置独立倒计时，到点后停止运行。</summary>
     </entry>
     <entry>
-      <title>heikeyangle-code/pi-android</title>
-      <link href="https://github.com/heikeyangle-code/pi-android"/>
-      <id>https://github.com/heikeyangle-code/pi-android</id>
-      <updated>2026-12-02T16:28:53.000Z</updated>
-      <summary>Android AI agent built on Pi SDK 1.7 — offline chat, Linux coding, native Media3 hardware video, AGSL GPU shaders, GPU WebView &amp; Shizuku | 手机上的 AI Agent：Chat.、本地 Linux 编码与芯片级硬件视频/GPU 创作引擎</summary>
-    </entry>
-    <entry>
       <title>liu14goal14-ux/XingTiao</title>
       <link href="https://github.com/liu14goal14-ux/XingTiao"/>
       <id>https://github.com/liu14goal14-ux/XingTiao</id>
@@ -119,10 +189,17 @@
       <summary>面向国行三星One UI 7及以上的免Root调校工具，调整隐藏设置、管理应用后台、停用预装和广告组件，每项修改都可以撤回</summary>
     </entry>
     <entry>
+      <title>heikeyangle-code/pi-android</title>
+      <link href="https://github.com/heikeyangle-code/pi-android"/>
+      <id>https://github.com/heikeyangle-code/pi-android</id>
+      <updated>2026-12-03T12:14:44.000Z</updated>
+      <summary>Android AI agent built on Pi SDK 1.7 — offline chat, Linux coding, native Media3 hardware video, AGSL GPU shaders, GPU WebView &amp; Shizuku | 手机上的 AI Agent：Chat.、本地 Linux 编码与芯片级硬件视频/GPU 创作引擎</summary>
+    </entry>
+    <entry>
       <title>Merrrrrrrrr/NcmDump-for-Android</title>
       <link href="https://github.com/Merrrrrrrrr/NcmDump-for-Android"/>
       <id>https://github.com/Merrrrrrrrr/NcmDump-for-Android</id>
-      <updated>2026-06-23T04:01:37.000Z</updated>
+      <updated>2026-12-03T11:35:30.000Z</updated>
       <summary>Android 端 NCM 解密工具(Shizuku + SAF):将网易云 .ncm 本地转为 MP3/FLAC</summary>
     </entry>
     <entry>
@@ -136,84 +213,7 @@
       <title>shblock1680/peace-quality-assistant</title>
       <link href="https://github.com/shblock1680/peace-quality-assistant"/>
       <id>https://github.com/shblock1680/peace-quality-assistant</id>
-      <updated>2026-12-02T12:54:24.000Z</updated>
+      <updated>2026-12-03T11:44:31.000Z</updated>
       <summary>Peace画质助手 / PUBG 画质助手：基于 Shizuku 的安卓免 root 游戏画质与帧率解锁工具，内置 AI 助手、浏览器和下载管理。</summary>
-    </entry>
-    <entry>
-      <title>BugeStudioTeam/Buge-Files</title>
-      <link href="https://github.com/BugeStudioTeam/Buge-Files"/>
-      <id>https://github.com/BugeStudioTeam/Buge-Files</id>
-      <updated>2026-12-02T14:24:47.000Z</updated>
-      <summary>Buge Files is a modern Android file manager built with Material Design 3 Expressive.</summary>
-    </entry>
-    <entry>
-      <title>sparkcyf/android-voice-sip-agent</title>
-      <link href="https://github.com/sparkcyf/android-voice-sip-agent"/>
-      <id>https://github.com/sparkcyf/android-voice-sip-agent</id>
-      <updated>2026-11-08T19:26:15.000Z</updated>
-      <summary>Turns an Android phone into a cellular-to-SIP gateway: bridges incoming and outgoing calls and their audio to a SIP account or PBX through Shizuku, without root</summary>
-    </entry>
-    <entry>
-      <title>AndSni/vanillify</title>
-      <link href="https://github.com/AndSni/vanillify"/>
-      <id>https://github.com/AndSni/vanillify</id>
-      <updated>2026-11-29T17:40:09.000Z</updated>
-      <summary>Remove preinstalled bloat and stop background data sharing on Android. No root: works through Shizuku. Debloat, privacy settings, microphone and network blocks, and an undo for every change. No internet permission.</summary>
-    </entry>
-    <entry>
-      <title>mattewbel/bluedotOFF</title>
-      <link href="https://github.com/mattewbel/bluedotOFF"/>
-      <id>https://github.com/mattewbel/bluedotOFF</id>
-      <updated>2026-11-29T11:07:26.000Z</updated>
-      <summary>Hide the One UI 9 blue location dot only for the apps you choose. No root: uses the phone's own wireless debugging, a PC if you have no Wi-Fi, or Shizuku if you already use it. Undo it from the app. Optional background watch re-hides apps when Android resets them. Home screen widget. 10 languages</summary>
-    </entry>
-    <entry>
-      <title>FZ1010/FingerTheGame</title>
-      <link href="https://github.com/FZ1010/FingerTheGame"/>
-      <id>https://github.com/FZ1010/FingerTheGame</id>
-      <updated>2026-04-22T16:42:47.000Z</updated>
-      <summary>Android save-data editor — poke any app's NRBF/SQLite/text/binary file via Shizuku, no root needed.</summary>
-    </entry>
-    <entry>
-      <title>duckofduckers/Rish-PackageManager</title>
-      <link href="https://github.com/duckofduckers/Rish-PackageManager"/>
-      <id>https://github.com/duckofduckers/Rish-PackageManager</id>
-      <updated>2026-11-30T06:50:20.000Z</updated>
-      <summary>PackageManager for setting up rish easier in Termux</summary>
-    </entry>
-    <entry>
-      <title>aianime0012-coder/shizupulse</title>
-      <link href="https://github.com/aianime0012-coder/shizupulse"/>
-      <id>https://github.com/aianime0012-coder/shizupulse</id>
-      <updated>2026-11-28T15:32:14.000Z</updated>
-      <summary>Power and performance profile manager using Shizuku for battery saver, fixed performance mode, refresh rate, animation scales, cached-app freezer, and per-app game/standby controls.</summary>
-    </entry>
-    <entry>
-      <title>Ziadzero0/SeparateAppSound</title>
-      <link href="https://github.com/Ziadzero0/SeparateAppSound"/>
-      <id>https://github.com/Ziadzero0/SeparateAppSound</id>
-      <updated>2026-11-29T22:19:58.000Z</updated>
-      <summary>Separate selected app audio to Bluetooth, AUX, or USB on Android 12+ powered by Shizuku</summary>
-    </entry>
-    <entry>
-      <title>YaKtoTo/LLDroid</title>
-      <link href="https://github.com/YaKtoTo/LLDroid"/>
-      <id>https://github.com/YaKtoTo/LLDroid</id>
-      <updated>2026-12-01T16:27:11.000Z</updated>
-      <summary>Autonomous AI agent for Android: Accessibility API, Kotlin/Compose UI, Python core, and a secure WSS connector for external agents</summary>
-    </entry>
-    <entry>
-      <title>idhdhdj6454/leimumiunlock</title>
-      <link href="https://github.com/idhdhdj6454/leimumiunlock"/>
-      <id>https://github.com/idhdhdj6454/leimumiunlock</id>
-      <updated>2026-11-30T10:08:18.000Z</updated>
-      <summary>小米 BL 解锁工具箱 · 内置 arm64 adb/fastboot · Root / Shizuku / 系统 USB 三种执行方式 · 横屏界面</summary>
-    </entry>
-    <entry>
-      <title>KIDA-Nya/android-theme-tool</title>
-      <link href="https://github.com/KIDA-Nya/android-theme-tool"/>
-      <id>https://github.com/KIDA-Nya/android-theme-tool</id>
-      <updated>2026-11-26T13:09:55.000Z</updated>
-      <summary>把 .theme/.mtz/.hwt/.itz 主题包真正装进手机：ColorOS 直接投递，MIUI/华为/荣耀/vivo 交给商店导入；含混搭、快照、体检</summary>
     </entry>
 </feed>
