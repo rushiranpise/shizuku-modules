@@ -70607,5 +70607,38 @@
     "last_seen": "2026-11-20T10:37:44.093Z",
     "release_fetched_at": "2026-12-01T20:01:12.481Z",
     "release": null
+  },
+  {
+    "full_name": "kasimeka/kirizuku",
+    "html_url": "https://github.com/kasimeka/kirizuku",
+    "description": "ADB-only fork of Shizuku-Next focused on stealth, robust startup methods, and power efficiency",
+    "homepage": "",
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "language": "Kotlin",
+    "topics": [],
+    "archived": false,
+    "owner": {
+      "login": "kasimeka",
+      "avatar_url": "https://avatars.githubusercontent.com/u/109631006?v=4"
+    },
+    "created_at": "2026-12-03T05:01:02Z",
+    "updated_at": "2026-12-06T09:24:30Z",
+    "pushed_at": "2026-12-06T11:00:08Z",
+    "verified": true,
+    "marker": "manager/build.gradle",
+    "category": "Shizuku forks",
+    "source": "awesome-shizuku",
+    "added_at": "2026-12-06T11:14:15.000Z",
+    "last_seen": "2026-12-06T11:14:15.000Z",
+    "release": {
+      "tag": "v1.2.2",
+      "name": "kirizuku 1.2.2",
+      "published_at": "2026-12-06T10:34:08Z",
+      "html_url": "https://github.com/kasimeka/kirizuku/releases/tag/v1.2.2",
+      "apk_url": "https://github.com/kasimeka/kirizuku/releases/download/v1.2.2/kirizuku-v1.2.2.apk",
+      "prerelease": false
+    },
+    "release_fetched_at": "2026-12-06T11:14:15.000Z"
   }
 ]
