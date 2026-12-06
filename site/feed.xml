@@ -3,9 +3,44 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-05T11:16:49.284Z</updated>
+  <updated>2026-12-06T11:00:59.830Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>thucngv/open-aa</title>
+      <link href="https://github.com/thucngv/open-aa"/>
+      <id>https://github.com/thucngv/open-aa</id>
+      <updated>2026-12-06T04:34:18.000Z</updated>
+      <summary>Run your phone apps on any Android Auto car screen, wired or wireless. No Google Play Services required.</summary>
+    </entry>
+    <entry>
+      <title>yukiryo/deepal-toolbox</title>
+      <link href="https://github.com/yukiryo/deepal-toolbox"/>
+      <id>https://github.com/yukiryo/deepal-toolbox</id>
+      <updated>2026-12-06T10:42:23.000Z</updated>
+      <summary>深蓝L06工具箱：专为深蓝 L06 车机打造的原生 Kotlin Android 工具箱（应用缩放、横屏锁定、APK 适配与安装、媒体增强、后台恢复、无线 ADB）。</summary>
+    </entry>
+    <entry>
+      <title>Kirep-06/E7M</title>
+      <link href="https://github.com/Kirep-06/E7M"/>
+      <id>https://github.com/Kirep-06/E7M</id>
+      <updated>2026-12-06T08:49:56.000Z</updated>
+      <summary>《第七史诗》开源自动化助手（基于 MaaFramework v5），支持 Windows 模拟器与 Android 免 Root 后台挂机，覆盖日常、竞技场、副本与高速刷秘密商店。| Open-source Epic Seven (E7) automation bot for Windows &amp; Android (no-root Shizuku): dailies, arena, farming &amp; fast Secret Shop.</summary>
+    </entry>
+    <entry>
+      <title>Nastas95/HyperRotate</title>
+      <link href="https://github.com/Nastas95/HyperRotate"/>
+      <id>https://github.com/Nastas95/HyperRotate</id>
+      <updated>2026-12-03T17:09:39.000Z</updated>
+      <summary>An independent Android utility that displays a floating manual-rotation suggestion when Android auto-rotate is locked.</summary>
+    </entry>
+    <entry>
+      <title>sovit79/galaxy-ai-call</title>
+      <link href="https://github.com/sovit79/galaxy-ai-call"/>
+      <id>https://github.com/sovit79/galaxy-ai-call</id>
+      <updated>2026-12-05T12:33:22.000Z</updated>
+      <summary>Tap Text Call and the call becomes an AI — Galaxy. No root: type a prompt, the phone dials, Samsung Text Call (Bixby Text Call) turns the call into an LLM conversation. Termux + Shizuku + Qwen.</summary>
+    </entry>
     <entry>
       <title>antigem/antigem</title>
       <link href="https://github.com/antigem/antigem"/>
@@ -31,14 +66,14 @@
       <title>hddq/restoid</title>
       <link href="https://github.com/hddq/restoid"/>
       <id>https://github.com/hddq/restoid</id>
-      <updated>2026-12-05T11:13:30.000Z</updated>
+      <updated>2026-12-06T10:52:10.000Z</updated>
       <summary>All-in-one encrypted, deduplicated Android data backup powered by restic</summary>
     </entry>
     <entry>
       <title>businiaoyo/paperfly-stage</title>
       <link href="https://github.com/businiaoyo/paperfly-stage"/>
       <id>https://github.com/businiaoyo/paperfly-stage</id>
-      <updated>2026-12-05T09:59:42.000Z</updated>
+      <updated>2026-12-06T06:36:52.000Z</updated>
       <summary>纸飞工作台 · PaperFly Stage｜把应用切到台前，在 Android 平板上实时换卡、分屏，或用 12 种布局同时操作最多四个应用。</summary>
     </entry>
     <entry>
@@ -52,8 +87,15 @@
       <title>EltanceX/FTS-Files</title>
       <link href="https://github.com/EltanceX/FTS-Files"/>
       <id>https://github.com/EltanceX/FTS-Files</id>
-      <updated>2026-12-04T10:24:33.000Z</updated>
+      <updated>2026-12-06T01:50:48.000Z</updated>
       <summary>A developer-oriented Windows 11 Fluent 2 styled Android tablet-first file manager built with Jetpack Compose, C++20 NDK, libsu RootService, and Shizuku.</summary>
+    </entry>
+    <entry>
+      <title>qhsailing/vigil</title>
+      <link href="https://github.com/qhsailing/vigil"/>
+      <id>https://github.com/qhsailing/vigil</id>
+      <updated>2026-12-06T05:24:04.000Z</updated>
+      <summary>No-root, read-only HyperOS FCM push &amp; background diagnostics (Autostart, battery, Recents lock).</summary>
     </entry>
     <entry>
       <title>Tamako21/FiveGCatRat</title>
@@ -70,17 +112,17 @@
       <summary>Rhizome: modular root framework (daemon, manager, modules) on top of KernelSU / Magisk / APatch</summary>
     </entry>
     <entry>
-      <title>qhsailing/vigil</title>
-      <link href="https://github.com/qhsailing/vigil"/>
-      <id>https://github.com/qhsailing/vigil</id>
-      <updated>2026-12-05T10:17:22.000Z</updated>
-      <summary>No-root, read-only HyperOS FCM push &amp; background diagnostics (Autostart, battery, Recents lock).</summary>
+      <title>Protik678/BBT-Manager</title>
+      <link href="https://github.com/Protik678/BBT-Manager"/>
+      <id>https://github.com/Protik678/BBT-Manager</id>
+      <updated>2026-12-05T10:05:14.000Z</updated>
+      <summary>Privileged Android environment over ADB shell or root with Module Studio, WebUI plugins, QuickShell, and Shizuku compatibility.</summary>
     </entry>
     <entry>
       <title>H-9W/Data</title>
       <link href="https://github.com/H-9W/Data"/>
       <id>https://github.com/H-9W/Data</id>
-      <updated>2026-12-05T09:33:31.000Z</updated>
+      <updated>2026-12-06T09:51:07.000Z</updated>
       <summary>域启热点门户：Android 热点访客准入、设备管理与实时流量监控客户端（Kotlin + Jetpack Compose，支持 Root / Shizuku）</summary>
     </entry>
     <entry>
@@ -98,17 +140,10 @@
       <summary>国产手机去预装 / 关广告清单，勾选生成 ADB / Shizuku 脚本，免 Root 可还原</summary>
     </entry>
     <entry>
-      <title>Protik678/BBT-Manager</title>
-      <link href="https://github.com/Protik678/BBT-Manager"/>
-      <id>https://github.com/Protik678/BBT-Manager</id>
-      <updated>2026-12-05T10:05:14.000Z</updated>
-      <summary>Privileged Android environment over ADB shell or root with Module Studio, WebUI plugins, QuickShell, and Shizuku compatibility.</summary>
-    </entry>
-    <entry>
       <title>revdfdev/RootFiles</title>
       <link href="https://github.com/revdfdev/RootFiles"/>
       <id>https://github.com/revdfdev/RootFiles</id>
-      <updated>2026-12-05T05:50:29.000Z</updated>
+      <updated>2026-12-06T10:36:55.000Z</updated>
       <summary>Tabbed Android file manager with root and Shizuku access, archives, SMB shares, and custom themes</summary>
     </entry>
     <entry>
@@ -116,7 +151,7 @@
       <link href="https://github.com/villena/topupbattery"/>
       <id>https://github.com/villena/topupbattery</id>
       <updated>2026-12-05T01:18:47.000Z</updated>
-      <summary>One-tap 24h override for Google Pixel's 80% charging limit on Android 15+. No root.</summary>
+      <summary>One-tap 24h override for Google Pixel's 80% charging limit on Android 15+. No root, no drama.</summary>
     </entry>
     <entry>
       <title>luqijun9/AccessibilityManager</title>
@@ -136,7 +171,7 @@
       <title>system32crowdstrikewin11/PerfCat-OSS</title>
       <link href="https://github.com/system32crowdstrikewin11/PerfCat-OSS"/>
       <id>https://github.com/system32crowdstrikewin11/PerfCat-OSS</id>
-      <updated>2026-12-04T16:21:01.000Z</updated>
+      <updated>2026-12-05T20:58:37.000Z</updated>
       <summary>A performance monitoring and tuning tool suite for Android that works with Basic, Wireless ADB, Shizuku, and Root across most devices, with extra hardware features for supported chipsets.</summary>
     </entry>
     <entry>
@@ -147,25 +182,11 @@
       <summary>Shizuku</summary>
     </entry>
     <entry>
-      <title>Kailian5922/agy-go</title>
-      <link href="https://github.com/Kailian5922/agy-go"/>
-      <id>https://github.com/Kailian5922/agy-go</id>
-      <updated>2026-12-03T15:07:42.000Z</updated>
-      <summary>Android client &amp; on-device runtime for Google Antigravity CLI (agy) — ACP, SSH, MCP phone control, PRoot Ubuntu &amp; Liquid Glass UI</summary>
-    </entry>
-    <entry>
       <title>kasimeka/shevery-power-thermal-module</title>
       <link href="https://github.com/kasimeka/shevery-power-thermal-module"/>
       <id>https://github.com/kasimeka/shevery-power-thermal-module</id>
       <updated>2026-12-03T06:21:33.000Z</updated>
       <summary>Shevery/Shizuku ADB module to toggle Android &amp; MIUI power/performance modes and monitor real CPU frequency &amp; mi_thermald caps</summary>
-    </entry>
-    <entry>
-      <title>MrRakib007rk/lava-game-turbo-ultra</title>
-      <link href="https://github.com/MrRakib007rk/lava-game-turbo-ultra"/>
-      <id>https://github.com/MrRakib007rk/lava-game-turbo-ultra</id>
-      <updated>2026-12-04T20:29:34.000Z</updated>
-      <summary>Lightweight Android 10-16 Game Space, Tactical HUD, SurfaceFlinger FPS monitor, and 1080x640 Match Telemetry suite (Java + Jetpack Compose + Shizuku)</summary>
     </entry>
     <entry>
       <title>sam-ash-cy/sams-android-security-platform</title>
@@ -175,45 +196,24 @@
       <summary>Offline Android app that checks your phone's security and privacy settings and fixes each one with a switch. Every change can be undone. No internet permission.</summary>
     </entry>
     <entry>
+      <title>Kailian5922/agy-go</title>
+      <link href="https://github.com/Kailian5922/agy-go"/>
+      <id>https://github.com/Kailian5922/agy-go</id>
+      <updated>2026-12-03T15:07:42.000Z</updated>
+      <summary>Android client &amp; on-device runtime for Google Antigravity CLI (agy) — ACP, SSH, MCP phone control, PRoot Ubuntu &amp; Liquid Glass UI</summary>
+    </entry>
+    <entry>
+      <title>MrRakib007rk/lava-game-turbo-ultra</title>
+      <link href="https://github.com/MrRakib007rk/lava-game-turbo-ultra"/>
+      <id>https://github.com/MrRakib007rk/lava-game-turbo-ultra</id>
+      <updated>2026-12-04T20:29:34.000Z</updated>
+      <summary>Lightweight Android 10-16 Game Space, Tactical HUD, SurfaceFlinger FPS monitor, and 1080x640 Match Telemetry suite (Java + Jetpack Compose + Shizuku)</summary>
+    </entry>
+    <entry>
       <title>Abdelrahman1144/file-manager</title>
       <link href="https://github.com/Abdelrahman1144/file-manager"/>
       <id>https://github.com/Abdelrahman1144/file-manager</id>
       <updated>2026-12-03T04:34:56.000Z</updated>
       <summary>مدير ملفات أندرويد بدون إنترنت، واجهة عربية RTL بنفسجي | Offline Android file manager, Arabic RTL, violet glass UI, Shizuku</summary>
-    </entry>
-    <entry>
-      <title>bilili-syy/quest-cast</title>
-      <link href="https://github.com/bilili-syy/quest-cast"/>
-      <id>https://github.com/bilili-syy/quest-cast</id>
-      <updated>2026-12-02T12:34:38.000Z</updated>
-      <summary>星链投屏 (QuestLinkCast) - Meta Quest 3 / Android / TV / Windows 纯局域网低延迟互投、Shizuku 单应用独立窗口流转与 APK 无线快传</summary>
-    </entry>
-    <entry>
-      <title>yogevx/ShizuTalk</title>
-      <link href="https://github.com/yogevx/ShizuTalk"/>
-      <id>https://github.com/yogevx/ShizuTalk</id>
-      <updated>2026-12-03T19:02:44.000Z</updated>
-      <summary>Call recording for Pixel, transcribed and summarized on the phone. Runs on Shizuku, no root.</summary>
-    </entry>
-    <entry>
-      <title>c0d3h01/AndroidTweaker</title>
-      <link href="https://github.com/c0d3h01/AndroidTweaker"/>
-      <id>https://github.com/c0d3h01/AndroidTweaker</id>
-      <updated>2026-12-03T09:17:02.000Z</updated>
-      <summary>Battery monitor and performance tuner for Android. Live battery stats, health and alarms on any phone; kernel profiles, charge limit and thermal control with root or Shizuku. Kotlin, Jetpack Compose, Material 3.</summary>
-    </entry>
-    <entry>
-      <title>AndSni/SysReadout-Monitor</title>
-      <link href="https://github.com/AndSni/SysReadout-Monitor"/>
-      <id>https://github.com/AndSni/SysReadout-Monitor</id>
-      <updated>2026-12-02T09:40:43.000Z</updated>
-      <summary>Everything your Android phone reports about itself, as a KDE Konsole terminal. Live home-screen widgets, status-bar value and readout notification. No ads, no tracking.</summary>
-    </entry>
-    <entry>
-      <title>NiToot/RearCharge</title>
-      <link href="https://github.com/NiToot/RearCharge"/>
-      <id>https://github.com/NiToot/RearCharge</id>
-      <updated>2026-12-03T08:17:24.000Z</updated>
-      <summary>小米 17 Pro 背屏充电仪表盘：Shizuku 免 Root、实时功率、RGB 配色与温度提醒。</summary>
     </entry>
 </feed>
