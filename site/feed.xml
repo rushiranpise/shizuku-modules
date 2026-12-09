@@ -3,217 +3,217 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-08T13:44:42.972Z</updated>
+  <updated>2026-12-09T15:38:49.633Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
     <entry>
-      <title>frdminc/stayturgid</title>
-      <link href="https://github.com/frdminc/stayturgid"/>
-      <id>https://github.com/frdminc/stayturgid</id>
-      <updated>2026-12-07T14:58:08.000Z</updated>
-      <summary>Keep wireless ADB (port 5555) and Shizuku alive on Android across reboots — without root</summary>
+      <title>Ultra-Guru/Aroxagent</title>
+      <link href="https://github.com/Ultra-Guru/Aroxagent"/>
+      <id>https://github.com/Ultra-Guru/Aroxagent</id>
+      <updated>2026-12-06T09:07:19.000Z</updated>
+      <summary>🤖 An autonomous AI agent that lives entirely on your Android device — 228 tools · PRoot Ubuntu terminal · bionic memory (cs-mem) · BYO-LLM. No server. No PC.</summary>
     </entry>
     <entry>
-      <title>Droprains-hub/wuthering-visuals</title>
-      <link href="https://github.com/Droprains-hub/wuthering-visuals"/>
-      <id>https://github.com/Droprains-hub/wuthering-visuals</id>
-      <updated>2026-12-08T06:58:27.000Z</updated>
-      <summary>鸣潮画质助手（Wuthering Visuals）｜Android 画质配置工具，支持 Shizuku 预设与 Root / LSPosed 画质设置。</summary>
+      <title>ayasa520/starrail-resolution</title>
+      <link href="https://github.com/ayasa520/starrail-resolution"/>
+      <id>https://github.com/ayasa520/starrail-resolution</id>
+      <updated>2026-12-04T08:31:08.000Z</updated>
+      <summary>星铁分辨率助手：连续分辨率滑条、预设和备份恢复，需要 Root，仅适配已验证设备与游戏版本。</summary>
     </entry>
     <entry>
-      <title>Aoi1227/BD2-Swap-Uncensor</title>
-      <link href="https://github.com/Aoi1227/BD2-Swap-Uncensor"/>
-      <id>https://github.com/Aoi1227/BD2-Swap-Uncensor</id>
-      <updated>2026-12-08T04:26:29.000Z</updated>
-      <summary>Shizuku-powered Android tool for Brown Dust 2. Swap costume illustrations, skill animations, and lobby CG. Includes 16 uncensor patches for Luvencia, Mamonir, Olivier, Sacred Justia, Valze, Yuri, and Zenith.</summary>
+      <title>macherui/DevicesTool</title>
+      <link href="https://github.com/macherui/DevicesTool"/>
+      <id>https://github.com/macherui/DevicesTool</id>
+      <updated>2026-12-05T08:29:52.000Z</updated>
+      <summary>Devices Tool - Android flashing and Xiaomi ROM utility</summary>
     </entry>
     <entry>
-      <title>SergeCore/SamsungPhantom</title>
-      <link href="https://github.com/SergeCore/SamsungPhantom"/>
-      <id>https://github.com/SergeCore/SamsungPhantom</id>
-      <updated>2026-12-08T00:34:41.000Z</updated>
-      <summary>Stay online without cellular call interruptions. An independent Android app for compatible Samsung Galaxy phones running One UI.</summary>
+      <title>better-patched/enhanced-morphe-patches</title>
+      <link href="https://github.com/better-patched/enhanced-morphe-patches"/>
+      <id>https://github.com/better-patched/enhanced-morphe-patches</id>
+      <updated>2026-12-08T22:55:08.000Z</updated>
+      <summary>Adding functionality to apps that I use.</summary>
     </entry>
     <entry>
-      <title>wizzwuz/QuickSetTiles</title>
-      <link href="https://github.com/wizzwuz/QuickSetTiles"/>
-      <id>https://github.com/wizzwuz/QuickSetTiles</id>
-      <updated>2026-11-30T09:15:32.000Z</updated>
-      <summary>Android Quick Settings Tiles Creator </summary>
+      <title>david082321/FixAppOps</title>
+      <link href="https://github.com/david082321/FixAppOps"/>
+      <id>https://github.com/david082321/FixAppOps</id>
+      <updated>2026-11-22T12:15:57.000Z</updated>
+      <summary>給不更新的 App Ops 恢復功能</summary>
     </entry>
     <entry>
-      <title>ObitoAbyss/Bandit</title>
-      <link href="https://github.com/ObitoAbyss/Bandit"/>
-      <id>https://github.com/ObitoAbyss/Bandit</id>
-      <updated>2026-12-08T07:16:38.000Z</updated>
-      <summary>Force 5G Only (NR Only) or switch between 5G, 4G LTE, and normal network bands in one tap from Android Quick Settings — powered by Shizuku, no root or *#*#4636#*#* dialer codes needed.</summary>
+      <title>Hotaro26/brik</title>
+      <link href="https://github.com/Hotaro26/brik"/>
+      <id>https://github.com/Hotaro26/brik</id>
+      <updated>2026-12-01T04:26:18.000Z</updated>
+      <summary>Offline, strict, bypass-resistant Android app blocker using ADB/Shizuku &amp; Device Policy Manager to eliminate digital distractions. </summary>
     </entry>
     <entry>
-      <title>ShubhamJ010/adb-ble</title>
-      <link href="https://github.com/ShubhamJ010/adb-ble"/>
-      <id>https://github.com/ShubhamJ010/adb-ble</id>
-      <updated>2026-12-08T12:59:50.000Z</updated>
-      <summary>macOS menu bar companion for Android over Bluetooth LE. Clipboard, screenshots, notifications, media, wireless ADB, and native Finder /sdcard mount (no MTP).</summary>
+      <title>laobinggunzhao-lab/TimerRoot-Next</title>
+      <link href="https://github.com/laobinggunzhao-lab/TimerRoot-Next"/>
+      <id>https://github.com/laobinggunzhao-lab/TimerRoot-Next</id>
+      <updated>2026-12-06T14:26:45.000Z</updated>
+      <summary>TimerRoot Next · CVE-2026-98260 POSIX timer UAF · 完整源码（native exploit + Android app）· 提权 10 秒内完成</summary>
     </entry>
     <entry>
-      <title>XiaozheQAQ/Limbus-Patcher</title>
-      <link href="https://github.com/XiaozheQAQ/Limbus-Patcher"/>
-      <id>https://github.com/XiaozheQAQ/Limbus-Patcher</id>
-      <updated>2026-12-07T16:20:12.000Z</updated>
-      <summary>边狱公司(Limbus Company)安卓一键汉化工具：Shizuku 全自动监听注入 + 悬浮球 + 桌面快捷方式（Compose + Miuix）</summary>
+      <title>twixxty/RootRecents</title>
+      <link href="https://github.com/twixxty/RootRecents"/>
+      <id>https://github.com/twixxty/RootRecents</id>
+      <updated>2026-11-22T12:19:28.000Z</updated>
+      <summary>a third party standalone QuickSwitch replacement. </summary>
     </entry>
     <entry>
-      <title>veLbin67/MRVL-App-Project</title>
-      <link href="https://github.com/veLbin67/MRVL-App-Project"/>
-      <id>https://github.com/veLbin67/MRVL-App-Project</id>
-      <updated>2026-12-08T12:14:33.000Z</updated>
-      <summary>Lightweight native Android utilities built with pure Android SDK and zero bloat — featuring EvRec (Screen Recorder), EvFPS (Live FPS &amp; Telemetry), EvLog (Logcat &amp; Crash Catcher), and EvBacres (Offline Root Backup &amp; Restore) for Android 11–17.</summary>
+      <title>vvjee799-tech/Floryx</title>
+      <link href="https://github.com/vvjee799-tech/Floryx"/>
+      <id>https://github.com/vvjee799-tech/Floryx</id>
+      <updated>2026-12-09T08:49:36.000Z</updated>
+      <summary>Autonomous multimodal AI agent on Android with screen vision, adaptive UI control, built-in Alpine Linux &amp; SAF workspace · Android 端侧自主多模态 AI 智能体</summary>
     </entry>
     <entry>
-      <title>yuctrlv/XiaoTI</title>
-      <link href="https://github.com/yuctrlv/XiaoTI"/>
-      <id>https://github.com/yuctrlv/XiaoTI</id>
-      <updated>2026-12-06T16:43:01.000Z</updated>
-      <summary>Rootless, 100% offline Android automation assistant powered by Shizuku virtual display, OpenCV &amp; ML Kit OCR. | 基于 Shizuku 后台虚拟副屏 + OpenCV 找图 + 离线 OCR 的免 Root 安卓本地自动化助手，主屏后台互不干扰。</summary>
+      <title>cryndal-software/cryndal-files</title>
+      <link href="https://github.com/cryndal-software/cryndal-files"/>
+      <id>https://github.com/cryndal-software/cryndal-files</id>
+      <updated>2026-12-07T14:19:45.000Z</updated>
+      <summary>Cryndal Files — fast, simple Android file manager with Wi-Fi Direct, Wi-Fi and browser file transfer. Free, no ads, no tracking, MPL-2.0.</summary>
     </entry>
     <entry>
-      <title>deniscerri/ytdlnis</title>
-      <link href="https://github.com/deniscerri/ytdlnis"/>
-      <id>https://github.com/deniscerri/ytdlnis</id>
-      <updated>2026-12-08T13:25:06.000Z</updated>
-      <summary>Full-featured audio/video downloader for Android using yt-dlp</summary>
+      <title>dfdx047/LiquidFiles</title>
+      <link href="https://github.com/dfdx047/LiquidFiles"/>
+      <id>https://github.com/dfdx047/LiquidFiles</id>
+      <updated>2026-12-08T13:57:31.000Z</updated>
+      <summary></summary>
     </entry>
     <entry>
-      <title>xiaomanjun233/SleepDown-Schedule</title>
-      <link href="https://github.com/xiaomanjun233/SleepDown-Schedule"/>
-      <id>https://github.com/xiaomanjun233/SleepDown-Schedule</id>
-      <updated>2026-12-07T13:41:23.000Z</updated>
-      <summary>基于 Jetpack Compose，支持液态玻璃和凝光视效的 Android 课程表</summary>
+      <title>heiyangpro/JumpBangBang</title>
+      <link href="https://github.com/heiyangpro/JumpBangBang"/>
+      <id>https://github.com/heiyangpro/JumpBangBang</id>
+      <updated>2026-12-09T09:26:55.000Z</updated>
+      <summary>红果短剧/抖音短剧 广告跳过助手</summary>
     </entry>
     <entry>
-      <title>12dora/hyper-privacy</title>
-      <link href="https://github.com/12dora/hyper-privacy"/>
-      <id>https://github.com/12dora/hyper-privacy</id>
-      <updated>2026-12-06T14:53:50.000Z</updated>
-      <summary>HyperPrivacy 隐私卫士：适用于 HyperOS 的隐私上报与广告拦截 LSPosed 模块（同时支持Shizuku模式），不影响厂商服务 | Privacy &amp; ad blocker for HyperOS</summary>
+      <title>lhj3432/Shizuku</title>
+      <link href="https://github.com/lhj3432/Shizuku"/>
+      <id>https://github.com/lhj3432/Shizuku</id>
+      <updated>2026-12-05T12:13:36.000Z</updated>
+      <summary>基于RikkaApps/Shizuku修改，另附分支方案，适配安卓17</summary>
     </entry>
     <entry>
-      <title>Faferer/Android-CN-To-Global-Toolkit</title>
-      <link href="https://github.com/Faferer/Android-CN-To-Global-Toolkit"/>
-      <id>https://github.com/Faferer/Android-CN-To-Global-Toolkit</id>
-      <updated>2026-12-08T12:27:58.000Z</updated>
-      <summary>Universal Windows Android CN-to-Global debloater &amp; customizer (ColorOS 17, OnePlus 16, OriginOS 7, HyperOS 3, MIUI, One UI) — push fix, ad cleaner, ColorGoogle, OTA-Pulse, beginner Wiki &amp; root guides</summary>
+      <title>yuichietsu/ftvrcm</title>
+      <link href="https://github.com/yuichietsu/ftvrcm"/>
+      <id>https://github.com/yuichietsu/ftvrcm</id>
+      <updated>2026-11-22T17:46:03.000Z</updated>
+      <summary></summary>
     </entry>
     <entry>
-      <title>fluxism/wattwatch</title>
-      <link href="https://github.com/fluxism/wattwatch"/>
-      <id>https://github.com/fluxism/wattwatch</id>
-      <updated>2026-12-06T17:55:39.000Z</updated>
-      <summary>Process Explorer &amp; Battery Drain Forensics for Android powered by Shizuku</summary>
+      <title>afzlwtu-2/covey</title>
+      <link href="https://github.com/afzlwtu-2/covey"/>
+      <id>https://github.com/afzlwtu-2/covey</id>
+      <updated>2026-12-09T14:41:24.000Z</updated>
+      <summary>Covey: private, zero-cloud file transfer, remote desktop, terminal, AI coding agents (Claude Code, Codex, Qwen) and sync between Android, Termux and Linux. Optional self-hosted relay. Root, Shizuku or no root. mTLS, Tailscale, WireGuard.</summary>
     </entry>
     <entry>
-      <title>kasimeka/kirizuku</title>
-      <link href="https://github.com/kasimeka/kirizuku"/>
-      <id>https://github.com/kasimeka/kirizuku</id>
-      <updated>2026-12-08T05:33:18.000Z</updated>
-      <summary>ADB-only fork of Shizuku-Next focused on stealth, robust startup methods, and power efficiency. It's also &gt;30K LOC smaller than Shizuku-Next.</summary>
+      <title>diodiogod/bsp-d11-full-controls</title>
+      <link href="https://github.com/diodiogod/bsp-d11-full-controls"/>
+      <id>https://github.com/diodiogod/bsp-d11-full-controls</id>
+      <updated>2026-12-02T02:36:35.000Z</updated>
+      <summary>Use the BSP-D11 extra buttons as real Android inputs: guided APK, no-flash Shizuku helper, or native controls with analog triggers and rumble.</summary>
     </entry>
     <entry>
-      <title>thedeadunknown/TrueColorOS</title>
-      <link href="https://github.com/thedeadunknown/TrueColorOS"/>
-      <id>https://github.com/thedeadunknown/TrueColorOS</id>
-      <updated>2026-12-07T06:39:31.000Z</updated>
-      <summary>Flagship ColorOS features, unlocked on every OnePlus/Oppo/Realme device</summary>
+      <title>H-9W/PermissionLens</title>
+      <link href="https://github.com/H-9W/PermissionLens"/>
+      <id>https://github.com/H-9W/PermissionLens</id>
+      <updated>2026-12-08T15:36:59.000Z</updated>
+      <summary>权限鉴视 · 纯 Java 原生 Android 权限观察与管控工具：Material 3 界面，Root/Shizuku 双通道读取 AppOps，一键允许/仅前台/拒绝/恢复默认，不申请网络权限。</summary>
     </entry>
     <entry>
-      <title>1537678520/amber</title>
-      <link href="https://github.com/1537678520/amber"/>
-      <id>https://github.com/1537678520/amber</id>
-      <updated>2026-12-07T10:10:43.000Z</updated>
-      <summary>App freezer &amp; permission auditor via Shizuku — no root, no network, 1.2 MB. | 不 root 的 Android 应用冻结工具</summary>
+      <title>Hty184/xm5-spatial-assistant</title>
+      <link href="https://github.com/Hty184/xm5-spatial-assistant"/>
+      <id>https://github.com/Hty184/xm5-spatial-assistant</id>
+      <updated>2026-11-23T01:18:46.000Z</updated>
+      <summary>Control Android spatial audio and WF-1000XM5 head tracking with Shizuku, without root.</summary>
     </entry>
     <entry>
-      <title>ArchFinder/Aurora-TV</title>
-      <link href="https://github.com/ArchFinder/Aurora-TV"/>
-      <id>https://github.com/ArchFinder/Aurora-TV</id>
-      <updated>2026-12-06T18:16:42.000Z</updated>
-      <summary>An open-source port of Aurora Store for Android TV &amp; Google TV, combining Google Play, GitHub TV releases, and F-Droid TV apps in a 10-foot Jetpack Compose UI with Shizuku support.</summary>
+      <title>IndiTheo/Shellom</title>
+      <link href="https://github.com/IndiTheo/Shellom"/>
+      <id>https://github.com/IndiTheo/Shellom</id>
+      <updated>2026-11-29T22:19:28.000Z</updated>
+      <summary>In-app elevation to shell (ADB) identity using instrumentation testing framework (mirrored from: www.gitlab.com/IndiDevs/shellom</summary>
     </entry>
     <entry>
-      <title>Gamchikot/vivo-netmode</title>
-      <link href="https://github.com/Gamchikot/vivo-netmode"/>
-      <id>https://github.com/Gamchikot/vivo-netmode</id>
-      <updated>2026-12-03T13:21:49.000Z</updated>
-      <summary>Переключатель режимов сети для Android/vivo через Shizuku: LTE, 3G, 2G, 5G по SIM, без root</summary>
+      <title>kokosus2287-svg/amethyst-mod-browser</title>
+      <link href="https://github.com/kokosus2287-svg/amethyst-mod-browser"/>
+      <id>https://github.com/kokosus2287-svg/amethyst-mod-browser</id>
+      <updated>2026-12-07T11:47:27.000Z</updated>
+      <summary></summary>
     </entry>
     <entry>
-      <title>H-9W/batteryscope</title>
-      <link href="https://github.com/H-9W/batteryscope"/>
-      <id>https://github.com/H-9W/batteryscope</id>
-      <updated>2026-12-07T15:29:46.000Z</updated>
-      <summary>纯 Java 的 Android 电量与功耗监测：自研 + 第三方双引擎交叉验证，常规模式免 Root 即可完整使用，Root / Shizuku 可选增强；液态玻璃界面、四路功率互校、电流单位物理判别、电池参数三路核对、充电记录、导出 HTML / CSV / JSON、应用内在线更新、桌面快捷方式与小组件</summary>
+      <title>mkmtho/kill-analytics</title>
+      <link href="https://github.com/mkmtho/kill-analytics"/>
+      <id>https://github.com/mkmtho/kill-analytics</id>
+      <updated>2026-12-02T19:03:09.000Z</updated>
+      <summary></summary>
     </entry>
     <entry>
-      <title>kasimeka/kirizuku-api</title>
-      <link href="https://github.com/kasimeka/kirizuku-api"/>
-      <id>https://github.com/kasimeka/kirizuku-api</id>
-      <updated>2026-12-05T06:47:02.000Z</updated>
-      <summary>a Kotlin rewrite of the Shizuku-API aimed at a more robust implementation, higher performance and a friendlier implementation of rish.</summary>
+      <title>nguyenthanhan12062001/AppManager--shizukuapi</title>
+      <link href="https://github.com/nguyenthanhan12062001/AppManager--shizukuapi"/>
+      <id>https://github.com/nguyenthanhan12062001/AppManager--shizukuapi</id>
+      <updated>2026-11-22T13:23:46.000Z</updated>
+      <summary>Manage installed Android app states via Shizuku without root access</summary>
     </entry>
     <entry>
-      <title>Kryvanta/Lunixis</title>
-      <link href="https://github.com/Kryvanta/Lunixis"/>
-      <id>https://github.com/Kryvanta/Lunixis</id>
-      <updated>2026-12-08T04:01:10.000Z</updated>
-      <summary>Run Linux distributions (Ubuntu, Alpine) with XFCE4 desktop, embedded Xlorie X11, Turnip + Zink GPU acceleration, and Root/Shizuku/PRoot support on Android ARM64.</summary>
+      <title>Qingysource/Android-TaskManager</title>
+      <link href="https://github.com/Qingysource/Android-TaskManager"/>
+      <id>https://github.com/Qingysource/Android-TaskManager</id>
+      <updated>2026-12-08T15:15:07.000Z</updated>
+      <summary></summary>
     </entry>
     <entry>
-      <title>kumarjayaranga/agent-pepa-mobile</title>
-      <link href="https://github.com/kumarjayaranga/agent-pepa-mobile"/>
-      <id>https://github.com/kumarjayaranga/agent-pepa-mobile</id>
-      <updated>2026-12-07T05:14:33.000Z</updated>
-      <summary>AI agent that lives in your Android phone and makes it smarter: sees the screen, taps, types and talks. No root. Termux + Shizuku + Claude Code, with a Code Lyoko style control room.</summary>
+      <title>RoMaSHia/NovaDeck</title>
+      <link href="https://github.com/RoMaSHia/NovaDeck"/>
+      <id>https://github.com/RoMaSHia/NovaDeck</id>
+      <updated>2026-12-01T11:00:07.000Z</updated>
+      <summary></summary>
     </entry>
     <entry>
-      <title>sergiofalconp24-hub/Gemi-s3</title>
-      <link href="https://github.com/sergiofalconp24-hub/Gemi-s3"/>
-      <id>https://github.com/sergiofalconp24-hub/Gemi-s3</id>
-      <updated>2026-12-06T23:40:16.000Z</updated>
-      <summary>Asistente de desarrollo para Android con Gemini: workspace aislado, comandos con aprobación y puentes Termux, Shizuku y Root.</summary>
+      <title>Shroud15/ShizukuAutoStart</title>
+      <link href="https://github.com/Shroud15/ShizukuAutoStart"/>
+      <id>https://github.com/Shroud15/ShizukuAutoStart</id>
+      <updated>2026-11-25T19:45:54.000Z</updated>
+      <summary>Keeps a Shizuku-compatible manager running after lock/unlock on Android</summary>
     </entry>
     <entry>
-      <title>zjc1772665101-source/coloros-breeno-to-chatgpt</title>
-      <link href="https://github.com/zjc1772665101-source/coloros-breeno-to-chatgpt"/>
-      <id>https://github.com/zjc1772665101-source/coloros-breeno-to-chatgpt</id>
-      <updated>2026-12-07T14:30:18.000Z</updated>
-      <summary>免 Root、100% 源码透明的 ColorOS（OPPO/一加/真我）语音唤醒与电源键直达 ChatGPT / Gemini 原生锁屏语音方案</summary>
+      <title>Sumit3972/sarah-voice-agent</title>
+      <link href="https://github.com/Sumit3972/sarah-voice-agent"/>
+      <id>https://github.com/Sumit3972/sarah-voice-agent</id>
+      <updated>2026-12-06T10:49:50.000Z</updated>
+      <summary>Android AI voice &amp; screen action companion with offline 16-bit BC-ResNet-8 wake word, Deepgram STT, Mercury 3 + Antigravity Gemini OAuth pool, Accessibility Vision &amp; Shizuku control</summary>
     </entry>
     <entry>
-      <title>Kirep-06/E7M</title>
-      <link href="https://github.com/Kirep-06/E7M"/>
-      <id>https://github.com/Kirep-06/E7M</id>
-      <updated>2026-12-08T09:45:32.000Z</updated>
-      <summary>《第七史诗》开源自动化助手，支持 Windows 模拟器和 Android 免 Root 后台挂机（Shizuku），提供秘密商店和竞技场 NPC 对战。 | Open-source Epic Seven automation for Windows emulators and Android (no-root Shizuku): Secret Shop and NPC Arena.</summary>
+      <title>Unknown06901/AnimLevel</title>
+      <link href="https://github.com/Unknown06901/AnimLevel"/>
+      <id>https://github.com/Unknown06901/AnimLevel</id>
+      <updated>2026-11-23T11:35:16.000Z</updated>
+      <summary>Android app to change persist.sys.oplus.anim_level on ColorOS/OxygenOS (with Shizuku / Root) by @UnkNwn019</summary>
     </entry>
     <entry>
-      <title>sovit79/galaxy-ai-call</title>
-      <link href="https://github.com/sovit79/galaxy-ai-call"/>
-      <id>https://github.com/sovit79/galaxy-ai-call</id>
-      <updated>2026-12-08T10:38:23.000Z</updated>
-      <summary>Tap Text Call and the call becomes an AI — Galaxy. No root: type a prompt, the phone dials, Samsung Text Call (Bixby Text Call) turns the call into an LLM conversation. Termux + Shizuku + Qwen.</summary>
+      <title>ZeroOneCN/AppStore</title>
+      <link href="https://github.com/ZeroOneCN/AppStore"/>
+      <id>https://github.com/ZeroOneCN/AppStore</id>
+      <updated>2026-12-06T15:01:03.000Z</updated>
+      <summary></summary>
     </entry>
     <entry>
-      <title>thucngv/open-aa</title>
-      <link href="https://github.com/thucngv/open-aa"/>
-      <id>https://github.com/thucngv/open-aa</id>
-      <updated>2026-12-06T15:12:46.000Z</updated>
-      <summary>Run your phone apps on any Android Auto car screen, wired or wireless. No Google Play Services required.</summary>
+      <title>2eit/FakeOff</title>
+      <link href="https://github.com/2eit/FakeOff"/>
+      <id>https://github.com/2eit/FakeOff</id>
+      <updated>2026-11-16T11:46:28.000Z</updated>
+      <summary>Android 真息屏：Shizuku + SurfaceControl 关闭物理显示，视频继续播放（基于 vc68/ScreenOff 方案）</summary>
     </entry>
     <entry>
-      <title>yukiryo/deepal-toolbox</title>
-      <link href="https://github.com/yukiryo/deepal-toolbox"/>
-      <id>https://github.com/yukiryo/deepal-toolbox</id>
-      <updated>2026-12-08T05:51:49.000Z</updated>
-      <summary>深蓝L06工具箱：专为深蓝 L06 车机打造的原生 Kotlin Android 工具箱（应用缩放、横屏锁定、APK 适配与安装、媒体增强、后台恢复、无线 ADB）。</summary>
+      <title>abhishek-0203/ForceStop</title>
+      <link href="https://github.com/abhishek-0203/ForceStop"/>
+      <id>https://github.com/abhishek-0203/ForceStop</id>
+      <updated>2026-11-20T11:39:35.000Z</updated>
+      <summary></summary>
     </entry>
 </feed>
