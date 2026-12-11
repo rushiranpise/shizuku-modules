@@ -3,15 +3,85 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-10T17:22:25.238Z</updated>
+  <updated>2026-12-11T18:45:24.437Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>Zer0Qing/Mulin</title>
+      <link href="https://github.com/Zer0Qing/Mulin"/>
+      <id>https://github.com/Zer0Qing/Mulin</id>
+      <updated>2026-12-11T12:41:06.000Z</updated>
+      <summary>Mulin (沐聆) is a local-first AI assistant for Android. Connect your models, keep chats and memory on your device, and automate everyday tasks. | 沐聆是本地优先的 Android AI 助手：接入自选模型，在设备上保留对话和记忆，并自动化日常任务。</summary>
+    </entry>
+    <entry>
+      <title>haddockseyes/android-tiling-wm</title>
+      <link href="https://github.com/haddockseyes/android-tiling-wm"/>
+      <id>https://github.com/haddockseyes/android-tiling-wm</id>
+      <updated>2026-08-31T19:45:03.000Z</updated>
+      <summary>WIP proof-of-concept: i3/Hyprland-style tiling window manager for Android phones, no root (Shizuku + AccessibilityService). Interface not stable yet.</summary>
+    </entry>
+    <entry>
+      <title>pixelpulsegb/aura-island</title>
+      <link href="https://github.com/pixelpulsegb/aura-island"/>
+      <id>https://github.com/pixelpulsegb/aura-island</id>
+      <updated>2026-12-11T07:21:02.000Z</updated>
+      <summary>Material 3 Expressive Dynamic Island for Android 12+: 11 live cards, inline reply, charging ring &amp; 14 offline pixel pets</summary>
+    </entry>
+    <entry>
+      <title>BruhMeh/pocket-bolts</title>
+      <link href="https://github.com/BruhMeh/pocket-bolts"/>
+      <id>https://github.com/BruhMeh/pocket-bolts</id>
+      <updated>2026-12-11T01:07:41.000Z</updated>
+      <summary>Pocket Bolts: sets up RetroArch and standalone emulators on AYANEO and Konkr Android handhelds, driven by the built-in controller. Unofficial.</summary>
+    </entry>
+    <entry>
+      <title>ericbruggema/TaskBarStats-for-Android</title>
+      <link href="https://github.com/ericbruggema/TaskBarStats-for-Android"/>
+      <id>https://github.com/ericbruggema/TaskBarStats-for-Android</id>
+      <updated>2026-12-11T14:46:25.000Z</updated>
+      <summary>Live system stats for Android: dashboard, cockpit, widgets, status bar icons, data use, processes and cache. Companion of TaskbarStats (Windows).</summary>
+    </entry>
+    <entry>
+      <title>NaomizChill/WaveBridge</title>
+      <link href="https://github.com/NaomizChill/WaveBridge"/>
+      <id>https://github.com/NaomizChill/WaveBridge</id>
+      <updated>2026-12-07T13:01:12.000Z</updated>
+      <summary>Stream Android phone audio, artwork, synced LRCLIB lyrics, and playback controls to Android TV over LAN TCP or Bluetooth RFCOMM.</summary>
+    </entry>
+    <entry>
+      <title>neverleftdevs/DeviceInfo</title>
+      <link href="https://github.com/neverleftdevs/DeviceInfo"/>
+      <id>https://github.com/neverleftdevs/DeviceInfo</id>
+      <updated>2026-12-09T16:12:49.000Z</updated>
+      <summary>Android, Device Info, Device Diagnostics, System Information, Hardware, Root Detection, Shizuku, Open Source.</summary>
+    </entry>
+    <entry>
+      <title>Yhoanes/yhoanes.github.io</title>
+      <link href="https://github.com/Yhoanes/yhoanes.github.io"/>
+      <id>https://github.com/Yhoanes/yhoanes.github.io</id>
+      <updated>2026-12-09T02:15:50.000Z</updated>
+      <summary>Official Website &amp; Documentation Hub for Yhoanes's 11 Native ARM64 Android Agentic IDEs &amp; Gateways (Antigravity, OpenCode, Claude, Codex, DeepSeek, ZCode, OpenClaw, Hermes, Qwen, Kimi &amp; MiniMax) + 17 Rust MCP Plugins</summary>
+    </entry>
+    <entry>
+      <title>Alirezazxi/PadExplorer</title>
+      <link href="https://github.com/Alirezazxi/PadExplorer"/>
+      <id>https://github.com/Alirezazxi/PadExplorer</id>
+      <updated>2026-12-11T15:58:43.000Z</updated>
+      <summary>Offline-first Android file manager &amp; recursive storage analyzer for Xiaomi HyperOS/MIUI and Android 8–16+ devices. Inspects Android/data &amp; Android/obb without root via Shizuku &amp; SAF, with instant Persian (RTL)/English UI, Open With, and ZIP tools.</summary>
+    </entry>
+    <entry>
+      <title>headlink-app/headlink</title>
+      <link href="https://github.com/headlink-app/headlink"/>
+      <id>https://github.com/headlink-app/headlink</id>
+      <updated>2026-12-10T17:34:55.000Z</updated>
+      <summary>Open-source phone side of the CarbitLink/EasyConn projection protocol: your Android phone's dashboard and native apps on Chinese head units, over USB or Wi‑Fi, without the official app.</summary>
+    </entry>
     <entry>
       <title>Buddy-Further/hachimia</title>
       <link href="https://github.com/Buddy-Further/hachimia"/>
       <id>https://github.com/Buddy-Further/hachimia</id>
-      <updated>2026-12-10T09:20:36.000Z</updated>
-      <summary></summary>
+      <updated>2026-12-11T07:38:18.000Z</updated>
+      <summary>Turn your Android phone into a local AI coding workstation: official Antigravity CLI + DeepSeek/OpenAI/Gemini, on-device APK builds &amp; ~250 Linux tools (no root), 144Hz UI, 10 langs, 0 telemetry.</summary>
     </entry>
     <entry>
       <title>CHen-YU-ZhoU/ZeroInterruptClicker</title>
@@ -126,6 +196,13 @@
       <summary></summary>
     </entry>
     <entry>
+      <title>diodiogod/bsp-d11-full-controls</title>
+      <link href="https://github.com/diodiogod/bsp-d11-full-controls"/>
+      <id>https://github.com/diodiogod/bsp-d11-full-controls</id>
+      <updated>2026-12-02T02:36:35.000Z</updated>
+      <summary>Use the BSP-D11 extra buttons as real Android inputs: guided APK, no-flash Shizuku helper, or native controls with analog triggers and rumble.</summary>
+    </entry>
+    <entry>
       <title>heiyangpro/JumpBangBang</title>
       <link href="https://github.com/heiyangpro/JumpBangBang"/>
       <id>https://github.com/heiyangpro/JumpBangBang</id>
@@ -138,82 +215,5 @@
       <id>https://github.com/lhj3432/Shizuku</id>
       <updated>2026-12-05T12:13:36.000Z</updated>
       <summary>基于RikkaApps/Shizuku修改，另附分支方案，适配安卓17</summary>
-    </entry>
-    <entry>
-      <title>yuichietsu/ftvrcm</title>
-      <link href="https://github.com/yuichietsu/ftvrcm"/>
-      <id>https://github.com/yuichietsu/ftvrcm</id>
-      <updated>2026-11-22T17:46:03.000Z</updated>
-      <summary></summary>
-    </entry>
-    <entry>
-      <title>afzlwtu-2/covey</title>
-      <link href="https://github.com/afzlwtu-2/covey"/>
-      <id>https://github.com/afzlwtu-2/covey</id>
-      <updated>2026-12-10T10:18:32.000Z</updated>
-      <summary>Covey: private, zero-cloud file transfer, remote desktop, terminal, AI coding agents (Claude Code, Codex, Qwen) and sync between Android, Termux and Linux. Optional self-hosted relay. Root, Shizuku or no root. mTLS, Tailscale, WireGuard.</summary>
-    </entry>
-    <entry>
-      <title>diodiogod/bsp-d11-full-controls</title>
-      <link href="https://github.com/diodiogod/bsp-d11-full-controls"/>
-      <id>https://github.com/diodiogod/bsp-d11-full-controls</id>
-      <updated>2026-12-02T02:36:35.000Z</updated>
-      <summary>Use the BSP-D11 extra buttons as real Android inputs: guided APK, no-flash Shizuku helper, or native controls with analog triggers and rumble.</summary>
-    </entry>
-    <entry>
-      <title>H-9W/PermissionLens</title>
-      <link href="https://github.com/H-9W/PermissionLens"/>
-      <id>https://github.com/H-9W/PermissionLens</id>
-      <updated>2026-12-08T15:36:59.000Z</updated>
-      <summary>权限鉴视 · 纯 Java 原生 Android 权限观察与管控工具：Material 3 界面，Root/Shizuku 双通道读取 AppOps，一键允许/仅前台/拒绝/恢复默认，不申请网络权限。</summary>
-    </entry>
-    <entry>
-      <title>Hty184/xm5-spatial-assistant</title>
-      <link href="https://github.com/Hty184/xm5-spatial-assistant"/>
-      <id>https://github.com/Hty184/xm5-spatial-assistant</id>
-      <updated>2026-11-23T01:18:46.000Z</updated>
-      <summary>Control Android spatial audio and WF-1000XM5 head tracking with Shizuku, without root.</summary>
-    </entry>
-    <entry>
-      <title>IndiTheo/Shellom</title>
-      <link href="https://github.com/IndiTheo/Shellom"/>
-      <id>https://github.com/IndiTheo/Shellom</id>
-      <updated>2026-11-29T22:19:28.000Z</updated>
-      <summary>In-app elevation to shell (ADB) identity using instrumentation testing framework (mirrored from: www.gitlab.com/IndiDevs/shellom</summary>
-    </entry>
-    <entry>
-      <title>kokosus2287-svg/amethyst-mod-browser</title>
-      <link href="https://github.com/kokosus2287-svg/amethyst-mod-browser"/>
-      <id>https://github.com/kokosus2287-svg/amethyst-mod-browser</id>
-      <updated>2026-12-07T11:47:27.000Z</updated>
-      <summary></summary>
-    </entry>
-    <entry>
-      <title>mkmtho/kill-analytics</title>
-      <link href="https://github.com/mkmtho/kill-analytics"/>
-      <id>https://github.com/mkmtho/kill-analytics</id>
-      <updated>2026-12-02T19:03:09.000Z</updated>
-      <summary></summary>
-    </entry>
-    <entry>
-      <title>nguyenthanhan12062001/AppManager--shizukuapi</title>
-      <link href="https://github.com/nguyenthanhan12062001/AppManager--shizukuapi"/>
-      <id>https://github.com/nguyenthanhan12062001/AppManager--shizukuapi</id>
-      <updated>2026-11-22T13:23:46.000Z</updated>
-      <summary>Manage installed Android app states via Shizuku without root access</summary>
-    </entry>
-    <entry>
-      <title>Qingysource/Android-TaskManager</title>
-      <link href="https://github.com/Qingysource/Android-TaskManager"/>
-      <id>https://github.com/Qingysource/Android-TaskManager</id>
-      <updated>2026-12-08T15:15:07.000Z</updated>
-      <summary></summary>
-    </entry>
-    <entry>
-      <title>RoMaSHia/NovaDeck</title>
-      <link href="https://github.com/RoMaSHia/NovaDeck"/>
-      <id>https://github.com/RoMaSHia/NovaDeck</id>
-      <updated>2026-12-01T11:00:07.000Z</updated>
-      <summary></summary>
     </entry>
 </feed>
