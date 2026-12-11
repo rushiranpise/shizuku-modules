@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Shizuku Apps Directory — New Apps</title>
+  <link href="https://rushiranpise.github.io/shizuku-modules/"/>
+  <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
+  <updated>2026-12-11T18:45:24.437Z</updated>
+  <id>https://rushiranpise.github.io/shizuku-modules/</id>
+  <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>Zer0Qing/Mulin</title>
+      <link href="https://github.com/Zer0Qing/Mulin"/>
+      <id>https://github.com/Zer0Qing/Mulin</id>
+      <updated>2026-12-11T12:41:06.000Z</updated>
+      <summary>Mulin (沐聆) is a local-first AI assistant for Android. Connect your models, keep chats and memory on your device, and automate everyday tasks. | 沐聆是本地优先的 Android AI 助手：接入自选模型，在设备上保留对话和记忆，并自动化日常任务。</summary>
+    </entry>
+    <entry>
+      <title>haddockseyes/android-tiling-wm</title>
+      <link href="https://github.com/haddockseyes/android-tiling-wm"/>
+      <id>https://github.com/haddockseyes/android-tiling-wm</id>
+      <updated>2026-08-31T19:45:03.000Z</updated>
+      <summary>WIP proof-of-concept: i3/Hyprland-style tiling window manager for Android phones, no root (Shizuku + AccessibilityService). Interface not stable yet.</summary>
+    </entry>
+    <entry>
+      <title>pixelpulsegb/aura-island</title>
+      <link href="https://github.com/pixelpulsegb/aura-island"/>
+      <id>https://github.com/pixelpulsegb/aura-island</id>
+      <updated>2026-12-11T07:21:02.000Z</updated>
+      <summary>Material 3 Expressive Dynamic Island for Android 12+: 11 live cards, inline reply, charging ring &amp; 14 offline pixel pets</summary>
+    </entry>
+    <entry>
+      <title>BruhMeh/pocket-bolts</title>
+      <link href="https://github.com/BruhMeh/pocket-bolts"/>
+      <id>https://github.com/BruhMeh/pocket-bolts</id>
+      <updated>2026-12-11T01:07:41.000Z</updated>
+      <summary>Pocket Bolts: sets up RetroArch and standalone emulators on AYANEO and Konkr Android handhelds, driven by the built-in controller. Unofficial.</summary>
+    </entry>
+    <entry>
+      <title>ericbruggema/TaskBarStats-for-Android</title>
+      <link href="https://github.com/ericbruggema/TaskBarStats-for-Android"/>
+      <id>https://github.com/ericbruggema/TaskBarStats-for-Android</id>
+      <updated>2026-12-11T14:46:25.000Z</updated>
+      <summary>Live system stats for Android: dashboard, cockpit, widgets, status bar icons, data use, processes and cache. Companion of TaskbarStats (Windows).</summary>
+    </entry>
+    <entry>
+      <title>NaomizChill/WaveBridge</title>
+      <link href="https://github.com/NaomizChill/WaveBridge"/>
+      <id>https://github.com/NaomizChill/WaveBridge</id>
+      <updated>2026-12-07T13:01:12.000Z</updated>
+      <summary>Stream Android phone audio, artwork, synced LRCLIB lyrics, and playback controls to Android TV over LAN TCP or Bluetooth RFCOMM.</summary>
+    </entry>
+    <entry>
+      <title>neverleftdevs/DeviceInfo</title>
+      <link href="https://github.com/neverleftdevs/DeviceInfo"/>
+      <id>https://github.com/neverleftdevs/DeviceInfo</id>
+      <updated>2026-12-09T16:12:49.000Z</updated>
+      <summary>Android, Device Info, Device Diagnostics, System Information, Hardware, Root Detection, Shizuku, Open Source.</summary>
+    </entry>
+    <entry>
+      <title>Yhoanes/yhoanes.github.io</title>
+      <link href="https://github.com/Yhoanes/yhoanes.github.io"/>
+      <id>https://github.com/Yhoanes/yhoanes.github.io</id>
+      <updated>2026-12-09T02:15:50.000Z</updated>
+      <summary>Official Website &amp; Documentation Hub for Yhoanes's 11 Native ARM64 Android Agentic IDEs &amp; Gateways (Antigravity, OpenCode, Claude, Codex, DeepSeek, ZCode, OpenClaw, Hermes, Qwen, Kimi &amp; MiniMax) + 17 Rust MCP Plugins</summary>
+    </entry>
+    <entry>
+      <title>Alirezazxi/PadExplorer</title>
+      <link href="https://github.com/Alirezazxi/PadExplorer"/>
+      <id>https://github.com/Alirezazxi/PadExplorer</id>
+      <updated>2026-12-11T15:58:43.000Z</updated>
+      <summary>Offline-first Android file manager &amp; recursive storage analyzer for Xiaomi HyperOS/MIUI and Android 8–16+ devices. Inspects Android/data &amp; Android/obb without root via Shizuku &amp; SAF, with instant Persian (RTL)/English UI, Open With, and ZIP tools.</summary>
+    </entry>
+    <entry>
+      <title>headlink-app/headlink</title>
+      <link href="https://github.com/headlink-app/headlink"/>
+      <id>https://github.com/headlink-app/headlink</id>
+      <updated>2026-12-10T17:34:55.000Z</updated>
+      <summary>Open-source phone side of the CarbitLink/EasyConn projection protocol: your Android phone's dashboard and native apps on Chinese head units, over USB or Wi‑Fi, without the official app.</summary>
+    </entry>
+    <entry>
+      <title>Buddy-Further/hachimia</title>
+      <link href="https://github.com/Buddy-Further/hachimia"/>
+      <id>https://github.com/Buddy-Further/hachimia</id>
+      <updated>2026-12-11T07:38:18.000Z</updated>
+      <summary>Turn your Android phone into a local AI coding workstation: official Antigravity CLI + DeepSeek/OpenAI/Gemini, on-device APK builds &amp; ~250 Linux tools (no root), 144Hz UI, 10 langs, 0 telemetry.</summary>
+    </entry>
+    <entry>
+      <title>CHen-YU-ZhoU/ZeroInterruptClicker</title>
+      <link href="https://github.com/CHen-YU-ZhoU/ZeroInterruptClicker"/>
+      <id>https://github.com/CHen-YU-ZhoU/ZeroInterruptClicker</id>
+      <updated>2026-12-10T15:37:17.000Z</updated>
+      <summary>安卓连点器。Android hardware-level zero-interrupt auto clicker powered by Shizuku TouchMux, Material Design 3 UI, preset schemes and foldable capsule overlay.</summary>
+    </entry>
+    <entry>
+      <title>Darkaxt/SmartWiFi</title>
+      <link href="https://github.com/Darkaxt/SmartWiFi"/>
+      <id>https://github.com/Darkaxt/SmartWiFi</id>
+      <updated>2026-12-05T09:48:24.000Z</updated>
+      <summary>Keeps Android on the best saved Wi-Fi network by signal strength and band (Shizuku)</summary>
+    </entry>
+    <entry>
+      <title>HmnDev-Tech/Shevery-API</title>
+      <link href="https://github.com/HmnDev-Tech/Shevery-API"/>
+      <id>https://github.com/HmnDev-Tech/Shevery-API</id>
+      <updated>2026-11-29T15:40:14.000Z</updated>
+      <summary>New API of Shevery that faster than Shizuku API</summary>
+    </entry>
+    <entry>
+      <title>ken-0819/NRFR-Pro</title>
+      <link href="https://github.com/ken-0819/NRFR-Pro"/>
+      <id>https://github.com/ken-0819/NRFR-Pro</id>
+      <updated>2026-12-10T15:32:55.000Z</updated>
+      <summary>NRFR Pro — 专为 Android 14/15/16/17 新版安卓深度适配的免 Root SIM 国家码与运营商无痕修改工具（四层覆写+免重启+Apple HIG 自适应 UI），致敬原作者 Antkites (https://github.com/Ackites/Nrfr)</summary>
+    </entry>
+    <entry>
+      <title>michinini/aurora-keep</title>
+      <link href="https://github.com/michinini/aurora-keep"/>
+      <id>https://github.com/michinini/aurora-keep</id>
+      <updated>2026-12-10T13:16:37.000Z</updated>
+      <summary>Keep an Android app or game alive in a persistent Shizuku virtual display daemon — with live home preview, auto-rotation, real FPS &amp; net speed, and optional auto-tap (no root).</summary>
+    </entry>
+    <entry>
+      <title>Ultra-Guru/Aroxagent</title>
+      <link href="https://github.com/Ultra-Guru/Aroxagent"/>
+      <id>https://github.com/Ultra-Guru/Aroxagent</id>
+      <updated>2026-12-06T09:07:19.000Z</updated>
+      <summary>🤖 An autonomous AI agent that lives entirely on your Android device — 228 tools · PRoot Ubuntu terminal · bionic memory (cs-mem) · BYO-LLM. No server. No PC.</summary>
+    </entry>
+    <entry>
+      <title>ayasa520/starrail-resolution</title>
+      <link href="https://github.com/ayasa520/starrail-resolution"/>
+      <id>https://github.com/ayasa520/starrail-resolution</id>
+      <updated>2026-12-04T08:31:08.000Z</updated>
+      <summary>星铁分辨率助手：连续分辨率滑条、预设和备份恢复，需要 Root，仅适配已验证设备与游戏版本。</summary>
+    </entry>
+    <entry>
+      <title>macherui/DevicesTool</title>
+      <link href="https://github.com/macherui/DevicesTool"/>
+      <id>https://github.com/macherui/DevicesTool</id>
+      <updated>2026-12-05T08:29:52.000Z</updated>
+      <summary>Devices Tool - Android flashing and Xiaomi ROM utility</summary>
+    </entry>
+    <entry>
+      <title>better-patched/enhanced-morphe-patches</title>
+      <link href="https://github.com/better-patched/enhanced-morphe-patches"/>
+      <id>https://github.com/better-patched/enhanced-morphe-patches</id>
+      <updated>2026-12-08T22:55:08.000Z</updated>
+      <summary>Adding functionality to apps that I use.</summary>
+    </entry>
+    <entry>
+      <title>david082321/FixAppOps</title>
+      <link href="https://github.com/david082321/FixAppOps"/>
+      <id>https://github.com/david082321/FixAppOps</id>
+      <updated>2026-11-22T12:15:57.000Z</updated>
+      <summary>給不更新的 App Ops 恢復功能</summary>
+    </entry>
+    <entry>
+      <title>Hotaro26/brik</title>
+      <link href="https://github.com/Hotaro26/brik"/>
+      <id>https://github.com/Hotaro26/brik</id>
+      <updated>2026-12-01T04:26:18.000Z</updated>
+      <summary>Offline, strict, bypass-resistant Android app blocker using ADB/Shizuku &amp; Device Policy Manager to eliminate digital distractions. </summary>
+    </entry>
+    <entry>
+      <title>laobinggunzhao-lab/TimerRoot-Next</title>
+      <link href="https://github.com/laobinggunzhao-lab/TimerRoot-Next"/>
+      <id>https://github.com/laobinggunzhao-lab/TimerRoot-Next</id>
+      <updated>2026-12-06T14:26:45.000Z</updated>
+      <summary>TimerRoot Next · CVE-2026-98260 POSIX timer UAF · 完整源码（native exploit + Android app）· 提权 10 秒内完成</summary>
+    </entry>
+    <entry>
+      <title>twixxty/RootRecents</title>
+      <link href="https://github.com/twixxty/RootRecents"/>
+      <id>https://github.com/twixxty/RootRecents</id>
+      <updated>2026-11-22T12:19:28.000Z</updated>
+      <summary>a third party standalone QuickSwitch replacement. </summary>
+    </entry>
+    <entry>
+      <title>vvjee799-tech/Floryx</title>
+      <link href="https://github.com/vvjee799-tech/Floryx"/>
+      <id>https://github.com/vvjee799-tech/Floryx</id>
+      <updated>2026-12-09T08:49:36.000Z</updated>
+      <summary>Autonomous multimodal AI agent on Android with screen vision, adaptive UI control, built-in Alpine Linux &amp; SAF workspace · Android 端侧自主多模态 AI 智能体</summary>
+    </entry>
+    <entry>
+      <title>cryndal-software/cryndal-files</title>
+      <link href="https://github.com/cryndal-software/cryndal-files"/>
+      <id>https://github.com/cryndal-software/cryndal-files</id>
+      <updated>2026-12-07T14:19:45.000Z</updated>
+      <summary>Cryndal Files — fast, simple Android file manager with Wi-Fi Direct, Wi-Fi and browser file transfer. Free, no ads, no tracking, MPL-2.0.</summary>
+    </entry>
+    <entry>
+      <title>dfdx047/LiquidFiles</title>
+      <link href="https://github.com/dfdx047/LiquidFiles"/>
+      <id>https://github.com/dfdx047/LiquidFiles</id>
+      <updated>2026-12-08T13:57:31.000Z</updated>
+      <summary></summary>
+    </entry>
+    <entry>
+      <title>diodiogod/bsp-d11-full-controls</title>
+      <link href="https://github.com/diodiogod/bsp-d11-full-controls"/>
+      <id>https://github.com/diodiogod/bsp-d11-full-controls</id>
+      <updated>2026-12-02T02:36:35.000Z</updated>
+      <summary>Use the BSP-D11 extra buttons as real Android inputs: guided APK, no-flash Shizuku helper, or native controls with analog triggers and rumble.</summary>
+    </entry>
+    <entry>
+      <title>heiyangpro/JumpBangBang</title>
+      <link href="https://github.com/heiyangpro/JumpBangBang"/>
+      <id>https://github.com/heiyangpro/JumpBangBang</id>
+      <updated>2026-12-09T09:26:55.000Z</updated>
+      <summary>红果短剧/抖音短剧 广告跳过助手</summary>
+    </entry>
+    <entry>
+      <title>lhj3432/Shizuku</title>
+      <link href="https://github.com/lhj3432/Shizuku"/>
+      <id>https://github.com/lhj3432/Shizuku</id>
+      <updated>2026-12-05T12:13:36.000Z</updated>
+      <summary>基于RikkaApps/Shizuku修改，另附分支方案，适配安卓17</summary>
+    </entry>
+</feed>
