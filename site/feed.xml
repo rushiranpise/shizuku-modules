@@ -3,9 +3,44 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-11T18:45:24.437Z</updated>
+  <updated>2026-12-12T17:28:12.843Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>Hy-ou/workbuddy-agent-apk</title>
+      <link href="https://github.com/Hy-ou/workbuddy-agent-apk"/>
+      <id>https://github.com/Hy-ou/workbuddy-agent-apk</id>
+      <updated>2026-12-12T12:43:33.000Z</updated>
+      <summary></summary>
+    </entry>
+    <entry>
+      <title>LiuYang-Y/one-step</title>
+      <link href="https://github.com/LiuYang-Y/one-step"/>
+      <id>https://github.com/LiuYang-Y/one-step</id>
+      <updated>2026-12-12T08:06:23.000Z</updated>
+      <summary>Android 多窗口工作区：基于 Virtual Display 的多应用并行、跨窗口触控与内容拖放</summary>
+    </entry>
+    <entry>
+      <title>czeyu31/RecentsHider</title>
+      <link href="https://github.com/czeyu31/RecentsHider"/>
+      <id>https://github.com/czeyu31/RecentsHider</id>
+      <updated>2026-12-01T23:56:23.000Z</updated>
+      <summary>Hide apps from recent tasks using Shizuku - Android</summary>
+    </entry>
+    <entry>
+      <title>ArchFinder/One-Store</title>
+      <link href="https://github.com/ArchFinder/One-Store"/>
+      <id>https://github.com/ArchFinder/One-Store</id>
+      <updated>2026-12-12T13:54:24.000Z</updated>
+      <summary>An open-source port of Aurora Store for Android TV &amp; Google TV, combining Google Play, GitHub TV releases, and F-Droid TV apps in a 10-foot Jetpack Compose UI with Shizuku support.</summary>
+    </entry>
+    <entry>
+      <title>yhdmgf/via</title>
+      <link href="https://github.com/yhdmgf/via"/>
+      <id>https://github.com/yhdmgf/via</id>
+      <updated>2026-12-12T08:01:49.000Z</updated>
+      <summary>在手机上给 Via 浏览器集成 BetterVia 模块并现场签名出包的 Android 工具（Kotlin + LSPatch 集成模式）</summary>
+    </entry>
     <entry>
       <title>Zer0Qing/Mulin</title>
       <link href="https://github.com/Zer0Qing/Mulin"/>
@@ -31,7 +66,7 @@
       <title>BruhMeh/pocket-bolts</title>
       <link href="https://github.com/BruhMeh/pocket-bolts"/>
       <id>https://github.com/BruhMeh/pocket-bolts</id>
-      <updated>2026-12-11T01:07:41.000Z</updated>
+      <updated>2026-12-12T14:55:46.000Z</updated>
       <summary>Pocket Bolts: sets up RetroArch and standalone emulators on AYANEO and Konkr Android handhelds, driven by the built-in controller. Unofficial.</summary>
     </entry>
     <entry>
@@ -80,14 +115,14 @@
       <title>Buddy-Further/hachimia</title>
       <link href="https://github.com/Buddy-Further/hachimia"/>
       <id>https://github.com/Buddy-Further/hachimia</id>
-      <updated>2026-12-11T07:38:18.000Z</updated>
+      <updated>2026-12-12T11:58:47.000Z</updated>
       <summary>Turn your Android phone into a local AI coding workstation: official Antigravity CLI + DeepSeek/OpenAI/Gemini, on-device APK builds &amp; ~250 Linux tools (no root), 144Hz UI, 10 langs, 0 telemetry.</summary>
     </entry>
     <entry>
       <title>CHen-YU-ZhoU/ZeroInterruptClicker</title>
       <link href="https://github.com/CHen-YU-ZhoU/ZeroInterruptClicker"/>
       <id>https://github.com/CHen-YU-ZhoU/ZeroInterruptClicker</id>
-      <updated>2026-12-10T15:37:17.000Z</updated>
+      <updated>2026-12-12T11:12:07.000Z</updated>
       <summary>安卓连点器。Android hardware-level zero-interrupt auto clicker powered by Shizuku TouchMux, Material Design 3 UI, preset schemes and foldable capsule overlay.</summary>
     </entry>
     <entry>
@@ -180,40 +215,5 @@
       <id>https://github.com/vvjee799-tech/Floryx</id>
       <updated>2026-12-09T08:49:36.000Z</updated>
       <summary>Autonomous multimodal AI agent on Android with screen vision, adaptive UI control, built-in Alpine Linux &amp; SAF workspace · Android 端侧自主多模态 AI 智能体</summary>
-    </entry>
-    <entry>
-      <title>cryndal-software/cryndal-files</title>
-      <link href="https://github.com/cryndal-software/cryndal-files"/>
-      <id>https://github.com/cryndal-software/cryndal-files</id>
-      <updated>2026-12-07T14:19:45.000Z</updated>
-      <summary>Cryndal Files — fast, simple Android file manager with Wi-Fi Direct, Wi-Fi and browser file transfer. Free, no ads, no tracking, MPL-2.0.</summary>
-    </entry>
-    <entry>
-      <title>dfdx047/LiquidFiles</title>
-      <link href="https://github.com/dfdx047/LiquidFiles"/>
-      <id>https://github.com/dfdx047/LiquidFiles</id>
-      <updated>2026-12-08T13:57:31.000Z</updated>
-      <summary></summary>
-    </entry>
-    <entry>
-      <title>diodiogod/bsp-d11-full-controls</title>
-      <link href="https://github.com/diodiogod/bsp-d11-full-controls"/>
-      <id>https://github.com/diodiogod/bsp-d11-full-controls</id>
-      <updated>2026-12-02T02:36:35.000Z</updated>
-      <summary>Use the BSP-D11 extra buttons as real Android inputs: guided APK, no-flash Shizuku helper, or native controls with analog triggers and rumble.</summary>
-    </entry>
-    <entry>
-      <title>heiyangpro/JumpBangBang</title>
-      <link href="https://github.com/heiyangpro/JumpBangBang"/>
-      <id>https://github.com/heiyangpro/JumpBangBang</id>
-      <updated>2026-12-09T09:26:55.000Z</updated>
-      <summary>红果短剧/抖音短剧 广告跳过助手</summary>
-    </entry>
-    <entry>
-      <title>lhj3432/Shizuku</title>
-      <link href="https://github.com/lhj3432/Shizuku"/>
-      <id>https://github.com/lhj3432/Shizuku</id>
-      <updated>2026-12-05T12:13:36.000Z</updated>
-      <summary>基于RikkaApps/Shizuku修改，另附分支方案，适配安卓17</summary>
     </entry>
 </feed>
