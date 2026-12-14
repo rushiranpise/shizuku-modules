@@ -3,36 +3,120 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-13T16:45:03.418Z</updated>
+  <updated>2026-12-14T18:03:23.443Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>zhixianio/botdrop-android</title>
+      <link href="https://github.com/zhixianio/botdrop-android"/>
+      <id>https://github.com/zhixianio/botdrop-android</id>
+      <updated>2026-12-14T12:19:39.000Z</updated>
+      <summary>Run AI agents on your Android phone — no terminal, no CLI, just a guided setup.</summary>
+    </entry>
+    <entry>
+      <title>chenshi723/hachineo</title>
+      <link href="https://github.com/chenshi723/hachineo"/>
+      <id>https://github.com/chenshi723/hachineo</id>
+      <updated>2026-12-14T06:24:05.000Z</updated>
+      <summary>Turn your Android phone into a local AI coding workstation: official Antigravity CLI (agy) + Gemini, Android 16+ Native Work Island, 329 no-root Linux tools, 144Hz pure-native UI, 10 langs, 0 telemetry.</summary>
+    </entry>
+    <entry>
+      <title>djjproject/a11ymcp</title>
+      <link href="https://github.com/djjproject/a11ymcp"/>
+      <id>https://github.com/djjproject/a11ymcp</id>
+      <updated>2026-12-14T16:42:38.000Z</updated>
+      <summary>android mcp server with shizuku &amp; tailscale funnel</summary>
+    </entry>
+    <entry>
+      <title>OneUI-Mods/sim-pilot</title>
+      <link href="https://github.com/OneUI-Mods/sim-pilot"/>
+      <id>https://github.com/OneUI-Mods/sim-pilot</id>
+      <updated>2026-12-14T15:52:14.000Z</updated>
+      <summary>Galaxy DSDV smart SIM failover with Shizuku and Material 3</summary>
+    </entry>
+    <entry>
+      <title>LittleMiaoo/CredSwitcher</title>
+      <link href="https://github.com/LittleMiaoo/CredSwitcher"/>
+      <id>https://github.com/LittleMiaoo/CredSwitcher</id>
+      <updated>2026-12-14T02:39:36.000Z</updated>
+      <summary>免 Root 切换 Android 通行密钥和密码自动填充服务 · Switch Android passkey and autofill providers without root</summary>
+    </entry>
+    <entry>
+      <title>xacnio/yamako</title>
+      <link href="https://github.com/xacnio/yamako"/>
+      <id>https://github.com/xacnio/yamako</id>
+      <updated>2026-12-14T16:46:59.000Z</updated>
+      <summary>Android app that downloads, patches and installs apps with Morphe patch bundles, and keeps them up to date automatically.</summary>
+    </entry>
+    <entry>
+      <title>Convbased/microphone</title>
+      <link href="https://github.com/Convbased/microphone"/>
+      <id>https://github.com/Convbased/microphone</id>
+      <updated>2026-12-13T17:06:04.000Z</updated>
+      <summary>A virtual microphone for real-time voice conversion on Android.</summary>
+    </entry>
+    <entry>
+      <title>mexxz-01/MexlerOSS</title>
+      <link href="https://github.com/mexxz-01/MexlerOSS"/>
+      <id>https://github.com/mexxz-01/MexlerOSS</id>
+      <updated>2026-12-12T09:26:26.000Z</updated>
+      <summary>MexlerOSS — Mobile penetration testing &amp; security research suite for Android powered by Kali Linux (arm64) with Root, Shizuku &amp; Rootless VM support</summary>
+    </entry>
+    <entry>
+      <title>Mini30933/Banyu</title>
+      <link href="https://github.com/Mini30933/Banyu"/>
+      <id>https://github.com/Mini30933/Banyu</id>
+      <updated>2026-12-14T09:12:09.000Z</updated>
+      <summary>伴语 Banyu — 开源 Android AI 伴侣：角色扮演陪聊（乙游向）+ 角色替你操控手机（无障碍/Shizuku/ADB），长期记忆、DeepSeek 记录导入、自备 API（BYOK），没电脑也能用。Open-source Android AI companion that roleplays and operates your phone.</summary>
+    </entry>
+    <entry>
+      <title>OneUI-Mods/OneUIModsManager</title>
+      <link href="https://github.com/OneUI-Mods/OneUIModsManager"/>
+      <id>https://github.com/OneUI-Mods/OneUIModsManager</id>
+      <updated>2026-12-14T15:44:09.000Z</updated>
+      <summary>Android app catalog and verified GitHub release updates for OneUI Mods</summary>
+    </entry>
+    <entry>
+      <title>Victorious93/VictorFiles</title>
+      <link href="https://github.com/Victorious93/VictorFiles"/>
+      <id>https://github.com/Victorious93/VictorFiles</id>
+      <updated>2026-12-13T16:34:49.000Z</updated>
+      <summary>Fast, standalone Android file manager with editors, archives, APK tools, network and cloud drives, a terminal, and root/Shizuku support.</summary>
+    </entry>
     <entry>
       <title>Haru762/BD2ToolsBox</title>
       <link href="https://github.com/Haru762/BD2ToolsBox"/>
       <id>https://github.com/Haru762/BD2ToolsBox</id>
-      <updated>2026-12-13T14:18:47.000Z</updated>
+      <updated>2026-12-14T16:22:41.000Z</updated>
       <summary>Brown Dust 2 安卓端工具箱：本地 Mod 预览、转换与装入，内置攻略阅读与兑换码批量领取。</summary>
+    </entry>
+    <entry>
+      <title>XTelegram/MemeMic</title>
+      <link href="https://github.com/XTelegram/MemeMic"/>
+      <id>https://github.com/XTelegram/MemeMic</id>
+      <updated>2026-12-05T02:06:23.000Z</updated>
+      <summary>Meme soundboard for Android that plays sounds straight into your game mic: Free Fire, PUBG Mobile, BGMI, CODM, Discord &amp; more. No root (Shizuku).</summary>
+    </entry>
+    <entry>
+      <title>Dounx/pico-box</title>
+      <link href="https://github.com/Dounx/pico-box"/>
+      <id>https://github.com/Dounx/pico-box</id>
+      <updated>2026-12-14T15:18:36.000Z</updated>
+      <summary>PicoBox — PICO Space Pro (B3110/swan) temporary root &amp; KernelSU toolbox: Shizuku shell channel + CVE-2026-99491 temp root daemon + KernelSU LKM late-load</summary>
     </entry>
     <entry>
       <title>hsd221/android-phone-bridge</title>
       <link href="https://github.com/hsd221/android-phone-bridge"/>
       <id>https://github.com/hsd221/android-phone-bridge</id>
-      <updated>2026-12-13T11:11:22.000Z</updated>
+      <updated>2026-12-14T17:28:33.000Z</updated>
       <summary>Low-token, no-root MCP bridge for AI agents on Android — works over cellular/Wi-Fi with per-app permissions. | 低 Token、免 Root、流量可用且支持分应用控权的安卓 MCP 桥</summary>
     </entry>
     <entry>
       <title>soka575-wawa/WAWIctrl</title>
       <link href="https://github.com/soka575-wawa/WAWIctrl"/>
       <id>https://github.com/soka575-wawa/WAWIctrl</id>
-      <updated>2026-12-13T10:17:49.000Z</updated>
+      <updated>2026-12-14T04:32:21.000Z</updated>
       <summary>Use a Nintendo 3DS as a wireless controller for Android over local Wi-Fi.</summary>
-    </entry>
-    <entry>
-      <title>Dounx/pico-box</title>
-      <link href="https://github.com/Dounx/pico-box"/>
-      <id>https://github.com/Dounx/pico-box</id>
-      <updated>2026-12-12T11:30:29.000Z</updated>
-      <summary>PicoBox — PICO Space Pro (B3110/swan) temporary root &amp; KernelSU toolbox: Shizuku shell channel + CVE-2026-99491 temp root daemon + KernelSU LKM late-load</summary>
     </entry>
     <entry>
       <title>Kryvanta/Virexon</title>
@@ -47,13 +131,6 @@
       <id>https://github.com/R-Dilipkumar/offline-android-harness</id>
       <updated>2026-12-12T23:19:59.000Z</updated>
       <summary>Rodeai — an offline AI agent harness for Android that writes its own tools. Ask for anything: it works out the steps, runs them on your phone, and saves what worked as a new tool. Gemma 4 on-device via llama.cpp, any GGUF. Intents, Shizuku, Termux. No cloud, no API keys, no root.</summary>
-    </entry>
-    <entry>
-      <title>XTelegram/MemeMic</title>
-      <link href="https://github.com/XTelegram/MemeMic"/>
-      <id>https://github.com/XTelegram/MemeMic</id>
-      <updated>2026-12-05T02:06:23.000Z</updated>
-      <summary>Meme soundboard for Android that plays sounds straight into your game mic: Free Fire, PUBG Mobile, BGMI, CODM, Discord &amp; more. No root (Shizuku).</summary>
     </entry>
     <entry>
       <title>princessbublgum03-alt/ShizuBoost</title>
@@ -73,7 +150,7 @@
       <title>LiuYang-Y/one-step</title>
       <link href="https://github.com/LiuYang-Y/one-step"/>
       <id>https://github.com/LiuYang-Y/one-step</id>
-      <updated>2026-12-12T08:06:23.000Z</updated>
+      <updated>2026-12-14T05:41:53.000Z</updated>
       <summary>Android 多窗口工作区：基于 Virtual Display 的多应用并行、跨窗口触控与内容拖放</summary>
     </entry>
     <entry>
@@ -94,7 +171,7 @@
       <title>yhdmgf/via</title>
       <link href="https://github.com/yhdmgf/via"/>
       <id>https://github.com/yhdmgf/via</id>
-      <updated>2026-12-12T08:01:49.000Z</updated>
+      <updated>2026-12-14T15:11:22.000Z</updated>
       <summary>在手机上给 Via 浏览器集成 BetterVia 模块并现场签名出包的 Android 工具（Kotlin + LSPatch 集成模式）</summary>
     </entry>
     <entry>
@@ -115,8 +192,8 @@
       <title>pixelpulsegb/aura-island</title>
       <link href="https://github.com/pixelpulsegb/aura-island"/>
       <id>https://github.com/pixelpulsegb/aura-island</id>
-      <updated>2026-12-13T15:17:20.000Z</updated>
-      <summary>Material 3 Expressive Dynamic Island for Android 12+: 11 live cards, inline reply, charging ring &amp; 14 offline pixel pets</summary>
+      <updated>2026-12-14T07:46:57.000Z</updated>
+      <summary>Material 3 Expressive, 100% offline Dynamic Island for Android 12+ with 11 live cards, split pill, inline quick-reply, and 14 pixel &amp; smooth-vector pet companions.</summary>
     </entry>
     <entry>
       <title>BruhMeh/pocket-bolts</title>
@@ -138,82 +215,5 @@
       <id>https://github.com/NaomizChill/WaveBridge</id>
       <updated>2026-12-07T13:01:12.000Z</updated>
       <summary>Stream Android phone audio, artwork, synced LRCLIB lyrics, and playback controls to Android TV over LAN TCP or Bluetooth RFCOMM.</summary>
-    </entry>
-    <entry>
-      <title>neverleftdevs/DeviceInfo</title>
-      <link href="https://github.com/neverleftdevs/DeviceInfo"/>
-      <id>https://github.com/neverleftdevs/DeviceInfo</id>
-      <updated>2026-12-09T16:12:49.000Z</updated>
-      <summary>Android, Device Info, Device Diagnostics, System Information, Hardware, Root Detection, Shizuku, Open Source.</summary>
-    </entry>
-    <entry>
-      <title>Yhoanes/yhoanes.github.io</title>
-      <link href="https://github.com/Yhoanes/yhoanes.github.io"/>
-      <id>https://github.com/Yhoanes/yhoanes.github.io</id>
-      <updated>2026-12-09T02:15:50.000Z</updated>
-      <summary>Official Website &amp; Documentation Hub for Yhoanes's 11 Native ARM64 Android Agentic IDEs &amp; Gateways (Antigravity, OpenCode, Claude, Codex, DeepSeek, ZCode, OpenClaw, Hermes, Qwen, Kimi &amp; MiniMax) + 17 Rust MCP Plugins</summary>
-    </entry>
-    <entry>
-      <title>Alirezazxi/PadExplorer</title>
-      <link href="https://github.com/Alirezazxi/PadExplorer"/>
-      <id>https://github.com/Alirezazxi/PadExplorer</id>
-      <updated>2026-12-11T15:58:43.000Z</updated>
-      <summary>Offline-first Android file manager &amp; recursive storage analyzer for Xiaomi HyperOS/MIUI and Android 8–16+ devices. Inspects Android/data &amp; Android/obb without root via Shizuku &amp; SAF, with instant Persian (RTL)/English UI, Open With, and ZIP tools.</summary>
-    </entry>
-    <entry>
-      <title>headlink-app/headlink</title>
-      <link href="https://github.com/headlink-app/headlink"/>
-      <id>https://github.com/headlink-app/headlink</id>
-      <updated>2026-12-10T17:34:55.000Z</updated>
-      <summary>Open-source phone side of the CarbitLink/EasyConn projection protocol: your Android phone's dashboard and native apps on Chinese head units, over USB or Wi‑Fi, without the official app.</summary>
-    </entry>
-    <entry>
-      <title>ken-0819/NRFR-Pro</title>
-      <link href="https://github.com/ken-0819/NRFR-Pro"/>
-      <id>https://github.com/ken-0819/NRFR-Pro</id>
-      <updated>2026-12-13T14:29:26.000Z</updated>
-      <summary>NRFR Pro（非官方社区衍生重构版，致敬原作者 Antkites / Ackites/Nrfr，Apache-2.0）— 专为 Android 14/15/16/17 深度适配的 Root + Shizuku 双引擎 SIM 国家码与运营商无痕修改工具</summary>
-    </entry>
-    <entry>
-      <title>Buddy-Further/hachimia</title>
-      <link href="https://github.com/Buddy-Further/hachimia"/>
-      <id>https://github.com/Buddy-Further/hachimia</id>
-      <updated>2026-12-13T14:19:32.000Z</updated>
-      <summary>Turn your Android phone into a local AI coding workstation: official Antigravity CLI + DeepSeek/OpenAI/Gemini, on-device APK builds &amp; ~330 Linux tools (no root), 144Hz UI, 10 langs, 0 telemetry.</summary>
-    </entry>
-    <entry>
-      <title>CHen-YU-ZhoU/ZeroInterruptClicker</title>
-      <link href="https://github.com/CHen-YU-ZhoU/ZeroInterruptClicker"/>
-      <id>https://github.com/CHen-YU-ZhoU/ZeroInterruptClicker</id>
-      <updated>2026-12-13T06:19:02.000Z</updated>
-      <summary>安卓连点器。Android hardware-level zero-interrupt auto clicker powered by Shizuku TouchMux, Material Design 3 UI, preset schemes and foldable capsule overlay.</summary>
-    </entry>
-    <entry>
-      <title>Darkaxt/SmartWiFi</title>
-      <link href="https://github.com/Darkaxt/SmartWiFi"/>
-      <id>https://github.com/Darkaxt/SmartWiFi</id>
-      <updated>2026-12-05T09:48:24.000Z</updated>
-      <summary>Keeps Android on the best saved Wi-Fi network by signal strength and band (Shizuku)</summary>
-    </entry>
-    <entry>
-      <title>HmnDev-Tech/Shevery-API</title>
-      <link href="https://github.com/HmnDev-Tech/Shevery-API"/>
-      <id>https://github.com/HmnDev-Tech/Shevery-API</id>
-      <updated>2026-11-29T15:40:14.000Z</updated>
-      <summary>New API of Shevery that faster than Shizuku API</summary>
-    </entry>
-    <entry>
-      <title>michinini/aurora-keep</title>
-      <link href="https://github.com/michinini/aurora-keep"/>
-      <id>https://github.com/michinini/aurora-keep</id>
-      <updated>2026-12-10T13:16:37.000Z</updated>
-      <summary>Keep an Android app or game alive in a persistent Shizuku virtual display daemon — with live home preview, auto-rotation, real FPS &amp; net speed, and optional auto-tap (no root).</summary>
-    </entry>
-    <entry>
-      <title>Ultra-Guru/Aroxagent</title>
-      <link href="https://github.com/Ultra-Guru/Aroxagent"/>
-      <id>https://github.com/Ultra-Guru/Aroxagent</id>
-      <updated>2026-12-06T09:07:19.000Z</updated>
-      <summary>🤖 An autonomous AI agent that lives entirely on your Android device — 228 tools · PRoot Ubuntu terminal · bionic memory (cs-mem) · BYO-LLM. No server. No PC.</summary>
     </entry>
 </feed>
