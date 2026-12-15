@@ -3,15 +3,85 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-14T18:03:23.443Z</updated>
+  <updated>2026-12-15T22:16:48.778Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>lokey-t/lanlink</title>
+      <link href="https://github.com/lokey-t/lanlink"/>
+      <id>https://github.com/lokey-t/lanlink</id>
+      <updated>2026-12-15T14:35:13.000Z</updated>
+      <summary>LanLink 是一款支持 Windows、macOS 和 Android 的跨平台局域网协同工具，提供键鼠共享、远程桌面控制、剪贴板同步和文件传输功能。无需注册账号，设备通过局域网直连，让电脑与手机高效协作。LanLink is a cross-platform LAN collaboration tool for Windows, macOS, and Android, featuring keyboard and mouse sharing, remote desktop control, clipboard synchronization, and file transfer. Con</summary>
+    </entry>
+    <entry>
+      <title>ShellMerchant/toolbox-for-minecraft</title>
+      <link href="https://github.com/ShellMerchant/toolbox-for-minecraft"/>
+      <id>https://github.com/ShellMerchant/toolbox-for-minecraft</id>
+      <updated>2026-12-15T14:03:26.000Z</updated>
+      <summary>Toolbox For Minecraft 1.19.4 pre-configured environment, ready for quick deployment on professional desktop software utility configuration...</summary>
+    </entry>
+    <entry>
+      <title>ttabouch12/simbridge</title>
+      <link href="https://github.com/ttabouch12/simbridge"/>
+      <id>https://github.com/ttabouch12/simbridge</id>
+      <updated>2026-12-15T04:05:34.000Z</updated>
+      <summary>Use your phone's SIM on another Android phone over Wi-Fi: calls in the system Phone app, texts, MMS, and live call translation (19 languages). No root, no server, no cloud.</summary>
+    </entry>
+    <entry>
+      <title>shreyagarwal72/gitswift</title>
+      <link href="https://github.com/shreyagarwal72/gitswift"/>
+      <id>https://github.com/shreyagarwal72/gitswift</id>
+      <updated>2026-12-15T19:29:45.000Z</updated>
+      <summary>Fast, unofficial GitHub client for Android — review PRs, watch Actions, install release APKs, and triage notifications.</summary>
+    </entry>
+    <entry>
+      <title>Venompool888/FluidCapsule</title>
+      <link href="https://github.com/Venompool888/FluidCapsule"/>
+      <id>https://github.com/Venompool888/FluidCapsule</id>
+      <updated>2026-12-15T16:02:41.000Z</updated>
+      <summary>Turn Android notifications into interactive ColorOS Fluid Cloud capsules.</summary>
+    </entry>
+    <entry>
+      <title>Convbased/convbased-app</title>
+      <link href="https://github.com/Convbased/convbased-app"/>
+      <id>https://github.com/Convbased/convbased-app</id>
+      <updated>2026-12-15T09:50:11.000Z</updated>
+      <summary>A virtual microphone for real-time voice conversion on Android.</summary>
+    </entry>
+    <entry>
+      <title>michinini/aurora-float</title>
+      <link href="https://github.com/michinini/aurora-float"/>
+      <id>https://github.com/michinini/aurora-float</id>
+      <updated>2026-12-12T13:01:56.000Z</updated>
+      <summary>Lightweight edge sidebar and floating windows for Android 11+ phones without native freeform support. Powered by Shizuku (no root).</summary>
+    </entry>
+    <entry>
+      <title>nyb0406/spicepatch</title>
+      <link href="https://github.com/nyb0406/spicepatch"/>
+      <id>https://github.com/nyb0406/spicepatch</id>
+      <updated>2026-12-13T22:50:28.000Z</updated>
+      <summary>Spicetify-like customization patcher for Android Spotify (no root)</summary>
+    </entry>
+    <entry>
+      <title>thesajidalam/coloroslab</title>
+      <link href="https://github.com/thesajidalam/coloroslab"/>
+      <id>https://github.com/thesajidalam/coloroslab</id>
+      <updated>2026-12-15T16:25:01.000Z</updated>
+      <summary>Independent ColorOS customization app for OPPO, OnePlus and realme with Shizuku, optional root and a living feature catalog.</summary>
+    </entry>
     <entry>
       <title>zhixianio/botdrop-android</title>
       <link href="https://github.com/zhixianio/botdrop-android"/>
       <id>https://github.com/zhixianio/botdrop-android</id>
       <updated>2026-12-14T12:19:39.000Z</updated>
       <summary>Run AI agents on your Android phone — no terminal, no CLI, just a guided setup.</summary>
+    </entry>
+    <entry>
+      <title>djjproject/a11ymcp</title>
+      <link href="https://github.com/djjproject/a11ymcp"/>
+      <id>https://github.com/djjproject/a11ymcp</id>
+      <updated>2026-12-15T16:38:25.000Z</updated>
+      <summary>android mcp server with shizuku &amp; tailscale funnel</summary>
     </entry>
     <entry>
       <title>chenshi723/hachineo</title>
@@ -21,11 +91,11 @@
       <summary>Turn your Android phone into a local AI coding workstation: official Antigravity CLI (agy) + Gemini, Android 16+ Native Work Island, 329 no-root Linux tools, 144Hz pure-native UI, 10 langs, 0 telemetry.</summary>
     </entry>
     <entry>
-      <title>djjproject/a11ymcp</title>
-      <link href="https://github.com/djjproject/a11ymcp"/>
-      <id>https://github.com/djjproject/a11ymcp</id>
-      <updated>2026-12-14T16:42:38.000Z</updated>
-      <summary>android mcp server with shizuku &amp; tailscale funnel</summary>
+      <title>LittleMiaoo/CredSwitcher</title>
+      <link href="https://github.com/LittleMiaoo/CredSwitcher"/>
+      <id>https://github.com/LittleMiaoo/CredSwitcher</id>
+      <updated>2026-12-14T02:39:36.000Z</updated>
+      <summary>免 Root 切换 Android 通行密钥和密码自动填充服务 · Switch Android passkey and autofill providers without root</summary>
     </entry>
     <entry>
       <title>OneUI-Mods/sim-pilot</title>
@@ -35,17 +105,17 @@
       <summary>Galaxy DSDV smart SIM failover with Shizuku and Material 3</summary>
     </entry>
     <entry>
-      <title>LittleMiaoo/CredSwitcher</title>
-      <link href="https://github.com/LittleMiaoo/CredSwitcher"/>
-      <id>https://github.com/LittleMiaoo/CredSwitcher</id>
-      <updated>2026-12-14T02:39:36.000Z</updated>
-      <summary>免 Root 切换 Android 通行密钥和密码自动填充服务 · Switch Android passkey and autofill providers without root</summary>
+      <title>mexxz-01/MexlerOSS</title>
+      <link href="https://github.com/mexxz-01/MexlerOSS"/>
+      <id>https://github.com/mexxz-01/MexlerOSS</id>
+      <updated>2026-12-12T09:26:26.000Z</updated>
+      <summary>MexlerOSS — Mobile penetration testing &amp; security research suite for Android powered by Kali Linux (arm64) with Root, Shizuku &amp; Rootless VM support</summary>
     </entry>
     <entry>
       <title>xacnio/yamako</title>
       <link href="https://github.com/xacnio/yamako"/>
       <id>https://github.com/xacnio/yamako</id>
-      <updated>2026-12-14T16:46:59.000Z</updated>
+      <updated>2026-12-15T11:45:40.000Z</updated>
       <summary>Android app that downloads, patches and installs apps with Morphe patch bundles, and keeps them up to date automatically.</summary>
     </entry>
     <entry>
@@ -54,13 +124,6 @@
       <id>https://github.com/Convbased/microphone</id>
       <updated>2026-12-13T17:06:04.000Z</updated>
       <summary>A virtual microphone for real-time voice conversion on Android.</summary>
-    </entry>
-    <entry>
-      <title>mexxz-01/MexlerOSS</title>
-      <link href="https://github.com/mexxz-01/MexlerOSS"/>
-      <id>https://github.com/mexxz-01/MexlerOSS</id>
-      <updated>2026-12-12T09:26:26.000Z</updated>
-      <summary>MexlerOSS — Mobile penetration testing &amp; security research suite for Android powered by Kali Linux (arm64) with Root, Shizuku &amp; Rootless VM support</summary>
     </entry>
     <entry>
       <title>Mini30933/Banyu</title>
@@ -87,15 +150,8 @@
       <title>Haru762/BD2ToolsBox</title>
       <link href="https://github.com/Haru762/BD2ToolsBox"/>
       <id>https://github.com/Haru762/BD2ToolsBox</id>
-      <updated>2026-12-14T16:22:41.000Z</updated>
+      <updated>2026-12-15T19:59:44.000Z</updated>
       <summary>Brown Dust 2 安卓端工具箱：本地 Mod 预览、转换与装入，内置攻略阅读与兑换码批量领取。</summary>
-    </entry>
-    <entry>
-      <title>XTelegram/MemeMic</title>
-      <link href="https://github.com/XTelegram/MemeMic"/>
-      <id>https://github.com/XTelegram/MemeMic</id>
-      <updated>2026-12-05T02:06:23.000Z</updated>
-      <summary>Meme soundboard for Android that plays sounds straight into your game mic: Free Fire, PUBG Mobile, BGMI, CODM, Discord &amp; more. No root (Shizuku).</summary>
     </entry>
     <entry>
       <title>Dounx/pico-box</title>
@@ -105,17 +161,24 @@
       <summary>PicoBox — PICO Space Pro (B3110/swan) temporary root &amp; KernelSU toolbox: Shizuku shell channel + CVE-2026-99491 temp root daemon + KernelSU LKM late-load</summary>
     </entry>
     <entry>
+      <title>XTelegram/MemeMic</title>
+      <link href="https://github.com/XTelegram/MemeMic"/>
+      <id>https://github.com/XTelegram/MemeMic</id>
+      <updated>2026-12-05T02:06:23.000Z</updated>
+      <summary>Meme soundboard for Android that plays sounds straight into your game mic: Free Fire, PUBG Mobile, BGMI, CODM, Discord &amp; more. No root (Shizuku).</summary>
+    </entry>
+    <entry>
       <title>hsd221/android-phone-bridge</title>
       <link href="https://github.com/hsd221/android-phone-bridge"/>
       <id>https://github.com/hsd221/android-phone-bridge</id>
-      <updated>2026-12-14T17:28:33.000Z</updated>
+      <updated>2026-12-15T13:22:50.000Z</updated>
       <summary>Low-token, no-root MCP bridge for AI agents on Android — works over cellular/Wi-Fi with per-app permissions. | 低 Token、免 Root、流量可用且支持分应用控权的安卓 MCP 桥</summary>
     </entry>
     <entry>
       <title>soka575-wawa/WAWIctrl</title>
       <link href="https://github.com/soka575-wawa/WAWIctrl"/>
       <id>https://github.com/soka575-wawa/WAWIctrl</id>
-      <updated>2026-12-14T04:32:21.000Z</updated>
+      <updated>2026-12-15T21:56:03.000Z</updated>
       <summary>Use a Nintendo 3DS as a wireless controller for Android over local Wi-Fi.</summary>
     </entry>
     <entry>
@@ -143,7 +206,7 @@
       <title>Hy-ou/workbuddy-agent-apk</title>
       <link href="https://github.com/Hy-ou/workbuddy-agent-apk"/>
       <id>https://github.com/Hy-ou/workbuddy-agent-apk</id>
-      <updated>2026-12-12T12:43:33.000Z</updated>
+      <updated>2026-12-15T13:53:13.000Z</updated>
       <summary></summary>
     </entry>
     <entry>
@@ -152,68 +215,5 @@
       <id>https://github.com/LiuYang-Y/one-step</id>
       <updated>2026-12-14T05:41:53.000Z</updated>
       <summary>Android 多窗口工作区：基于 Virtual Display 的多应用并行、跨窗口触控与内容拖放</summary>
-    </entry>
-    <entry>
-      <title>czeyu31/RecentsHider</title>
-      <link href="https://github.com/czeyu31/RecentsHider"/>
-      <id>https://github.com/czeyu31/RecentsHider</id>
-      <updated>2026-12-01T23:56:23.000Z</updated>
-      <summary>Hide apps from recent tasks using Shizuku - Android</summary>
-    </entry>
-    <entry>
-      <title>ArchFinder/One-Store</title>
-      <link href="https://github.com/ArchFinder/One-Store"/>
-      <id>https://github.com/ArchFinder/One-Store</id>
-      <updated>2026-12-12T13:54:24.000Z</updated>
-      <summary>An open-source port of Aurora Store for Android TV &amp; Google TV, combining Google Play, GitHub TV releases, and F-Droid TV apps in a 10-foot Jetpack Compose UI with Shizuku support.</summary>
-    </entry>
-    <entry>
-      <title>yhdmgf/via</title>
-      <link href="https://github.com/yhdmgf/via"/>
-      <id>https://github.com/yhdmgf/via</id>
-      <updated>2026-12-14T15:11:22.000Z</updated>
-      <summary>在手机上给 Via 浏览器集成 BetterVia 模块并现场签名出包的 Android 工具（Kotlin + LSPatch 集成模式）</summary>
-    </entry>
-    <entry>
-      <title>Zer0Qing/Mulin</title>
-      <link href="https://github.com/Zer0Qing/Mulin"/>
-      <id>https://github.com/Zer0Qing/Mulin</id>
-      <updated>2026-12-11T12:41:06.000Z</updated>
-      <summary>Mulin (沐聆) is a local-first AI assistant for Android. Connect your models, keep chats and memory on your device, and automate everyday tasks. | 沐聆是本地优先的 Android AI 助手：接入自选模型，在设备上保留对话和记忆，并自动化日常任务。</summary>
-    </entry>
-    <entry>
-      <title>haddockseyes/android-tiling-wm</title>
-      <link href="https://github.com/haddockseyes/android-tiling-wm"/>
-      <id>https://github.com/haddockseyes/android-tiling-wm</id>
-      <updated>2026-08-31T19:45:03.000Z</updated>
-      <summary>WIP proof-of-concept: i3/Hyprland-style tiling window manager for Android phones, no root (Shizuku + AccessibilityService). Interface not stable yet.</summary>
-    </entry>
-    <entry>
-      <title>pixelpulsegb/aura-island</title>
-      <link href="https://github.com/pixelpulsegb/aura-island"/>
-      <id>https://github.com/pixelpulsegb/aura-island</id>
-      <updated>2026-12-14T07:46:57.000Z</updated>
-      <summary>Material 3 Expressive, 100% offline Dynamic Island for Android 12+ with 11 live cards, split pill, inline quick-reply, and 14 pixel &amp; smooth-vector pet companions.</summary>
-    </entry>
-    <entry>
-      <title>BruhMeh/pocket-bolts</title>
-      <link href="https://github.com/BruhMeh/pocket-bolts"/>
-      <id>https://github.com/BruhMeh/pocket-bolts</id>
-      <updated>2026-12-13T09:50:08.000Z</updated>
-      <summary>Pocket Bolts: sets up RetroArch and standalone emulators on AYANEO and Konkr Android handhelds, driven by the built-in controller. Unofficial.</summary>
-    </entry>
-    <entry>
-      <title>ericbruggema/TaskBarStats-for-Android</title>
-      <link href="https://github.com/ericbruggema/TaskBarStats-for-Android"/>
-      <id>https://github.com/ericbruggema/TaskBarStats-for-Android</id>
-      <updated>2026-12-11T14:46:25.000Z</updated>
-      <summary>Live system stats for Android: dashboard, cockpit, widgets, status bar icons, data use, processes and cache. Companion of TaskbarStats (Windows).</summary>
-    </entry>
-    <entry>
-      <title>NaomizChill/WaveBridge</title>
-      <link href="https://github.com/NaomizChill/WaveBridge"/>
-      <id>https://github.com/NaomizChill/WaveBridge</id>
-      <updated>2026-12-07T13:01:12.000Z</updated>
-      <summary>Stream Android phone audio, artwork, synced LRCLIB lyrics, and playback controls to Android TV over LAN TCP or Bluetooth RFCOMM.</summary>
     </entry>
 </feed>
