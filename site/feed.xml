@@ -3,9 +3,44 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-15T22:16:48.778Z</updated>
+  <updated>2026-12-16T13:47:54.255Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>colonelpanic8/freefall</title>
+      <link href="https://github.com/colonelpanic8/freefall"/>
+      <id>https://github.com/colonelpanic8/freefall</id>
+      <updated>2026-12-16T12:28:45.000Z</updated>
+      <summary>Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, Kotlin and WebRTC.</summary>
+    </entry>
+    <entry>
+      <title>infycat/android-antigravity-pro</title>
+      <link href="https://github.com/infycat/android-antigravity-pro"/>
+      <id>https://github.com/infycat/android-antigravity-pro</id>
+      <updated>2026-12-16T13:37:58.000Z</updated>
+      <summary>非官方 Antigravity Android 增強客戶端：多帳戶、系統提示詞、Orchestrator 與用量分析。預覽版 APK 見 Releases。</summary>
+    </entry>
+    <entry>
+      <title>Dytchem/honor-pad-v8pro-gms</title>
+      <link href="https://github.com/Dytchem/honor-pad-v8pro-gms"/>
+      <id>https://github.com/Dytchem/honor-pad-v8pro-gms</id>
+      <updated>2026-12-16T12:24:43.000Z</updated>
+      <summary>Native GMS &amp; Google Play recovery for HONOR Pad V8 Pro (ROD-W09, MagicOS 8 / Android 14): standalone helper app, systemless bind-mount scripts and reproducible guide. Official Google Play only; no Aurora Store/F-Droid; no Play Integrity fix.</summary>
+    </entry>
+    <entry>
+      <title>1Alcazer/opencode-rune-android</title>
+      <link href="https://github.com/1Alcazer/opencode-rune-android"/>
+      <id>https://github.com/1Alcazer/opencode-rune-android</id>
+      <updated>2026-12-16T02:50:27.000Z</updated>
+      <summary>Native ARM64 Android port of OpenCode Rune (Rust + Rune GPU + Ghostty VT) with 16KB-aligned APK</summary>
+    </entry>
+    <entry>
+      <title>Herbertbuilds/GameZ</title>
+      <link href="https://github.com/Herbertbuilds/GameZ"/>
+      <id>https://github.com/Herbertbuilds/GameZ</id>
+      <updated>2026-12-13T14:02:23.000Z</updated>
+      <summary>Shizuku-powered gaming boost sidebar for Android: applies your chosen system tweaks when a game opens and restores them when you leave.</summary>
+    </entry>
     <entry>
       <title>lokey-t/lanlink</title>
       <link href="https://github.com/lokey-t/lanlink"/>
@@ -66,7 +101,7 @@
       <title>thesajidalam/coloroslab</title>
       <link href="https://github.com/thesajidalam/coloroslab"/>
       <id>https://github.com/thesajidalam/coloroslab</id>
-      <updated>2026-12-15T16:25:01.000Z</updated>
+      <updated>2026-12-16T12:34:42.000Z</updated>
       <summary>Independent ColorOS customization app for OPPO, OnePlus and realme with Shizuku, optional root and a living feature catalog.</summary>
     </entry>
     <entry>
@@ -77,18 +112,18 @@
       <summary>Run AI agents on your Android phone — no terminal, no CLI, just a guided setup.</summary>
     </entry>
     <entry>
-      <title>djjproject/a11ymcp</title>
-      <link href="https://github.com/djjproject/a11ymcp"/>
-      <id>https://github.com/djjproject/a11ymcp</id>
-      <updated>2026-12-15T16:38:25.000Z</updated>
-      <summary>android mcp server with shizuku &amp; tailscale funnel</summary>
-    </entry>
-    <entry>
       <title>chenshi723/hachineo</title>
       <link href="https://github.com/chenshi723/hachineo"/>
       <id>https://github.com/chenshi723/hachineo</id>
-      <updated>2026-12-14T06:24:05.000Z</updated>
+      <updated>2026-12-16T04:07:42.000Z</updated>
       <summary>Turn your Android phone into a local AI coding workstation: official Antigravity CLI (agy) + Gemini, Android 16+ Native Work Island, 329 no-root Linux tools, 144Hz pure-native UI, 10 langs, 0 telemetry.</summary>
+    </entry>
+    <entry>
+      <title>djjproject/a11ymcp</title>
+      <link href="https://github.com/djjproject/a11ymcp"/>
+      <id>https://github.com/djjproject/a11ymcp</id>
+      <updated>2026-12-16T13:16:29.000Z</updated>
+      <summary>android mcp server with shizuku &amp; tailscale funnel</summary>
     </entry>
     <entry>
       <title>LittleMiaoo/CredSwitcher</title>
@@ -112,6 +147,13 @@
       <summary>MexlerOSS — Mobile penetration testing &amp; security research suite for Android powered by Kali Linux (arm64) with Root, Shizuku &amp; Rootless VM support</summary>
     </entry>
     <entry>
+      <title>OneUI-Mods/OneUIModsManager</title>
+      <link href="https://github.com/OneUI-Mods/OneUIModsManager"/>
+      <id>https://github.com/OneUI-Mods/OneUIModsManager</id>
+      <updated>2026-12-14T15:44:09.000Z</updated>
+      <summary>Android app catalog and verified GitHub release updates for OneUI Mods</summary>
+    </entry>
+    <entry>
       <title>xacnio/yamako</title>
       <link href="https://github.com/xacnio/yamako"/>
       <id>https://github.com/xacnio/yamako</id>
@@ -133,13 +175,6 @@
       <summary>伴语 Banyu — 开源 Android AI 伴侣：角色扮演陪聊（乙游向）+ 角色替你操控手机（无障碍/Shizuku/ADB），长期记忆、DeepSeek 记录导入、自备 API（BYOK），没电脑也能用。Open-source Android AI companion that roleplays and operates your phone.</summary>
     </entry>
     <entry>
-      <title>OneUI-Mods/OneUIModsManager</title>
-      <link href="https://github.com/OneUI-Mods/OneUIModsManager"/>
-      <id>https://github.com/OneUI-Mods/OneUIModsManager</id>
-      <updated>2026-12-14T15:44:09.000Z</updated>
-      <summary>Android app catalog and verified GitHub release updates for OneUI Mods</summary>
-    </entry>
-    <entry>
       <title>Victorious93/VictorFiles</title>
       <link href="https://github.com/Victorious93/VictorFiles"/>
       <id>https://github.com/Victorious93/VictorFiles</id>
@@ -150,7 +185,7 @@
       <title>Haru762/BD2ToolsBox</title>
       <link href="https://github.com/Haru762/BD2ToolsBox"/>
       <id>https://github.com/Haru762/BD2ToolsBox</id>
-      <updated>2026-12-15T19:59:44.000Z</updated>
+      <updated>2026-12-16T13:28:17.000Z</updated>
       <summary>Brown Dust 2 安卓端工具箱：本地 Mod 预览、转换与装入，内置攻略阅读与兑换码批量领取。</summary>
     </entry>
     <entry>
@@ -180,40 +215,5 @@
       <id>https://github.com/soka575-wawa/WAWIctrl</id>
       <updated>2026-12-15T21:56:03.000Z</updated>
       <summary>Use a Nintendo 3DS as a wireless controller for Android over local Wi-Fi.</summary>
-    </entry>
-    <entry>
-      <title>Kryvanta/Virexon</title>
-      <link href="https://github.com/Kryvanta/Virexon"/>
-      <id>https://github.com/Kryvanta/Virexon</id>
-      <updated>2026-12-10T03:24:17.000Z</updated>
-      <summary>Run Windows apps, 3D games (Proton ARM64EC + Turnip + DXVK), and hybrid Root/Non-Root Windows 10/11 ARM64 VMs (QEMU + EDK2 UEFI) on Android.</summary>
-    </entry>
-    <entry>
-      <title>R-Dilipkumar/offline-android-harness</title>
-      <link href="https://github.com/R-Dilipkumar/offline-android-harness"/>
-      <id>https://github.com/R-Dilipkumar/offline-android-harness</id>
-      <updated>2026-12-12T23:19:59.000Z</updated>
-      <summary>Rodeai — an offline AI agent harness for Android that writes its own tools. Ask for anything: it works out the steps, runs them on your phone, and saves what worked as a new tool. Gemma 4 on-device via llama.cpp, any GGUF. Intents, Shizuku, Termux. No cloud, no API keys, no root.</summary>
-    </entry>
-    <entry>
-      <title>princessbublgum03-alt/ShizuBoost</title>
-      <link href="https://github.com/princessbublgum03-alt/ShizuBoost"/>
-      <id>https://github.com/princessbublgum03-alt/ShizuBoost</id>
-      <updated>2026-12-13T15:11:52.000Z</updated>
-      <summary></summary>
-    </entry>
-    <entry>
-      <title>Hy-ou/workbuddy-agent-apk</title>
-      <link href="https://github.com/Hy-ou/workbuddy-agent-apk"/>
-      <id>https://github.com/Hy-ou/workbuddy-agent-apk</id>
-      <updated>2026-12-15T13:53:13.000Z</updated>
-      <summary></summary>
-    </entry>
-    <entry>
-      <title>LiuYang-Y/one-step</title>
-      <link href="https://github.com/LiuYang-Y/one-step"/>
-      <id>https://github.com/LiuYang-Y/one-step</id>
-      <updated>2026-12-14T05:41:53.000Z</updated>
-      <summary>Android 多窗口工作区：基于 Virtual Display 的多应用并行、跨窗口触控与内容拖放</summary>
     </entry>
 </feed>
