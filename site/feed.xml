@@ -3,14 +3,56 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-17T08:59:30.803Z</updated>
+  <updated>2026-12-18T08:56:41.640Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>Imtiaz-Official/Smart-Edge</title>
+      <link href="https://github.com/Imtiaz-Official/Smart-Edge"/>
+      <id>https://github.com/Imtiaz-Official/Smart-Edge</id>
+      <updated>2026-12-18T05:22:34.000Z</updated>
+      <summary></summary>
+    </entry>
+    <entry>
+      <title>binhmod/FPSViewer</title>
+      <link href="https://github.com/binhmod/FPSViewer"/>
+      <id>https://github.com/binhmod/FPSViewer</id>
+      <updated>2026-05-21T05:40:14.000Z</updated>
+      <summary>FPS viewer overlay with graph</summary>
+    </entry>
+    <entry>
+      <title>weijievpl/whale-vc</title>
+      <link href="https://github.com/weijievpl/whale-vc"/>
+      <id>https://github.com/weijievpl/whale-vc</id>
+      <updated>2026-12-18T08:04:15.000Z</updated>
+      <summary>鲸变 WhaleVC · 安卓本地实时 AI 变声器：RVC 全程在手机上推理、不上传音频（可选高通 QNN NPU 加速），经 Shizuku 免 Root / Root 虚拟麦注入微信/QQ/抖音/游戏；声学去电音、个人声纹自动移调、11 个内置合规音色、120Hz 液态玻璃三种界面材质、快捷磁贴。GPL-3.0</summary>
+    </entry>
+    <entry>
+      <title>abhishektm055-cyber/fps-plus-android</title>
+      <link href="https://github.com/abhishektm055-cyber/fps-plus-android"/>
+      <id>https://github.com/abhishektm055-cyber/fps-plus-android</id>
+      <updated>2026-12-17T15:33:18.000Z</updated>
+      <summary>Open-source Android gaming performance utility</summary>
+    </entry>
+    <entry>
+      <title>N-Station/root_toolkit</title>
+      <link href="https://github.com/N-Station/root_toolkit"/>
+      <id>https://github.com/N-Station/root_toolkit</id>
+      <updated>2026-12-18T00:25:49.000Z</updated>
+      <summary>轻量级 Android 10+ Root / Shizuku / ADB 工具箱：应用管理、冰箱、独立私人 DNS / NTP / 204、电池曲线与监控、系统调度、分区备份Traffic level Android 10+ Root / Shizuku / ADB Tool box: usage management, ice box, independent private DNS / NTP / 204, power line supply control, system level, partition management</summary>
+    </entry>
+    <entry>
+      <title>wonceylan-cmd/wishghost</title>
+      <link href="https://github.com/wonceylan-cmd/wishghost"/>
+      <id>https://github.com/wonceylan-cmd/wishghost</id>
+      <updated>2026-12-16T17:27:08.000Z</updated>
+      <summary>WishGhost（许愿鬼）— AI Agent Executor for Android：虚拟第二屏后台操控，盲中继加密，本地安全四档</summary>
+    </entry>
     <entry>
       <title>SibtainOcn/Hazel</title>
       <link href="https://github.com/SibtainOcn/Hazel"/>
       <id>https://github.com/SibtainOcn/Hazel</id>
-      <updated>2026-12-17T06:41:29.000Z</updated>
+      <updated>2026-12-18T05:57:33.000Z</updated>
       <summary>Hazel 🍂✨ A modern interface, feature-rich Android app to save videos, audio, stories, images, and playlists from YouTube, Instagram, and 1,500+ other sites in their original quality and formats.</summary>
     </entry>
     <entry>
@@ -21,18 +63,18 @@
       <summary>闲置遥控器控制电脑、Android 手机与安卓电视，支持微信扫码与小微语音控机；拍照学键、语音输入、省内存模式，纯本地运行。Turn idle TV remotes into PC, Android &amp; Android TV controllers — 100% local.</summary>
     </entry>
     <entry>
+      <title>iras1/DeltaForceAssistant-Android</title>
+      <link href="https://github.com/iras1/DeltaForceAssistant-Android"/>
+      <id>https://github.com/iras1/DeltaForceAssistant-Android</id>
+      <updated>2026-12-18T00:02:23.000Z</updated>
+      <summary>特勤处助手 · 《三角洲行动》安卓版自动收菜助手，支持四站同步、后台巡检、自动解锁、收益排行和自定义制造队列。Android 11+ · Shizuku / Root</summary>
+    </entry>
+    <entry>
       <title>xplicit-dev/RebirthRoot</title>
       <link href="https://github.com/xplicit-dev/RebirthRoot"/>
       <id>https://github.com/xplicit-dev/RebirthRoot</id>
       <updated>2026-12-17T06:13:11.000Z</updated>
       <summary>RebirthRoot is an in-memory Android root front end using Shizuku and CVE-2026-143204 to gain temporary root without unlocking the bootloader</summary>
-    </entry>
-    <entry>
-      <title>Izziox/FrostHush</title>
-      <link href="https://github.com/Izziox/FrostHush"/>
-      <id>https://github.com/Izziox/FrostHush</id>
-      <updated>2026-12-11T04:21:15.000Z</updated>
-      <summary>霜息 - 一款专注应用，通过Shizuku 暂停你选择的应用，帮助你保持专注。</summary>
     </entry>
     <entry>
       <title>canh0chua/remotetail</title>
@@ -42,11 +84,11 @@
       <summary>Remote Android Debugging access via Tailscale and Shizuku</summary>
     </entry>
     <entry>
-      <title>iras1/DeltaForceAssistant-Android</title>
-      <link href="https://github.com/iras1/DeltaForceAssistant-Android"/>
-      <id>https://github.com/iras1/DeltaForceAssistant-Android</id>
-      <updated>2026-12-17T06:44:12.000Z</updated>
-      <summary>特勤处助手 · 《三角洲行动》安卓版自动收菜助手，支持四站同步、后台巡检、自动解锁、收益排行和自定义制造队列。Android 11+ · Shizuku / Root</summary>
+      <title>Izziox/FrostHush</title>
+      <link href="https://github.com/Izziox/FrostHush"/>
+      <id>https://github.com/Izziox/FrostHush</id>
+      <updated>2026-12-11T04:21:15.000Z</updated>
+      <summary>霜息 - 一款专注应用，通过Shizuku 暂停你选择的应用，帮助你保持专注。</summary>
     </entry>
     <entry>
       <title>arthur1573/dhizuku-toolbox</title>
@@ -56,6 +98,13 @@
       <summary>vivo 免 Root 激活 Dhizuku 的工具箱：内置 Shizuku / Dhizuku / X Labs 幻实验室 / 遥测组件清理，一键安装与设备所有者下发</summary>
     </entry>
     <entry>
+      <title>dzul019/termon-android</title>
+      <link href="https://github.com/dzul019/termon-android"/>
+      <id>https://github.com/dzul019/termon-android</id>
+      <updated>2026-12-18T05:32:54.000Z</updated>
+      <summary>Open-source Android Root, Shizuku &amp; Non-Root utility: performance tuner, Game Space, floating FPS HUD, device security, and local BYOK AI Agent.</summary>
+    </entry>
+    <entry>
       <title>CasketPizza/FoldTaskbarKeeper</title>
       <link href="https://github.com/CasketPizza/FoldTaskbarKeeper"/>
       <id>https://github.com/CasketPizza/FoldTaskbarKeeper</id>
@@ -63,17 +112,10 @@
       <summary>Keep Samsung's native taskbar with third-party launchers on the Galaxy Z Fold series. Optional Shizuku acceleration, no root required.</summary>
     </entry>
     <entry>
-      <title>dzul019/termon-android</title>
-      <link href="https://github.com/dzul019/termon-android"/>
-      <id>https://github.com/dzul019/termon-android</id>
-      <updated>2026-12-17T07:01:46.000Z</updated>
-      <summary>Open-source Android Root, Shizuku &amp; Non-Root utility: performance tuner, Game Space, floating FPS HUD, device security, and local BYOK AI Agent.</summary>
-    </entry>
-    <entry>
       <title>Ikmjun/Antigravity-Android</title>
       <link href="https://github.com/Ikmjun/Antigravity-Android"/>
       <id>https://github.com/Ikmjun/Antigravity-Android</id>
-      <updated>2026-12-17T08:56:19.000Z</updated>
+      <updated>2026-12-17T09:44:35.000Z</updated>
       <summary>Android client for Google Antigravity CLI — native Compose UI (COUI), plugin marketplace, dual runtime (root / no-root via Shizuku)</summary>
     </entry>
     <entry>
@@ -87,14 +129,14 @@
       <title>Stastyle/f-dex</title>
       <link href="https://github.com/Stastyle/f-dex"/>
       <id>https://github.com/Stastyle/f-dex</id>
-      <updated>2026-12-16T23:02:00.000Z</updated>
+      <updated>2026-12-17T11:30:51.000Z</updated>
       <summary>Samsung DeX on the phone's own screen from a quick-settings tile (Galaxy Z Fold). Uses Shizuku, no root.</summary>
     </entry>
     <entry>
       <title>colonelpanic8/freefall</title>
       <link href="https://github.com/colonelpanic8/freefall"/>
       <id>https://github.com/colonelpanic8/freefall</id>
-      <updated>2026-12-17T08:43:36.000Z</updated>
+      <updated>2026-12-18T08:44:31.000Z</updated>
       <summary>Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, Kotlin and WebRTC.</summary>
     </entry>
     <entry>
@@ -105,18 +147,18 @@
       <summary>非官方 Antigravity Android 增強客戶端：多帳戶、系統提示詞、Orchestrator 與用量分析。預覽版 APK 見 Releases。</summary>
     </entry>
     <entry>
+      <title>Dytchem/honor-pad-v8pro-gms</title>
+      <link href="https://github.com/Dytchem/honor-pad-v8pro-gms"/>
+      <id>https://github.com/Dytchem/honor-pad-v8pro-gms</id>
+      <updated>2026-12-18T00:09:53.000Z</updated>
+      <summary>Native GMS &amp; Google Play recovery for HONOR Pad V8 Pro (ROD-W09, MagicOS 8 / Android 14): standalone helper app, systemless bind-mount scripts and reproducible guide. Official Google Play only; no Aurora Store/F-Droid; no Play Integrity fix.</summary>
+    </entry>
+    <entry>
       <title>1Alcazer/opencode-rune-android</title>
       <link href="https://github.com/1Alcazer/opencode-rune-android"/>
       <id>https://github.com/1Alcazer/opencode-rune-android</id>
       <updated>2026-12-16T02:50:27.000Z</updated>
       <summary>Native ARM64 Android port of OpenCode Rune (Rust + Rune GPU + Ghostty VT) with 16KB-aligned APK</summary>
-    </entry>
-    <entry>
-      <title>Dytchem/honor-pad-v8pro-gms</title>
-      <link href="https://github.com/Dytchem/honor-pad-v8pro-gms"/>
-      <id>https://github.com/Dytchem/honor-pad-v8pro-gms</id>
-      <updated>2026-12-16T12:24:43.000Z</updated>
-      <summary>Native GMS &amp; Google Play recovery for HONOR Pad V8 Pro (ROD-W09, MagicOS 8 / Android 14): standalone helper app, systemless bind-mount scripts and reproducible guide. Official Google Play only; no Aurora Store/F-Droid; no Play Integrity fix.</summary>
     </entry>
     <entry>
       <title>Herbertbuilds/GameZ</title>
@@ -143,14 +185,14 @@
       <title>ttabouch12/simbridge</title>
       <link href="https://github.com/ttabouch12/simbridge"/>
       <id>https://github.com/ttabouch12/simbridge</id>
-      <updated>2026-12-17T05:19:38.000Z</updated>
+      <updated>2026-12-17T15:47:26.000Z</updated>
       <summary>Use your phone's SIM on another Android phone over Wi-Fi: calls in the system Phone app, texts, MMS, and live call translation (19 languages). No root, no server, no cloud.</summary>
     </entry>
     <entry>
       <title>shreyagarwal72/gitswift</title>
       <link href="https://github.com/shreyagarwal72/gitswift"/>
       <id>https://github.com/shreyagarwal72/gitswift</id>
-      <updated>2026-12-15T19:29:45.000Z</updated>
+      <updated>2026-12-17T21:26:22.000Z</updated>
       <summary>Fast, unofficial GitHub client for Android — review PRs, watch Actions, install release APKs, and triage notifications.</summary>
     </entry>
     <entry>
@@ -173,47 +215,5 @@
       <id>https://github.com/thesajidalam/coloroslab</id>
       <updated>2026-12-16T12:34:42.000Z</updated>
       <summary>Independent ColorOS customization app for OPPO, OnePlus and realme with Shizuku, optional root and a living feature catalog.</summary>
-    </entry>
-    <entry>
-      <title>michinini/aurora-float</title>
-      <link href="https://github.com/michinini/aurora-float"/>
-      <id>https://github.com/michinini/aurora-float</id>
-      <updated>2026-12-12T13:01:56.000Z</updated>
-      <summary>Lightweight edge sidebar and floating windows for Android 11+ phones without native freeform support. Powered by Shizuku (no root).</summary>
-    </entry>
-    <entry>
-      <title>nyb0406/spicepatch</title>
-      <link href="https://github.com/nyb0406/spicepatch"/>
-      <id>https://github.com/nyb0406/spicepatch</id>
-      <updated>2026-12-13T22:50:28.000Z</updated>
-      <summary>Spicetify-like customization patcher for Android Spotify (no root)</summary>
-    </entry>
-    <entry>
-      <title>zhixianio/botdrop-android</title>
-      <link href="https://github.com/zhixianio/botdrop-android"/>
-      <id>https://github.com/zhixianio/botdrop-android</id>
-      <updated>2026-12-14T12:19:39.000Z</updated>
-      <summary>Run AI agents on your Android phone — no terminal, no CLI, just a guided setup.</summary>
-    </entry>
-    <entry>
-      <title>chenshi723/hachineo</title>
-      <link href="https://github.com/chenshi723/hachineo"/>
-      <id>https://github.com/chenshi723/hachineo</id>
-      <updated>2026-12-17T04:35:01.000Z</updated>
-      <summary>Turn your Android phone into a local AI coding workstation: official Antigravity CLI (agy) + Gemini, Android 16+ Native Work Island, 329 no-root Linux tools, 144Hz pure-native UI, 10 langs, 0 telemetry.</summary>
-    </entry>
-    <entry>
-      <title>djjproject/a11ymcp</title>
-      <link href="https://github.com/djjproject/a11ymcp"/>
-      <id>https://github.com/djjproject/a11ymcp</id>
-      <updated>2026-12-17T05:55:58.000Z</updated>
-      <summary>android mcp server with shizuku &amp; tailscale funnel</summary>
-    </entry>
-    <entry>
-      <title>LittleMiaoo/CredSwitcher</title>
-      <link href="https://github.com/LittleMiaoo/CredSwitcher"/>
-      <id>https://github.com/LittleMiaoo/CredSwitcher</id>
-      <updated>2026-12-14T02:39:36.000Z</updated>
-      <summary>免 Root 切换 Android 通行密钥和密码自动填充服务 · Switch Android passkey and autofill providers without root</summary>
     </entry>
 </feed>
