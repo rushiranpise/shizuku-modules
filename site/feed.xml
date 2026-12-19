@@ -3,9 +3,86 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-18T08:56:41.640Z</updated>
+  <updated>2026-12-19T08:44:41.921Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>barry-ran/QuickDesk</title>
+      <link href="https://github.com/barry-ran/QuickDesk"/>
+      <id>https://github.com/barry-ran/QuickDesk</id>
+      <updated>2026-12-18T11:22:06.000Z</updated>
+      <summary>QuickDesk is the first AI-native remote desktop — an open-source, free application with a built-in MCP (Model Context Protocol) Server that lets any AI agent see and control remote computers.</summary>
+    </entry>
+    <entry>
+      <title>ken-0819/SIM-Air</title>
+      <link href="https://github.com/ken-0819/SIM-Air"/>
+      <id>https://github.com/ken-0819/SIM-Air</id>
+      <updated>2026-12-19T06:38:46.000Z</updated>
+      <summary>SIM Air（原 NRFR Pro）｜Android 双卡 SIM 国家码与运营商信息管理工具。支持 Shizuku 免 Root 或原生 Root，可按卡槽设置、还原配置并在重启后自动恢复。</summary>
+    </entry>
+    <entry>
+      <title>joroizin/myna-call-recorder</title>
+      <link href="https://github.com/joroizin/myna-call-recorder"/>
+      <id>https://github.com/joroizin/myna-call-recorder</id>
+      <updated>2026-12-16T17:06:23.000Z</updated>
+      <summary>Call recorder that works without root through an accessibility service. With Shizuku it can instead record both sides from the call audio itself. No internet permission.</summary>
+    </entry>
+    <entry>
+      <title>OmerKurdi79/MiniApp-Runner-Release</title>
+      <link href="https://github.com/OmerKurdi79/MiniApp-Runner-Release"/>
+      <id>https://github.com/OmerKurdi79/MiniApp-Runner-Release</id>
+      <updated>2026-12-19T06:37:32.000Z</updated>
+      <summary>Offline-first Android MiniApp host engine (~100 KB HTML/JS apps with native ExoPlayer, FFmpeg, MediaStore, Notifications, Widgets, Termux &amp; Shizuku bridges)</summary>
+    </entry>
+    <entry>
+      <title>BEKO2210/ordo</title>
+      <link href="https://github.com/BEKO2210/ordo"/>
+      <id>https://github.com/BEKO2210/ordo</id>
+      <updated>2026-12-18T14:10:25.000Z</updated>
+      <summary>MaterialFiles fork with music and video players, an encrypted vault, storage analysis, a 30-day trash and on-device AI file commands; Shizuku or root for protected folders</summary>
+    </entry>
+    <entry>
+      <title>IndiTheo/VirtuMic</title>
+      <link href="https://github.com/IndiTheo/VirtuMic"/>
+      <id>https://github.com/IndiTheo/VirtuMic</id>
+      <updated>2026-12-19T04:16:20.000Z</updated>
+      <summary>Virtual microphone for Android that allows to spoof microphone audio input.</summary>
+    </entry>
+    <entry>
+      <title>mohnish-ydv/mohnish-island</title>
+      <link href="https://github.com/mohnish-ydv/mohnish-island"/>
+      <id>https://github.com/mohnish-ydv/mohnish-island</id>
+      <updated>2026-12-19T07:05:04.000Z</updated>
+      <summary>Dynamic Island-style live-activity pill for music, charging, calls, navigation and notifications; optional Shizuku hides system banners and enables silent-mode, brightness and call-hold controls</summary>
+    </entry>
+    <entry>
+      <title>UFOAlastor/RGDDS-ScreenSwap</title>
+      <link href="https://github.com/UFOAlastor/RGDDS-ScreenSwap"/>
+      <id>https://github.com/UFOAlastor/RGDDS-ScreenSwap</id>
+      <updated>2026-12-12T07:55:52.000Z</updated>
+      <summary>One-tap dual-screen app swapper for Anbernic RG DDS (powered by Shizuku, no root required). / 安博尼克 RG DDS 双屏应用一键互换工具（基于 Shizuku，免 Root）。</summary>
+    </entry>
+    <entry>
+      <title>yelinlinzlc/Scalpel</title>
+      <link href="https://github.com/yelinlinzlc/Scalpel"/>
+      <id>https://github.com/yelinlinzlc/Scalpel</id>
+      <updated>2026-12-18T05:22:10.000Z</updated>
+      <summary>面向 Root / Shizuku 用户的 Android 系统透视与调校工具：进程、网络、应用、设备、终端一屏剖开。纯本地、不申请联网权限、MIT 开源。个人练手项目。</summary>
+    </entry>
+    <entry>
+      <title>Rish shell</title>
+      <link href="pages/RISH.md"/>
+      <id>pages/RISH.md</id>
+      <updated>2026-12-19T08:43:32.752Z</updated>
+      <summary>d)</summary>
+    </entry>
+    <entry>
+      <title>TrimGuard</title>
+      <link href="https://play.google.com/store/apps/details?id=zret.cacgimrt"/>
+      <id>https://play.google.com/store/apps/details?id=zret.cacgimrt</id>
+      <updated>2026-12-19T08:43:32.752Z</updated>
+      <summary>Clears the cache of all apps with one tap through pm trim-caches and Shizuku. Shows the cache size of each app, sorts by it, and has a 4×1 widget and a per-brand Shizuku setup guide.</summary>
+    </entry>
     <entry>
       <title>Imtiaz-Official/Smart-Edge</title>
       <link href="https://github.com/Imtiaz-Official/Smart-Edge"/>
@@ -24,15 +101,8 @@
       <title>weijievpl/whale-vc</title>
       <link href="https://github.com/weijievpl/whale-vc"/>
       <id>https://github.com/weijievpl/whale-vc</id>
-      <updated>2026-12-18T08:04:15.000Z</updated>
+      <updated>2026-12-18T20:44:03.000Z</updated>
       <summary>鲸变 WhaleVC · 安卓本地实时 AI 变声器：RVC 全程在手机上推理、不上传音频（可选高通 QNN NPU 加速），经 Shizuku 免 Root / Root 虚拟麦注入微信/QQ/抖音/游戏；声学去电音、个人声纹自动移调、11 个内置合规音色、120Hz 液态玻璃三种界面材质、快捷磁贴。GPL-3.0</summary>
-    </entry>
-    <entry>
-      <title>abhishektm055-cyber/fps-plus-android</title>
-      <link href="https://github.com/abhishektm055-cyber/fps-plus-android"/>
-      <id>https://github.com/abhishektm055-cyber/fps-plus-android</id>
-      <updated>2026-12-17T15:33:18.000Z</updated>
-      <summary>Open-source Android gaming performance utility</summary>
     </entry>
     <entry>
       <title>N-Station/root_toolkit</title>
@@ -40,6 +110,13 @@
       <id>https://github.com/N-Station/root_toolkit</id>
       <updated>2026-12-18T00:25:49.000Z</updated>
       <summary>轻量级 Android 10+ Root / Shizuku / ADB 工具箱：应用管理、冰箱、独立私人 DNS / NTP / 204、电池曲线与监控、系统调度、分区备份Traffic level Android 10+ Root / Shizuku / ADB Tool box: usage management, ice box, independent private DNS / NTP / 204, power line supply control, system level, partition management</summary>
+    </entry>
+    <entry>
+      <title>abhishektm055-cyber/fps-plus-android</title>
+      <link href="https://github.com/abhishektm055-cyber/fps-plus-android"/>
+      <id>https://github.com/abhishektm055-cyber/fps-plus-android</id>
+      <updated>2026-12-17T15:33:18.000Z</updated>
+      <summary>Open-source Android gaming performance utility</summary>
     </entry>
     <entry>
       <title>wonceylan-cmd/wishghost</title>
@@ -52,7 +129,7 @@
       <title>SibtainOcn/Hazel</title>
       <link href="https://github.com/SibtainOcn/Hazel"/>
       <id>https://github.com/SibtainOcn/Hazel</id>
-      <updated>2026-12-18T05:57:33.000Z</updated>
+      <updated>2026-12-19T05:46:25.000Z</updated>
       <summary>Hazel 🍂✨ A modern interface, feature-rich Android app to save videos, audio, stories, images, and playlists from YouTube, Instagram, and 1,500+ other sites in their original quality and formats.</summary>
     </entry>
     <entry>
@@ -66,7 +143,7 @@
       <title>iras1/DeltaForceAssistant-Android</title>
       <link href="https://github.com/iras1/DeltaForceAssistant-Android"/>
       <id>https://github.com/iras1/DeltaForceAssistant-Android</id>
-      <updated>2026-12-18T00:02:23.000Z</updated>
+      <updated>2026-12-18T12:46:19.000Z</updated>
       <summary>特勤处助手 · 《三角洲行动》安卓版自动收菜助手，支持四站同步、后台巡检、自动解锁、收益排行和自定义制造队列。Android 11+ · Shizuku / Root</summary>
     </entry>
     <entry>
@@ -80,7 +157,7 @@
       <title>canh0chua/remotetail</title>
       <link href="https://github.com/canh0chua/remotetail"/>
       <id>https://github.com/canh0chua/remotetail</id>
-      <updated>2026-12-17T06:32:51.000Z</updated>
+      <updated>2026-12-19T05:36:54.000Z</updated>
       <summary>Remote Android Debugging access via Tailscale and Shizuku</summary>
     </entry>
     <entry>
@@ -94,15 +171,8 @@
       <title>arthur1573/dhizuku-toolbox</title>
       <link href="https://github.com/arthur1573/dhizuku-toolbox"/>
       <id>https://github.com/arthur1573/dhizuku-toolbox</id>
-      <updated>2026-12-16T08:16:22.000Z</updated>
+      <updated>2026-12-19T08:04:02.000Z</updated>
       <summary>vivo 免 Root 激活 Dhizuku 的工具箱：内置 Shizuku / Dhizuku / X Labs 幻实验室 / 遥测组件清理，一键安装与设备所有者下发</summary>
-    </entry>
-    <entry>
-      <title>dzul019/termon-android</title>
-      <link href="https://github.com/dzul019/termon-android"/>
-      <id>https://github.com/dzul019/termon-android</id>
-      <updated>2026-12-18T05:32:54.000Z</updated>
-      <summary>Open-source Android Root, Shizuku &amp; Non-Root utility: performance tuner, Game Space, floating FPS HUD, device security, and local BYOK AI Agent.</summary>
     </entry>
     <entry>
       <title>CasketPizza/FoldTaskbarKeeper</title>
@@ -110,6 +180,13 @@
       <id>https://github.com/CasketPizza/FoldTaskbarKeeper</id>
       <updated>2026-12-16T07:29:53.000Z</updated>
       <summary>Keep Samsung's native taskbar with third-party launchers on the Galaxy Z Fold series. Optional Shizuku acceleration, no root required.</summary>
+    </entry>
+    <entry>
+      <title>dzul019/termon-android</title>
+      <link href="https://github.com/dzul019/termon-android"/>
+      <id>https://github.com/dzul019/termon-android</id>
+      <updated>2026-12-19T01:57:39.000Z</updated>
+      <summary>Open-source Android Root, Shizuku &amp; Non-Root utility: performance tuner, Game Space, floating FPS HUD, device security, and local BYOK AI Agent.</summary>
     </entry>
     <entry>
       <title>Ikmjun/Antigravity-Android</title>
@@ -136,84 +213,7 @@
       <title>colonelpanic8/freefall</title>
       <link href="https://github.com/colonelpanic8/freefall"/>
       <id>https://github.com/colonelpanic8/freefall</id>
-      <updated>2026-12-18T08:44:31.000Z</updated>
+      <updated>2026-12-19T00:23:48.000Z</updated>
       <summary>Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, Kotlin and WebRTC.</summary>
-    </entry>
-    <entry>
-      <title>infycat/android-antigravity-pro</title>
-      <link href="https://github.com/infycat/android-antigravity-pro"/>
-      <id>https://github.com/infycat/android-antigravity-pro</id>
-      <updated>2026-12-17T04:44:54.000Z</updated>
-      <summary>非官方 Antigravity Android 增強客戶端：多帳戶、系統提示詞、Orchestrator 與用量分析。預覽版 APK 見 Releases。</summary>
-    </entry>
-    <entry>
-      <title>Dytchem/honor-pad-v8pro-gms</title>
-      <link href="https://github.com/Dytchem/honor-pad-v8pro-gms"/>
-      <id>https://github.com/Dytchem/honor-pad-v8pro-gms</id>
-      <updated>2026-12-18T00:09:53.000Z</updated>
-      <summary>Native GMS &amp; Google Play recovery for HONOR Pad V8 Pro (ROD-W09, MagicOS 8 / Android 14): standalone helper app, systemless bind-mount scripts and reproducible guide. Official Google Play only; no Aurora Store/F-Droid; no Play Integrity fix.</summary>
-    </entry>
-    <entry>
-      <title>1Alcazer/opencode-rune-android</title>
-      <link href="https://github.com/1Alcazer/opencode-rune-android"/>
-      <id>https://github.com/1Alcazer/opencode-rune-android</id>
-      <updated>2026-12-16T02:50:27.000Z</updated>
-      <summary>Native ARM64 Android port of OpenCode Rune (Rust + Rune GPU + Ghostty VT) with 16KB-aligned APK</summary>
-    </entry>
-    <entry>
-      <title>Herbertbuilds/GameZ</title>
-      <link href="https://github.com/Herbertbuilds/GameZ"/>
-      <id>https://github.com/Herbertbuilds/GameZ</id>
-      <updated>2026-12-13T14:02:23.000Z</updated>
-      <summary>Shizuku-powered gaming boost sidebar for Android: applies your chosen system tweaks when a game opens and restores them when you leave.</summary>
-    </entry>
-    <entry>
-      <title>lokey-t/lanlink</title>
-      <link href="https://github.com/lokey-t/lanlink"/>
-      <id>https://github.com/lokey-t/lanlink</id>
-      <updated>2026-12-15T14:35:13.000Z</updated>
-      <summary>LanLink 是一款支持 Windows、macOS 和 Android 的跨平台局域网协同工具，提供键鼠共享、远程桌面控制、剪贴板同步和文件传输功能。无需注册账号，设备通过局域网直连，让电脑与手机高效协作。LanLink is a cross-platform LAN collaboration tool for Windows, macOS, and Android, featuring keyboard and mouse sharing, remote desktop control, clipboard synchronization, and file transfer. Con</summary>
-    </entry>
-    <entry>
-      <title>ShellMerchant/toolbox-for-minecraft</title>
-      <link href="https://github.com/ShellMerchant/toolbox-for-minecraft"/>
-      <id>https://github.com/ShellMerchant/toolbox-for-minecraft</id>
-      <updated>2026-12-15T14:03:26.000Z</updated>
-      <summary>Toolbox For Minecraft 1.19.4 pre-configured environment, ready for quick deployment on professional desktop software utility configuration...</summary>
-    </entry>
-    <entry>
-      <title>ttabouch12/simbridge</title>
-      <link href="https://github.com/ttabouch12/simbridge"/>
-      <id>https://github.com/ttabouch12/simbridge</id>
-      <updated>2026-12-17T15:47:26.000Z</updated>
-      <summary>Use your phone's SIM on another Android phone over Wi-Fi: calls in the system Phone app, texts, MMS, and live call translation (19 languages). No root, no server, no cloud.</summary>
-    </entry>
-    <entry>
-      <title>shreyagarwal72/gitswift</title>
-      <link href="https://github.com/shreyagarwal72/gitswift"/>
-      <id>https://github.com/shreyagarwal72/gitswift</id>
-      <updated>2026-12-17T21:26:22.000Z</updated>
-      <summary>Fast, unofficial GitHub client for Android — review PRs, watch Actions, install release APKs, and triage notifications.</summary>
-    </entry>
-    <entry>
-      <title>Venompool888/FluidCapsule</title>
-      <link href="https://github.com/Venompool888/FluidCapsule"/>
-      <id>https://github.com/Venompool888/FluidCapsule</id>
-      <updated>2026-12-15T16:02:41.000Z</updated>
-      <summary>Turn Android notifications into interactive ColorOS Fluid Cloud capsules.</summary>
-    </entry>
-    <entry>
-      <title>Convbased/convbased-app</title>
-      <link href="https://github.com/Convbased/convbased-app"/>
-      <id>https://github.com/Convbased/convbased-app</id>
-      <updated>2026-12-15T09:50:11.000Z</updated>
-      <summary>A virtual microphone for real-time voice conversion on Android.</summary>
-    </entry>
-    <entry>
-      <title>thesajidalam/coloroslab</title>
-      <link href="https://github.com/thesajidalam/coloroslab"/>
-      <id>https://github.com/thesajidalam/coloroslab</id>
-      <updated>2026-12-16T12:34:42.000Z</updated>
-      <summary>Independent ColorOS customization app for OPPO, OnePlus and realme with Shizuku, optional root and a living feature catalog.</summary>
     </entry>
 </feed>
