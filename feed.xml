@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Shizuku Apps Directory — New Apps</title>
+  <link href="https://rushiranpise.github.io/shizuku-modules/"/>
+  <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
+  <updated>2026-12-19T08:44:41.921Z</updated>
+  <id>https://rushiranpise.github.io/shizuku-modules/</id>
+  <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>barry-ran/QuickDesk</title>
+      <link href="https://github.com/barry-ran/QuickDesk"/>
+      <id>https://github.com/barry-ran/QuickDesk</id>
+      <updated>2026-12-18T11:22:06.000Z</updated>
+      <summary>QuickDesk is the first AI-native remote desktop — an open-source, free application with a built-in MCP (Model Context Protocol) Server that lets any AI agent see and control remote computers.</summary>
+    </entry>
+    <entry>
+      <title>ken-0819/SIM-Air</title>
+      <link href="https://github.com/ken-0819/SIM-Air"/>
+      <id>https://github.com/ken-0819/SIM-Air</id>
+      <updated>2026-12-19T06:38:46.000Z</updated>
+      <summary>SIM Air（原 NRFR Pro）｜Android 双卡 SIM 国家码与运营商信息管理工具。支持 Shizuku 免 Root 或原生 Root，可按卡槽设置、还原配置并在重启后自动恢复。</summary>
+    </entry>
+    <entry>
+      <title>joroizin/myna-call-recorder</title>
+      <link href="https://github.com/joroizin/myna-call-recorder"/>
+      <id>https://github.com/joroizin/myna-call-recorder</id>
+      <updated>2026-12-16T17:06:23.000Z</updated>
+      <summary>Call recorder that works without root through an accessibility service. With Shizuku it can instead record both sides from the call audio itself. No internet permission.</summary>
+    </entry>
+    <entry>
+      <title>OmerKurdi79/MiniApp-Runner-Release</title>
+      <link href="https://github.com/OmerKurdi79/MiniApp-Runner-Release"/>
+      <id>https://github.com/OmerKurdi79/MiniApp-Runner-Release</id>
+      <updated>2026-12-19T06:37:32.000Z</updated>
+      <summary>Offline-first Android MiniApp host engine (~100 KB HTML/JS apps with native ExoPlayer, FFmpeg, MediaStore, Notifications, Widgets, Termux &amp; Shizuku bridges)</summary>
+    </entry>
+    <entry>
+      <title>BEKO2210/ordo</title>
+      <link href="https://github.com/BEKO2210/ordo"/>
+      <id>https://github.com/BEKO2210/ordo</id>
+      <updated>2026-12-18T14:10:25.000Z</updated>
+      <summary>MaterialFiles fork with music and video players, an encrypted vault, storage analysis, a 30-day trash and on-device AI file commands; Shizuku or root for protected folders</summary>
+    </entry>
+    <entry>
+      <title>IndiTheo/VirtuMic</title>
+      <link href="https://github.com/IndiTheo/VirtuMic"/>
+      <id>https://github.com/IndiTheo/VirtuMic</id>
+      <updated>2026-12-19T04:16:20.000Z</updated>
+      <summary>Virtual microphone for Android that allows to spoof microphone audio input.</summary>
+    </entry>
+    <entry>
+      <title>mohnish-ydv/mohnish-island</title>
+      <link href="https://github.com/mohnish-ydv/mohnish-island"/>
+      <id>https://github.com/mohnish-ydv/mohnish-island</id>
+      <updated>2026-12-19T07:05:04.000Z</updated>
+      <summary>Dynamic Island-style live-activity pill for music, charging, calls, navigation and notifications; optional Shizuku hides system banners and enables silent-mode, brightness and call-hold controls</summary>
+    </entry>
+    <entry>
+      <title>UFOAlastor/RGDDS-ScreenSwap</title>
+      <link href="https://github.com/UFOAlastor/RGDDS-ScreenSwap"/>
+      <id>https://github.com/UFOAlastor/RGDDS-ScreenSwap</id>
+      <updated>2026-12-12T07:55:52.000Z</updated>
+      <summary>One-tap dual-screen app swapper for Anbernic RG DDS (powered by Shizuku, no root required). / 安博尼克 RG DDS 双屏应用一键互换工具（基于 Shizuku，免 Root）。</summary>
+    </entry>
+    <entry>
+      <title>yelinlinzlc/Scalpel</title>
+      <link href="https://github.com/yelinlinzlc/Scalpel"/>
+      <id>https://github.com/yelinlinzlc/Scalpel</id>
+      <updated>2026-12-18T05:22:10.000Z</updated>
+      <summary>面向 Root / Shizuku 用户的 Android 系统透视与调校工具：进程、网络、应用、设备、终端一屏剖开。纯本地、不申请联网权限、MIT 开源。个人练手项目。</summary>
+    </entry>
+    <entry>
+      <title>Rish shell</title>
+      <link href="pages/RISH.md"/>
+      <id>pages/RISH.md</id>
+      <updated>2026-12-19T08:43:32.752Z</updated>
+      <summary>d)</summary>
+    </entry>
+    <entry>
+      <title>TrimGuard</title>
+      <link href="https://play.google.com/store/apps/details?id=zret.cacgimrt"/>
+      <id>https://play.google.com/store/apps/details?id=zret.cacgimrt</id>
+      <updated>2026-12-19T08:43:32.752Z</updated>
+      <summary>Clears the cache of all apps with one tap through pm trim-caches and Shizuku. Shows the cache size of each app, sorts by it, and has a 4×1 widget and a per-brand Shizuku setup guide.</summary>
+    </entry>
+    <entry>
+      <title>Imtiaz-Official/Smart-Edge</title>
+      <link href="https://github.com/Imtiaz-Official/Smart-Edge"/>
+      <id>https://github.com/Imtiaz-Official/Smart-Edge</id>
+      <updated>2026-12-18T05:22:34.000Z</updated>
+      <summary></summary>
+    </entry>
+    <entry>
+      <title>binhmod/FPSViewer</title>
+      <link href="https://github.com/binhmod/FPSViewer"/>
+      <id>https://github.com/binhmod/FPSViewer</id>
+      <updated>2026-05-21T05:40:14.000Z</updated>
+      <summary>FPS viewer overlay with graph</summary>
+    </entry>
+    <entry>
+      <title>weijievpl/whale-vc</title>
+      <link href="https://github.com/weijievpl/whale-vc"/>
+      <id>https://github.com/weijievpl/whale-vc</id>
+      <updated>2026-12-18T20:44:03.000Z</updated>
+      <summary>鲸变 WhaleVC · 安卓本地实时 AI 变声器：RVC 全程在手机上推理、不上传音频（可选高通 QNN NPU 加速），经 Shizuku 免 Root / Root 虚拟麦注入微信/QQ/抖音/游戏；声学去电音、个人声纹自动移调、11 个内置合规音色、120Hz 液态玻璃三种界面材质、快捷磁贴。GPL-3.0</summary>
+    </entry>
+    <entry>
+      <title>N-Station/root_toolkit</title>
+      <link href="https://github.com/N-Station/root_toolkit"/>
+      <id>https://github.com/N-Station/root_toolkit</id>
+      <updated>2026-12-18T00:25:49.000Z</updated>
+      <summary>轻量级 Android 10+ Root / Shizuku / ADB 工具箱：应用管理、冰箱、独立私人 DNS / NTP / 204、电池曲线与监控、系统调度、分区备份Traffic level Android 10+ Root / Shizuku / ADB Tool box: usage management, ice box, independent private DNS / NTP / 204, power line supply control, system level, partition management</summary>
+    </entry>
+    <entry>
+      <title>abhishektm055-cyber/fps-plus-android</title>
+      <link href="https://github.com/abhishektm055-cyber/fps-plus-android"/>
+      <id>https://github.com/abhishektm055-cyber/fps-plus-android</id>
+      <updated>2026-12-17T15:33:18.000Z</updated>
+      <summary>Open-source Android gaming performance utility</summary>
+    </entry>
+    <entry>
+      <title>wonceylan-cmd/wishghost</title>
+      <link href="https://github.com/wonceylan-cmd/wishghost"/>
+      <id>https://github.com/wonceylan-cmd/wishghost</id>
+      <updated>2026-12-16T17:27:08.000Z</updated>
+      <summary>WishGhost（许愿鬼）— AI Agent Executor for Android：虚拟第二屏后台操控，盲中继加密，本地安全四档</summary>
+    </entry>
+    <entry>
+      <title>SibtainOcn/Hazel</title>
+      <link href="https://github.com/SibtainOcn/Hazel"/>
+      <id>https://github.com/SibtainOcn/Hazel</id>
+      <updated>2026-12-19T05:46:25.000Z</updated>
+      <summary>Hazel 🍂✨ A modern interface, feature-rich Android app to save videos, audio, stories, images, and playlists from YouTube, Instagram, and 1,500+ other sites in their original quality and formats.</summary>
+    </entry>
+    <entry>
+      <title>yizhixiaoheigou/10RemoteHub</title>
+      <link href="https://github.com/yizhixiaoheigou/10RemoteHub"/>
+      <id>https://github.com/yizhixiaoheigou/10RemoteHub</id>
+      <updated>2026-12-16T18:38:57.000Z</updated>
+      <summary>闲置遥控器控制电脑、Android 手机与安卓电视，支持微信扫码与小微语音控机；拍照学键、语音输入、省内存模式，纯本地运行。Turn idle TV remotes into PC, Android &amp; Android TV controllers — 100% local.</summary>
+    </entry>
+    <entry>
+      <title>iras1/DeltaForceAssistant-Android</title>
+      <link href="https://github.com/iras1/DeltaForceAssistant-Android"/>
+      <id>https://github.com/iras1/DeltaForceAssistant-Android</id>
+      <updated>2026-12-18T12:46:19.000Z</updated>
+      <summary>特勤处助手 · 《三角洲行动》安卓版自动收菜助手，支持四站同步、后台巡检、自动解锁、收益排行和自定义制造队列。Android 11+ · Shizuku / Root</summary>
+    </entry>
+    <entry>
+      <title>xplicit-dev/RebirthRoot</title>
+      <link href="https://github.com/xplicit-dev/RebirthRoot"/>
+      <id>https://github.com/xplicit-dev/RebirthRoot</id>
+      <updated>2026-12-17T06:13:11.000Z</updated>
+      <summary>RebirthRoot is an in-memory Android root front end using Shizuku and CVE-2026-143204 to gain temporary root without unlocking the bootloader</summary>
+    </entry>
+    <entry>
+      <title>canh0chua/remotetail</title>
+      <link href="https://github.com/canh0chua/remotetail"/>
+      <id>https://github.com/canh0chua/remotetail</id>
+      <updated>2026-12-19T05:36:54.000Z</updated>
+      <summary>Remote Android Debugging access via Tailscale and Shizuku</summary>
+    </entry>
+    <entry>
+      <title>Izziox/FrostHush</title>
+      <link href="https://github.com/Izziox/FrostHush"/>
+      <id>https://github.com/Izziox/FrostHush</id>
+      <updated>2026-12-11T04:21:15.000Z</updated>
+      <summary>霜息 - 一款专注应用，通过Shizuku 暂停你选择的应用，帮助你保持专注。</summary>
+    </entry>
+    <entry>
+      <title>arthur1573/dhizuku-toolbox</title>
+      <link href="https://github.com/arthur1573/dhizuku-toolbox"/>
+      <id>https://github.com/arthur1573/dhizuku-toolbox</id>
+      <updated>2026-12-19T08:04:02.000Z</updated>
+      <summary>vivo 免 Root 激活 Dhizuku 的工具箱：内置 Shizuku / Dhizuku / X Labs 幻实验室 / 遥测组件清理，一键安装与设备所有者下发</summary>
+    </entry>
+    <entry>
+      <title>CasketPizza/FoldTaskbarKeeper</title>
+      <link href="https://github.com/CasketPizza/FoldTaskbarKeeper"/>
+      <id>https://github.com/CasketPizza/FoldTaskbarKeeper</id>
+      <updated>2026-12-16T07:29:53.000Z</updated>
+      <summary>Keep Samsung's native taskbar with third-party launchers on the Galaxy Z Fold series. Optional Shizuku acceleration, no root required.</summary>
+    </entry>
+    <entry>
+      <title>dzul019/termon-android</title>
+      <link href="https://github.com/dzul019/termon-android"/>
+      <id>https://github.com/dzul019/termon-android</id>
+      <updated>2026-12-19T01:57:39.000Z</updated>
+      <summary>Open-source Android Root, Shizuku &amp; Non-Root utility: performance tuner, Game Space, floating FPS HUD, device security, and local BYOK AI Agent.</summary>
+    </entry>
+    <entry>
+      <title>Ikmjun/Antigravity-Android</title>
+      <link href="https://github.com/Ikmjun/Antigravity-Android"/>
+      <id>https://github.com/Ikmjun/Antigravity-Android</id>
+      <updated>2026-12-17T09:44:35.000Z</updated>
+      <summary>Android client for Google Antigravity CLI — native Compose UI (COUI), plugin marketplace, dual runtime (root / no-root via Shizuku)</summary>
+    </entry>
+    <entry>
+      <title>R-Dilipkumar/rodeai</title>
+      <link href="https://github.com/R-Dilipkumar/rodeai"/>
+      <id>https://github.com/R-Dilipkumar/rodeai</id>
+      <updated>2026-12-15T17:46:34.000Z</updated>
+      <summary>Ask your phone for something it can't do yet, and it builds the tool itself. An Android harness with a local LLM as the brain: it combines small actions, tries them, and saves what worked as a new tool. Bring any GGUF model your phone can hold. No internet, no cloud, no root.</summary>
+    </entry>
+    <entry>
+      <title>Stastyle/f-dex</title>
+      <link href="https://github.com/Stastyle/f-dex"/>
+      <id>https://github.com/Stastyle/f-dex</id>
+      <updated>2026-12-17T11:30:51.000Z</updated>
+      <summary>Samsung DeX on the phone's own screen from a quick-settings tile (Galaxy Z Fold). Uses Shizuku, no root.</summary>
+    </entry>
+    <entry>
+      <title>colonelpanic8/freefall</title>
+      <link href="https://github.com/colonelpanic8/freefall"/>
+      <id>https://github.com/colonelpanic8/freefall</id>
+      <updated>2026-12-19T00:23:48.000Z</updated>
+      <summary>Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, Kotlin and WebRTC.</summary>
+    </entry>
+</feed>
