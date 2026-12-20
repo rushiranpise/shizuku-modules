@@ -3,9 +3,30 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-19T08:44:41.921Z</updated>
+  <updated>2026-12-20T08:48:07.205Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>chongyangzhang92-hub/codex-go</title>
+      <link href="https://github.com/chongyangzhang92-hub/codex-go"/>
+      <id>https://github.com/chongyangzhang92-hub/codex-go</id>
+      <updated>2026-12-20T05:39:47.000Z</updated>
+      <summary>Runs Codex CLI natively on Android (10–17, ARM64) with an on-device Skydive-class background VirtualDisplay automation engine, Set-of-Mark vision grounding, 1-tap Shizuku shell bootstrap, and live BYOK multi-model switching.</summary>
+    </entry>
+    <entry>
+      <title>saroo98/klipino</title>
+      <link href="https://github.com/saroo98/klipino"/>
+      <id>https://github.com/saroo98/klipino</id>
+      <updated>2026-11-16T14:16:26.000Z</updated>
+      <summary>Private offline clipboard history for Android using an authorised Shizuku recorder. MIT licensed.</summary>
+    </entry>
+    <entry>
+      <title>musaddiqbaluch/QuickSlate</title>
+      <link href="https://github.com/musaddiqbaluch/QuickSlate"/>
+      <id>https://github.com/musaddiqbaluch/QuickSlate</id>
+      <updated>2026-12-19T12:16:43.000Z</updated>
+      <summary>QuickSlate is a lightweight Android Quick Settings tile utility toolkit providing fast, offline system tools, shortcuts, and utilities directly from the notification shade. Built for speed and minimalism, it enables instant system-level actions without opening apps, background services, or internet </summary>
+    </entry>
     <entry>
       <title>barry-ran/QuickDesk</title>
       <link href="https://github.com/barry-ran/QuickDesk"/>
@@ -129,8 +150,8 @@
       <title>SibtainOcn/Hazel</title>
       <link href="https://github.com/SibtainOcn/Hazel"/>
       <id>https://github.com/SibtainOcn/Hazel</id>
-      <updated>2026-12-19T05:46:25.000Z</updated>
-      <summary>Hazel 🍂✨ A modern interface, feature-rich Android app to save videos, audio, stories, images, and playlists from YouTube, Instagram, and 1,500+ other sites in their original quality and formats.</summary>
+      <updated>2026-12-20T08:05:23.000Z</updated>
+      <summary>Hazel 🍂✨ A modern interface, feature-rich Android app to save videos, audio, stories, images, and playlists from YouTube, Instagram, and 1700+ other sites in their original quality and formats.</summary>
     </entry>
     <entry>
       <title>yizhixiaoheigou/10RemoteHub</title>
@@ -143,8 +164,15 @@
       <title>iras1/DeltaForceAssistant-Android</title>
       <link href="https://github.com/iras1/DeltaForceAssistant-Android"/>
       <id>https://github.com/iras1/DeltaForceAssistant-Android</id>
-      <updated>2026-12-18T12:46:19.000Z</updated>
+      <updated>2026-12-19T23:27:11.000Z</updated>
       <summary>特勤处助手 · 《三角洲行动》安卓版自动收菜助手，支持四站同步、后台巡检、自动解锁、收益排行和自定义制造队列。Android 11+ · Shizuku / Root</summary>
+    </entry>
+    <entry>
+      <title>canh0chua/remotetail</title>
+      <link href="https://github.com/canh0chua/remotetail"/>
+      <id>https://github.com/canh0chua/remotetail</id>
+      <updated>2026-12-19T15:42:04.000Z</updated>
+      <summary>Remote Android Debugging access via Tailscale and Shizuku</summary>
     </entry>
     <entry>
       <title>xplicit-dev/RebirthRoot</title>
@@ -152,13 +180,6 @@
       <id>https://github.com/xplicit-dev/RebirthRoot</id>
       <updated>2026-12-17T06:13:11.000Z</updated>
       <summary>RebirthRoot is an in-memory Android root front end using Shizuku and CVE-2026-143204 to gain temporary root without unlocking the bootloader</summary>
-    </entry>
-    <entry>
-      <title>canh0chua/remotetail</title>
-      <link href="https://github.com/canh0chua/remotetail"/>
-      <id>https://github.com/canh0chua/remotetail</id>
-      <updated>2026-12-19T05:36:54.000Z</updated>
-      <summary>Remote Android Debugging access via Tailscale and Shizuku</summary>
     </entry>
     <entry>
       <title>Izziox/FrostHush</title>
@@ -194,26 +215,5 @@
       <id>https://github.com/Ikmjun/Antigravity-Android</id>
       <updated>2026-12-17T09:44:35.000Z</updated>
       <summary>Android client for Google Antigravity CLI — native Compose UI (COUI), plugin marketplace, dual runtime (root / no-root via Shizuku)</summary>
-    </entry>
-    <entry>
-      <title>R-Dilipkumar/rodeai</title>
-      <link href="https://github.com/R-Dilipkumar/rodeai"/>
-      <id>https://github.com/R-Dilipkumar/rodeai</id>
-      <updated>2026-12-15T17:46:34.000Z</updated>
-      <summary>Ask your phone for something it can't do yet, and it builds the tool itself. An Android harness with a local LLM as the brain: it combines small actions, tries them, and saves what worked as a new tool. Bring any GGUF model your phone can hold. No internet, no cloud, no root.</summary>
-    </entry>
-    <entry>
-      <title>Stastyle/f-dex</title>
-      <link href="https://github.com/Stastyle/f-dex"/>
-      <id>https://github.com/Stastyle/f-dex</id>
-      <updated>2026-12-17T11:30:51.000Z</updated>
-      <summary>Samsung DeX on the phone's own screen from a quick-settings tile (Galaxy Z Fold). Uses Shizuku, no root.</summary>
-    </entry>
-    <entry>
-      <title>colonelpanic8/freefall</title>
-      <link href="https://github.com/colonelpanic8/freefall"/>
-      <id>https://github.com/colonelpanic8/freefall</id>
-      <updated>2026-12-19T00:23:48.000Z</updated>
-      <summary>Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, Kotlin and WebRTC.</summary>
     </entry>
 </feed>
