@@ -3,9 +3,16 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-20T08:48:07.205Z</updated>
+  <updated>2026-12-21T09:50:05.713Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>yessGlory17/android-vision</title>
+      <link href="https://github.com/yessGlory17/android-vision"/>
+      <id>https://github.com/yessGlory17/android-vision</id>
+      <updated>2026-12-19T19:42:19.000Z</updated>
+      <summary>Real Android apps as floating 3D windows in your room. Just a phone and a cardboard VR headset.</summary>
+    </entry>
     <entry>
       <title>chongyangzhang92-hub/codex-go</title>
       <link href="https://github.com/chongyangzhang92-hub/codex-go"/>
@@ -52,7 +59,7 @@
       <title>OmerKurdi79/MiniApp-Runner-Release</title>
       <link href="https://github.com/OmerKurdi79/MiniApp-Runner-Release"/>
       <id>https://github.com/OmerKurdi79/MiniApp-Runner-Release</id>
-      <updated>2026-12-19T06:37:32.000Z</updated>
+      <updated>2026-12-21T06:21:21.000Z</updated>
       <summary>Offline-first Android MiniApp host engine (~100 KB HTML/JS apps with native ExoPlayer, FFmpeg, MediaStore, Notifications, Widgets, Termux &amp; Shizuku bridges)</summary>
     </entry>
     <entry>
@@ -150,8 +157,8 @@
       <title>SibtainOcn/Hazel</title>
       <link href="https://github.com/SibtainOcn/Hazel"/>
       <id>https://github.com/SibtainOcn/Hazel</id>
-      <updated>2026-12-20T08:05:23.000Z</updated>
-      <summary>Hazel 🍂✨ A modern interface, feature-rich Android app to save videos, audio, stories, images, and playlists from YouTube, Instagram, and 1700+ other sites in their original quality and formats.</summary>
+      <updated>2026-12-21T06:27:19.000Z</updated>
+      <summary>Hazel 🍂✨ A modern interface, versatile Android app to save videos, audio, stories, images, and playlists from YouTube, Instagram, and 1700+ other sites in their original quality and formats.</summary>
     </entry>
     <entry>
       <title>yizhixiaoheigou/10RemoteHub</title>
@@ -164,14 +171,14 @@
       <title>iras1/DeltaForceAssistant-Android</title>
       <link href="https://github.com/iras1/DeltaForceAssistant-Android"/>
       <id>https://github.com/iras1/DeltaForceAssistant-Android</id>
-      <updated>2026-12-19T23:27:11.000Z</updated>
-      <summary>特勤处助手 · 《三角洲行动》安卓版自动收菜助手，支持四站同步、后台巡检、自动解锁、收益排行和自定义制造队列。Android 11+ · Shizuku / Root</summary>
+      <updated>2026-12-20T19:33:27.000Z</updated>
+      <summary>特勤处助手 · 三角洲自动化工具｜《三角洲行动》免费开源安卓版自动收菜助手。支持特勤处自动制造、多分身托管、定时上号、收益统计、多渠道消息推送。Android 11+ · Shizuku / Root</summary>
     </entry>
     <entry>
       <title>canh0chua/remotetail</title>
       <link href="https://github.com/canh0chua/remotetail"/>
       <id>https://github.com/canh0chua/remotetail</id>
-      <updated>2026-12-19T15:42:04.000Z</updated>
+      <updated>2026-12-20T21:06:10.000Z</updated>
       <summary>Remote Android Debugging access via Tailscale and Shizuku</summary>
     </entry>
     <entry>
@@ -182,18 +189,18 @@
       <summary>RebirthRoot is an in-memory Android root front end using Shizuku and CVE-2026-143204 to gain temporary root without unlocking the bootloader</summary>
     </entry>
     <entry>
+      <title>arthur1573/dhizuku-toolbox</title>
+      <link href="https://github.com/arthur1573/dhizuku-toolbox"/>
+      <id>https://github.com/arthur1573/dhizuku-toolbox</id>
+      <updated>2026-12-21T09:25:27.000Z</updated>
+      <summary>vivo 免 Root 激活 Dhizuku 的工具箱：内置 Shizuku / Dhizuku / X Labs 幻实验室 / 遥测组件清理，一键安装与设备所有者下发</summary>
+    </entry>
+    <entry>
       <title>Izziox/FrostHush</title>
       <link href="https://github.com/Izziox/FrostHush"/>
       <id>https://github.com/Izziox/FrostHush</id>
       <updated>2026-12-11T04:21:15.000Z</updated>
       <summary>霜息 - 一款专注应用，通过Shizuku 暂停你选择的应用，帮助你保持专注。</summary>
-    </entry>
-    <entry>
-      <title>arthur1573/dhizuku-toolbox</title>
-      <link href="https://github.com/arthur1573/dhizuku-toolbox"/>
-      <id>https://github.com/arthur1573/dhizuku-toolbox</id>
-      <updated>2026-12-19T08:04:02.000Z</updated>
-      <summary>vivo 免 Root 激活 Dhizuku 的工具箱：内置 Shizuku / Dhizuku / X Labs 幻实验室 / 遥测组件清理，一键安装与设备所有者下发</summary>
     </entry>
     <entry>
       <title>CasketPizza/FoldTaskbarKeeper</title>
@@ -208,12 +215,5 @@
       <id>https://github.com/dzul019/termon-android</id>
       <updated>2026-12-19T01:57:39.000Z</updated>
       <summary>Open-source Android Root, Shizuku &amp; Non-Root utility: performance tuner, Game Space, floating FPS HUD, device security, and local BYOK AI Agent.</summary>
-    </entry>
-    <entry>
-      <title>Ikmjun/Antigravity-Android</title>
-      <link href="https://github.com/Ikmjun/Antigravity-Android"/>
-      <id>https://github.com/Ikmjun/Antigravity-Android</id>
-      <updated>2026-12-17T09:44:35.000Z</updated>
-      <summary>Android client for Google Antigravity CLI — native Compose UI (COUI), plugin marketplace, dual runtime (root / no-root via Shizuku)</summary>
     </entry>
 </feed>
