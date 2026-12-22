@@ -3,9 +3,30 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-21T09:50:05.713Z</updated>
+  <updated>2026-12-22T09:38:54.707Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>newo-ether/Agora</title>
+      <link href="https://github.com/newo-ether/Agora"/>
+      <id>https://github.com/newo-ether/Agora</id>
+      <updated>2026-12-22T09:19:42.000Z</updated>
+      <summary>Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control.</summary>
+    </entry>
+    <entry>
+      <title>lab-ok/galaxy-goat</title>
+      <link href="https://github.com/lab-ok/galaxy-goat"/>
+      <id>https://github.com/lab-ok/galaxy-goat</id>
+      <updated>2026-12-22T08:11:11.000Z</updated>
+      <summary>GOAT = Galaxy Optimization Advanced Tool. Galaxy tweaks without root — match Fold screen DPI, lock refresh rate, hide the status bar, debloat &amp; more via Shizuku. English / 한국어</summary>
+    </entry>
+    <entry>
+      <title>Linoleic/VirtualStage</title>
+      <link href="https://github.com/Linoleic/VirtualStage"/>
+      <id>https://github.com/Linoleic/VirtualStage</id>
+      <updated>2026-12-21T09:08:48.000Z</updated>
+      <summary>An Android background virtual-display keep-alive tool powered by Root + LSPosed.</summary>
+    </entry>
     <entry>
       <title>yessGlory17/android-vision</title>
       <link href="https://github.com/yessGlory17/android-vision"/>
@@ -24,8 +45,8 @@
       <title>saroo98/klipino</title>
       <link href="https://github.com/saroo98/klipino"/>
       <id>https://github.com/saroo98/klipino</id>
-      <updated>2026-11-16T14:16:26.000Z</updated>
-      <summary>Private offline clipboard history for Android using an authorised Shizuku recorder. MIT licensed.</summary>
+      <updated>2026-12-22T00:50:51.000Z</updated>
+      <summary>Offline clipboard history for Android. Save text and pictures, search past copies and paste with any keyboard. Powered by Shizuku. No ads, telemetry or internet permission.</summary>
     </entry>
     <entry>
       <title>musaddiqbaluch/QuickSlate</title>
@@ -38,7 +59,7 @@
       <title>barry-ran/QuickDesk</title>
       <link href="https://github.com/barry-ran/QuickDesk"/>
       <id>https://github.com/barry-ran/QuickDesk</id>
-      <updated>2026-12-18T11:22:06.000Z</updated>
+      <updated>2026-12-22T02:12:51.000Z</updated>
       <summary>QuickDesk is the first AI-native remote desktop — an open-source, free application with a built-in MCP (Model Context Protocol) Server that lets any AI agent see and control remote computers.</summary>
     </entry>
     <entry>
@@ -59,7 +80,7 @@
       <title>OmerKurdi79/MiniApp-Runner-Release</title>
       <link href="https://github.com/OmerKurdi79/MiniApp-Runner-Release"/>
       <id>https://github.com/OmerKurdi79/MiniApp-Runner-Release</id>
-      <updated>2026-12-21T06:21:21.000Z</updated>
+      <updated>2026-12-22T06:29:18.000Z</updated>
       <summary>Offline-first Android MiniApp host engine (~100 KB HTML/JS apps with native ExoPlayer, FFmpeg, MediaStore, Notifications, Widgets, Termux &amp; Shizuku bridges)</summary>
     </entry>
     <entry>
@@ -157,7 +178,7 @@
       <title>SibtainOcn/Hazel</title>
       <link href="https://github.com/SibtainOcn/Hazel"/>
       <id>https://github.com/SibtainOcn/Hazel</id>
-      <updated>2026-12-21T06:27:19.000Z</updated>
+      <updated>2026-12-22T04:19:28.000Z</updated>
       <summary>Hazel 🍂✨ A modern interface, versatile Android app to save videos, audio, stories, images, and playlists from YouTube, Instagram, and 1700+ other sites in their original quality and formats.</summary>
     </entry>
     <entry>
@@ -178,42 +199,21 @@
       <title>canh0chua/remotetail</title>
       <link href="https://github.com/canh0chua/remotetail"/>
       <id>https://github.com/canh0chua/remotetail</id>
-      <updated>2026-12-20T21:06:10.000Z</updated>
+      <updated>2026-12-22T08:03:59.000Z</updated>
       <summary>Remote Android Debugging access via Tailscale and Shizuku</summary>
     </entry>
     <entry>
       <title>xplicit-dev/RebirthRoot</title>
       <link href="https://github.com/xplicit-dev/RebirthRoot"/>
       <id>https://github.com/xplicit-dev/RebirthRoot</id>
-      <updated>2026-12-17T06:13:11.000Z</updated>
-      <summary>RebirthRoot is an in-memory Android root front end using Shizuku and CVE-2026-143204 to gain temporary root without unlocking the bootloader</summary>
+      <updated>2026-12-22T06:13:40.000Z</updated>
+      <summary>RebirthRoot — in-memory Android root via Shizuku with two exploit methods: CVE-2026-143466 (no boot settle or CPU-load gate) and CVE-2026-143204 (120 s boot settle + CPU-load gate).</summary>
     </entry>
     <entry>
       <title>arthur1573/dhizuku-toolbox</title>
       <link href="https://github.com/arthur1573/dhizuku-toolbox"/>
       <id>https://github.com/arthur1573/dhizuku-toolbox</id>
-      <updated>2026-12-21T09:25:27.000Z</updated>
+      <updated>2026-12-22T09:33:06.000Z</updated>
       <summary>vivo 免 Root 激活 Dhizuku 的工具箱：内置 Shizuku / Dhizuku / X Labs 幻实验室 / 遥测组件清理，一键安装与设备所有者下发</summary>
-    </entry>
-    <entry>
-      <title>Izziox/FrostHush</title>
-      <link href="https://github.com/Izziox/FrostHush"/>
-      <id>https://github.com/Izziox/FrostHush</id>
-      <updated>2026-12-11T04:21:15.000Z</updated>
-      <summary>霜息 - 一款专注应用，通过Shizuku 暂停你选择的应用，帮助你保持专注。</summary>
-    </entry>
-    <entry>
-      <title>CasketPizza/FoldTaskbarKeeper</title>
-      <link href="https://github.com/CasketPizza/FoldTaskbarKeeper"/>
-      <id>https://github.com/CasketPizza/FoldTaskbarKeeper</id>
-      <updated>2026-12-16T07:29:53.000Z</updated>
-      <summary>Keep Samsung's native taskbar with third-party launchers on the Galaxy Z Fold series. Optional Shizuku acceleration, no root required.</summary>
-    </entry>
-    <entry>
-      <title>dzul019/termon-android</title>
-      <link href="https://github.com/dzul019/termon-android"/>
-      <id>https://github.com/dzul019/termon-android</id>
-      <updated>2026-12-19T01:57:39.000Z</updated>
-      <summary>Open-source Android Root, Shizuku &amp; Non-Root utility: performance tuner, Game Space, floating FPS HUD, device security, and local BYOK AI Agent.</summary>
     </entry>
 </feed>
