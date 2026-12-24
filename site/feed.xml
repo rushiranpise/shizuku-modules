@@ -3,9 +3,16 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-23T09:16:21.271Z</updated>
+  <updated>2026-12-24T09:33:56.851Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>wyrtensi/wystore</title>
+      <link href="https://github.com/wyrtensi/wystore"/>
+      <id>https://github.com/wyrtensi/wystore</id>
+      <updated>2026-12-24T05:20:13.000Z</updated>
+      <summary>Единый магазин приложений для Android и Android TV: RuStore, зарубежные приложения (Wy Store Library), GitHub Releases и F-Droid — без входа, рекламы и аналитики, с поддержкой Shizuku и Root.</summary>
+    </entry>
     <entry>
       <title>AndreyPavlenko/Fermata</title>
       <link href="https://github.com/AndreyPavlenko/Fermata"/>
@@ -17,14 +24,14 @@
       <title>monetcarlos2026/MonetSU</title>
       <link href="https://github.com/monetcarlos2026/MonetSU"/>
       <id>https://github.com/monetcarlos2026/MonetSU</id>
-      <updated>2026-12-22T22:03:39.000Z</updated>
+      <updated>2026-12-23T13:52:54.000Z</updated>
       <summary>MonetSU · Android ADB / Root 授权管理器，采用超级莫奈液态玻璃控件，支持无线调试、电脑 ADB 和 Root 启动，提供应用授权、ADB 插件、应用冻结、超级外置工具、自动化接入和终端工具</summary>
     </entry>
     <entry>
       <title>newo-ether/Agora</title>
       <link href="https://github.com/newo-ether/Agora"/>
       <id>https://github.com/newo-ether/Agora</id>
-      <updated>2026-12-22T16:01:10.000Z</updated>
+      <updated>2026-12-23T10:59:34.000Z</updated>
       <summary>Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control.</summary>
     </entry>
     <entry>
@@ -52,15 +59,15 @@
       <title>chongyangzhang92-hub/codex-go</title>
       <link href="https://github.com/chongyangzhang92-hub/codex-go"/>
       <id>https://github.com/chongyangzhang92-hub/codex-go</id>
-      <updated>2026-12-23T05:12:15.000Z</updated>
+      <updated>2026-12-24T08:18:32.000Z</updated>
       <summary>Built for everyone: Skydive-grade real-time voice, Android virtual screens &amp; Voice-to-Codex handoff with NO ChatGPT login needed (even DeepSeek V4.1 Flash runs live) + on-device Codex CLI, Dot cloud companion, iOS &amp; HarmonyOS.</summary>
     </entry>
     <entry>
       <title>saroo98/klipino</title>
       <link href="https://github.com/saroo98/klipino"/>
       <id>https://github.com/saroo98/klipino</id>
-      <updated>2026-12-22T10:09:12.000Z</updated>
-      <summary>Offline clipboard history for Android. Save text and pictures, search past copies and paste with any keyboard. Powered by Shizuku. No ads, telemetry or internet permission.</summary>
+      <updated>2026-12-23T18:49:03.000Z</updated>
+      <summary>The most powerful offline clipboard manager for Android, customisable down to the smallest detail. Save text and pictures, instantly search your history and paste with any keyboard. 100% free forever. No ads, no telemetry, no internet permission.</summary>
     </entry>
     <entry>
       <title>musaddiqbaluch/QuickSlate</title>
@@ -84,18 +91,18 @@
       <summary>SIM Air（原 NRFR Pro）｜Android 双卡 SIM 国家码与运营商信息管理工具。支持 Shizuku 免 Root 或原生 Root，可按卡槽设置、还原配置并在重启后自动恢复。</summary>
     </entry>
     <entry>
+      <title>OmerKurdi79/MiniApp-Runner-Release</title>
+      <link href="https://github.com/OmerKurdi79/MiniApp-Runner-Release"/>
+      <id>https://github.com/OmerKurdi79/MiniApp-Runner-Release</id>
+      <updated>2026-12-23T20:30:05.000Z</updated>
+      <summary>Offline-first Android MiniApp host engine (~100 KB HTML/JS apps with native ExoPlayer, FFmpeg, MediaStore, Notifications, Widgets, Termux &amp; Shizuku bridges)</summary>
+    </entry>
+    <entry>
       <title>joroizin/myna-call-recorder</title>
       <link href="https://github.com/joroizin/myna-call-recorder"/>
       <id>https://github.com/joroizin/myna-call-recorder</id>
       <updated>2026-12-16T17:06:23.000Z</updated>
       <summary>Call recorder that works without root through an accessibility service. With Shizuku it can instead record both sides from the call audio itself. No internet permission.</summary>
-    </entry>
-    <entry>
-      <title>OmerKurdi79/MiniApp-Runner-Release</title>
-      <link href="https://github.com/OmerKurdi79/MiniApp-Runner-Release"/>
-      <id>https://github.com/OmerKurdi79/MiniApp-Runner-Release</id>
-      <updated>2026-12-22T06:29:18.000Z</updated>
-      <summary>Offline-first Android MiniApp host engine (~100 KB HTML/JS apps with native ExoPlayer, FFmpeg, MediaStore, Notifications, Widgets, Termux &amp; Shizuku bridges)</summary>
     </entry>
     <entry>
       <title>BEKO2210/ordo</title>
@@ -150,7 +157,7 @@
       <title>Imtiaz-Official/Smart-Edge</title>
       <link href="https://github.com/Imtiaz-Official/Smart-Edge"/>
       <id>https://github.com/Imtiaz-Official/Smart-Edge</id>
-      <updated>2026-12-18T05:22:34.000Z</updated>
+      <updated>2026-12-23T14:47:26.000Z</updated>
       <summary></summary>
     </entry>
     <entry>
@@ -192,7 +199,7 @@
       <title>SibtainOcn/Hazel</title>
       <link href="https://github.com/SibtainOcn/Hazel"/>
       <id>https://github.com/SibtainOcn/Hazel</id>
-      <updated>2026-12-23T09:10:30.000Z</updated>
+      <updated>2026-12-24T09:23:58.000Z</updated>
       <summary>Hazel 🍂✨ A modern, versatile android app to save videos, audio, stories, images, and playlists from YT, Instagram, and 1700+ sites in their original quality with synced lyrics, a built-in video and music editor, and more to explore</summary>
     </entry>
     <entry>
@@ -206,14 +213,7 @@
       <title>iras1/DeltaForceAssistant-Android</title>
       <link href="https://github.com/iras1/DeltaForceAssistant-Android"/>
       <id>https://github.com/iras1/DeltaForceAssistant-Android</id>
-      <updated>2026-12-20T19:33:27.000Z</updated>
-      <summary>特勤处助手 · 三角洲自动化工具｜《三角洲行动》免费开源安卓版自动收菜助手。支持特勤处自动制造、多分身托管、定时上号、收益统计、多渠道消息推送。Android 11+ · Shizuku / Root</summary>
-    </entry>
-    <entry>
-      <title>xplicit-dev/RebirthRoot</title>
-      <link href="https://github.com/xplicit-dev/RebirthRoot"/>
-      <id>https://github.com/xplicit-dev/RebirthRoot</id>
-      <updated>2026-12-22T06:13:40.000Z</updated>
-      <summary>RebirthRoot — in-memory Android root via Shizuku with two exploit methods: CVE-2026-143466 (no boot settle or CPU-load gate) and CVE-2026-143204 (120 s boot settle + CPU-load gate).</summary>
+      <updated>2026-12-23T16:44:34.000Z</updated>
+      <summary>特勤处助手 · 三角洲自动化工具｜《三角洲行动》免费开源安卓版自动收菜助手。支持特勤处自动制造、定时上号、收益统计、多渠道消息推送。Android 11+ · Shizuku / Root</summary>
     </entry>
 </feed>
