@@ -3,14 +3,35 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-24T09:33:56.851Z</updated>
+  <updated>2026-12-25T09:36:44.680Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>wingedpanther/openshelf</title>
+      <link href="https://github.com/wingedpanther/openshelf"/>
+      <id>https://github.com/wingedpanther/openshelf</id>
+      <updated>2026-12-24T15:18:02.000Z</updated>
+      <summary>An app store for Android TV that installs open-source TV apps from GitHub releases</summary>
+    </entry>
+    <entry>
+      <title>ken-0819/GVoice-Air</title>
+      <link href="https://github.com/ken-0819/GVoice-Air"/>
+      <id>https://github.com/ken-0819/GVoice-Air</id>
+      <updated>2026-12-24T22:44:43.000Z</updated>
+      <summary>GVoice Air｜全品牌 Android（Android 8–17）免 Root / Root 多 AI 语音快捷唤起、官方助手拦截与无障碍保活工具</summary>
+    </entry>
+    <entry>
+      <title>railgun0325/dsh-phone</title>
+      <link href="https://github.com/railgun0325/dsh-phone"/>
+      <id>https://github.com/railgun0325/dsh-phone</id>
+      <updated>2026-12-24T15:37:04.000Z</updated>
+      <summary>在安卓手机上运行 DeepSeek Harness。支持 Shizuku 免 Root 与 Root，提供手机模式、28 个安卓工具和独立的核心更新。</summary>
+    </entry>
     <entry>
       <title>wyrtensi/wystore</title>
       <link href="https://github.com/wyrtensi/wystore"/>
       <id>https://github.com/wyrtensi/wystore</id>
-      <updated>2026-12-24T05:20:13.000Z</updated>
+      <updated>2026-12-24T11:30:40.000Z</updated>
       <summary>Единый магазин приложений для Android и Android TV: RuStore, зарубежные приложения (Wy Store Library), GitHub Releases и F-Droid — без входа, рекламы и аналитики, с поддержкой Shizuku и Root.</summary>
     </entry>
     <entry>
@@ -24,7 +45,7 @@
       <title>monetcarlos2026/MonetSU</title>
       <link href="https://github.com/monetcarlos2026/MonetSU"/>
       <id>https://github.com/monetcarlos2026/MonetSU</id>
-      <updated>2026-12-23T13:52:54.000Z</updated>
+      <updated>2026-12-24T13:41:38.000Z</updated>
       <summary>MonetSU · Android ADB / Root 授权管理器，采用超级莫奈液态玻璃控件，支持无线调试、电脑 ADB 和 Root 启动，提供应用授权、ADB 插件、应用冻结、超级外置工具、自动化接入和终端工具</summary>
     </entry>
     <entry>
@@ -38,7 +59,7 @@
       <title>lab-ok/galaxy-goat</title>
       <link href="https://github.com/lab-ok/galaxy-goat"/>
       <id>https://github.com/lab-ok/galaxy-goat</id>
-      <updated>2026-12-22T08:11:11.000Z</updated>
+      <updated>2026-12-25T02:56:16.000Z</updated>
       <summary>GOAT = Galaxy Optimization Advanced Tool. Galaxy tweaks without root — match Fold screen DPI, lock refresh rate, hide the status bar, debloat &amp; more via Shizuku. English / 한국어</summary>
     </entry>
     <entry>
@@ -59,14 +80,14 @@
       <title>chongyangzhang92-hub/codex-go</title>
       <link href="https://github.com/chongyangzhang92-hub/codex-go"/>
       <id>https://github.com/chongyangzhang92-hub/codex-go</id>
-      <updated>2026-12-24T08:18:32.000Z</updated>
+      <updated>2026-12-25T01:30:59.000Z</updated>
       <summary>Built for everyone: Skydive-grade real-time voice, Android virtual screens &amp; Voice-to-Codex handoff with NO ChatGPT login needed (even DeepSeek V4.1 Flash runs live) + on-device Codex CLI, Dot cloud companion, iOS &amp; HarmonyOS.</summary>
     </entry>
     <entry>
       <title>saroo98/klipino</title>
       <link href="https://github.com/saroo98/klipino"/>
       <id>https://github.com/saroo98/klipino</id>
-      <updated>2026-12-23T18:49:03.000Z</updated>
+      <updated>2026-12-25T00:38:29.000Z</updated>
       <summary>The most powerful offline clipboard manager for Android, customisable down to the smallest detail. Save text and pictures, instantly search your history and paste with any keyboard. 100% free forever. No ads, no telemetry, no internet permission.</summary>
     </entry>
     <entry>
@@ -94,7 +115,7 @@
       <title>OmerKurdi79/MiniApp-Runner-Release</title>
       <link href="https://github.com/OmerKurdi79/MiniApp-Runner-Release"/>
       <id>https://github.com/OmerKurdi79/MiniApp-Runner-Release</id>
-      <updated>2026-12-23T20:30:05.000Z</updated>
+      <updated>2026-12-24T22:32:01.000Z</updated>
       <summary>Offline-first Android MiniApp host engine (~100 KB HTML/JS apps with native ExoPlayer, FFmpeg, MediaStore, Notifications, Widgets, Termux &amp; Shizuku bridges)</summary>
     </entry>
     <entry>
@@ -194,26 +215,5 @@
       <id>https://github.com/wonceylan-cmd/wishghost</id>
       <updated>2026-12-16T17:27:08.000Z</updated>
       <summary>WishGhost（许愿鬼）— AI Agent Executor for Android：虚拟第二屏后台操控，盲中继加密，本地安全四档</summary>
-    </entry>
-    <entry>
-      <title>SibtainOcn/Hazel</title>
-      <link href="https://github.com/SibtainOcn/Hazel"/>
-      <id>https://github.com/SibtainOcn/Hazel</id>
-      <updated>2026-12-24T09:23:58.000Z</updated>
-      <summary>Hazel 🍂✨ A modern, versatile android app to save videos, audio, stories, images, and playlists from YT, Instagram, and 1700+ sites in their original quality with synced lyrics, a built-in video and music editor, and more to explore</summary>
-    </entry>
-    <entry>
-      <title>yizhixiaoheigou/10RemoteHub</title>
-      <link href="https://github.com/yizhixiaoheigou/10RemoteHub"/>
-      <id>https://github.com/yizhixiaoheigou/10RemoteHub</id>
-      <updated>2026-12-16T18:38:57.000Z</updated>
-      <summary>闲置遥控器控制电脑、Android 手机与安卓电视，支持微信扫码与小微语音控机；拍照学键、语音输入、省内存模式，纯本地运行。Turn idle TV remotes into PC, Android &amp; Android TV controllers — 100% local.</summary>
-    </entry>
-    <entry>
-      <title>iras1/DeltaForceAssistant-Android</title>
-      <link href="https://github.com/iras1/DeltaForceAssistant-Android"/>
-      <id>https://github.com/iras1/DeltaForceAssistant-Android</id>
-      <updated>2026-12-23T16:44:34.000Z</updated>
-      <summary>特勤处助手 · 三角洲自动化工具｜《三角洲行动》免费开源安卓版自动收菜助手。支持特勤处自动制造、定时上号、收益统计、多渠道消息推送。Android 11+ · Shizuku / Root</summary>
     </entry>
 </feed>
