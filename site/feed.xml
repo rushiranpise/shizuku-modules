@@ -3,9 +3,23 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-25T09:36:44.680Z</updated>
+  <updated>2026-12-26T09:10:45.191Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>sunraku-dev7/handset-store</title>
+      <link href="https://github.com/sunraku-dev7/handset-store"/>
+      <id>https://github.com/sunraku-dev7/handset-store</id>
+      <updated>2026-12-26T08:25:12.000Z</updated>
+      <summary>Open-source Android app store, subscription savings scanner, Shizuku debloater, and community hub built with Kotlin and Jetpack Compose (GPL-3.0)</summary>
+    </entry>
+    <entry>
+      <title>fcaronte/CarWeb</title>
+      <link href="https://github.com/fcaronte/CarWeb"/>
+      <id>https://github.com/fcaronte/CarWeb</id>
+      <updated>2026-12-23T20:21:58.000Z</updated>
+      <summary>Modern Android Auto browser, built by blending an old functional hack with a new UI. Developed entirely through endless arguments with Gemini. Download at https://github.com/fcaronte/CarWeb/releases</summary>
+    </entry>
     <entry>
       <title>wingedpanther/openshelf</title>
       <link href="https://github.com/wingedpanther/openshelf"/>
@@ -17,21 +31,21 @@
       <title>ken-0819/GVoice-Air</title>
       <link href="https://github.com/ken-0819/GVoice-Air"/>
       <id>https://github.com/ken-0819/GVoice-Air</id>
-      <updated>2026-12-24T22:44:43.000Z</updated>
+      <updated>2026-12-25T15:25:15.000Z</updated>
       <summary>GVoice Air｜全品牌 Android（Android 8–17）免 Root / Root 多 AI 语音快捷唤起、官方助手拦截与无障碍保活工具</summary>
     </entry>
     <entry>
       <title>railgun0325/dsh-phone</title>
       <link href="https://github.com/railgun0325/dsh-phone"/>
       <id>https://github.com/railgun0325/dsh-phone</id>
-      <updated>2026-12-24T15:37:04.000Z</updated>
+      <updated>2026-12-25T18:24:54.000Z</updated>
       <summary>在安卓手机上运行 DeepSeek Harness。支持 Shizuku 免 Root 与 Root，提供手机模式、28 个安卓工具和独立的核心更新。</summary>
     </entry>
     <entry>
       <title>wyrtensi/wystore</title>
       <link href="https://github.com/wyrtensi/wystore"/>
       <id>https://github.com/wyrtensi/wystore</id>
-      <updated>2026-12-24T11:30:40.000Z</updated>
+      <updated>2026-12-25T22:53:33.000Z</updated>
       <summary>Единый магазин приложений для Android и Android TV: RuStore, зарубежные приложения (Wy Store Library), GitHub Releases и F-Droid — без входа, рекламы и аналитики, с поддержкой Shizuku и Root.</summary>
     </entry>
     <entry>
@@ -52,22 +66,22 @@
       <title>newo-ether/Agora</title>
       <link href="https://github.com/newo-ether/Agora"/>
       <id>https://github.com/newo-ether/Agora</id>
-      <updated>2026-12-23T10:59:34.000Z</updated>
+      <updated>2026-12-26T09:03:19.000Z</updated>
       <summary>Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control.</summary>
     </entry>
     <entry>
       <title>lab-ok/galaxy-goat</title>
       <link href="https://github.com/lab-ok/galaxy-goat"/>
       <id>https://github.com/lab-ok/galaxy-goat</id>
-      <updated>2026-12-25T02:56:16.000Z</updated>
+      <updated>2026-12-26T05:26:30.000Z</updated>
       <summary>GOAT = Galaxy Optimization Advanced Tool. Galaxy tweaks without root — match Fold screen DPI, lock refresh rate, hide the status bar, debloat &amp; more via Shizuku. English / 한국어</summary>
     </entry>
     <entry>
       <title>Linoleic/VirtualStage</title>
       <link href="https://github.com/Linoleic/VirtualStage"/>
       <id>https://github.com/Linoleic/VirtualStage</id>
-      <updated>2026-12-21T09:08:48.000Z</updated>
-      <summary>An Android background virtual-display keep-alive tool powered by Root + LSPosed.</summary>
+      <updated>2026-12-25T10:13:12.000Z</updated>
+      <summary>An Android background virtual-display keep-alive tool powered by Root + LSPosed or Shizuku(lite version).</summary>
     </entry>
     <entry>
       <title>yessGlory17/android-vision</title>
@@ -80,8 +94,8 @@
       <title>chongyangzhang92-hub/codex-go</title>
       <link href="https://github.com/chongyangzhang92-hub/codex-go"/>
       <id>https://github.com/chongyangzhang92-hub/codex-go</id>
-      <updated>2026-12-25T01:30:59.000Z</updated>
-      <summary>Built for everyone: Skydive-grade real-time voice, Android virtual screens &amp; Voice-to-Codex handoff with NO ChatGPT login needed (even DeepSeek V4.1 Flash runs live) + on-device Codex CLI, Dot cloud companion, iOS &amp; HarmonyOS.</summary>
+      <updated>2026-12-26T04:21:09.000Z</updated>
+      <summary>Native ARM64 Codex CLI + background Android virtual screen (no PC, no cloud phone, no Root). Off-Wi-Fi continuity after pairing (Android 12+ auto-pair) · 16 provider profiles (ChatGPT OAuth-&gt;Skydive) + BYOK · 67 locales · Dec 25-27 FREE UNLIMITED built-in frontier models.</summary>
     </entry>
     <entry>
       <title>saroo98/klipino</title>
@@ -115,7 +129,7 @@
       <title>OmerKurdi79/MiniApp-Runner-Release</title>
       <link href="https://github.com/OmerKurdi79/MiniApp-Runner-Release"/>
       <id>https://github.com/OmerKurdi79/MiniApp-Runner-Release</id>
-      <updated>2026-12-24T22:32:01.000Z</updated>
+      <updated>2026-12-26T00:06:34.000Z</updated>
       <summary>Offline-first Android MiniApp host engine (~100 KB HTML/JS apps with native ExoPlayer, FFmpeg, MediaStore, Notifications, Widgets, Termux &amp; Shizuku bridges)</summary>
     </entry>
     <entry>
@@ -201,19 +215,5 @@
       <id>https://github.com/N-Station/root_toolkit</id>
       <updated>2026-12-18T00:25:49.000Z</updated>
       <summary>轻量级 Android 10+ Root / Shizuku / ADB 工具箱：应用管理、冰箱、独立私人 DNS / NTP / 204、电池曲线与监控、系统调度、分区备份Traffic level Android 10+ Root / Shizuku / ADB Tool box: usage management, ice box, independent private DNS / NTP / 204, power line supply control, system level, partition management</summary>
-    </entry>
-    <entry>
-      <title>abhishektm055-cyber/fps-plus-android</title>
-      <link href="https://github.com/abhishektm055-cyber/fps-plus-android"/>
-      <id>https://github.com/abhishektm055-cyber/fps-plus-android</id>
-      <updated>2026-12-17T15:33:18.000Z</updated>
-      <summary>Open-source Android gaming performance utility</summary>
-    </entry>
-    <entry>
-      <title>wonceylan-cmd/wishghost</title>
-      <link href="https://github.com/wonceylan-cmd/wishghost"/>
-      <id>https://github.com/wonceylan-cmd/wishghost</id>
-      <updated>2026-12-16T17:27:08.000Z</updated>
-      <summary>WishGhost（许愿鬼）— AI Agent Executor for Android：虚拟第二屏后台操控，盲中继加密，本地安全四档</summary>
     </entry>
 </feed>
