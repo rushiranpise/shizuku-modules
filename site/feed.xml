@@ -3,21 +3,21 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-26T09:10:45.191Z</updated>
+  <updated>2026-12-27T09:33:39.124Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
     <entry>
       <title>sunraku-dev7/handset-store</title>
       <link href="https://github.com/sunraku-dev7/handset-store"/>
       <id>https://github.com/sunraku-dev7/handset-store</id>
-      <updated>2026-12-26T08:25:12.000Z</updated>
+      <updated>2026-12-27T04:42:38.000Z</updated>
       <summary>Open-source Android app store, subscription savings scanner, Shizuku debloater, and community hub built with Kotlin and Jetpack Compose (GPL-3.0)</summary>
     </entry>
     <entry>
       <title>fcaronte/CarWeb</title>
       <link href="https://github.com/fcaronte/CarWeb"/>
       <id>https://github.com/fcaronte/CarWeb</id>
-      <updated>2026-12-23T20:21:58.000Z</updated>
+      <updated>2026-12-26T13:14:06.000Z</updated>
       <summary>Modern Android Auto browser, built by blending an old functional hack with a new UI. Developed entirely through endless arguments with Gemini. Download at https://github.com/fcaronte/CarWeb/releases</summary>
     </entry>
     <entry>
@@ -31,7 +31,7 @@
       <title>ken-0819/GVoice-Air</title>
       <link href="https://github.com/ken-0819/GVoice-Air"/>
       <id>https://github.com/ken-0819/GVoice-Air</id>
-      <updated>2026-12-25T15:25:15.000Z</updated>
+      <updated>2026-12-27T03:15:09.000Z</updated>
       <summary>GVoice Air｜全品牌 Android（Android 8–17）免 Root / Root 多 AI 语音快捷唤起、官方助手拦截与无障碍保活工具</summary>
     </entry>
     <entry>
@@ -59,14 +59,14 @@
       <title>monetcarlos2026/MonetSU</title>
       <link href="https://github.com/monetcarlos2026/MonetSU"/>
       <id>https://github.com/monetcarlos2026/MonetSU</id>
-      <updated>2026-12-24T13:41:38.000Z</updated>
-      <summary>MonetSU · Android ADB / Root 授权管理器，采用超级莫奈液态玻璃控件，支持无线调试、电脑 ADB 和 Root 启动，提供应用授权、ADB 插件、应用冻结、超级外置工具、自动化接入和终端工具</summary>
+      <updated>2026-12-27T08:08:21.000Z</updated>
+      <summary>MonetSU · Android ADB / Root 完整开源授权管理器，采用超级莫奈 iOS27 液态玻璃控件，支持无线调试、电脑 ADB 和 Root 启动，提供应用授权、ADB 插件、应用冻结、超级外置工具、自动化接入、已连接的 WIFI 作为热点共享网络技术和终端工具，兼容 Shizuku 和 Dhizuku API</summary>
     </entry>
     <entry>
       <title>newo-ether/Agora</title>
       <link href="https://github.com/newo-ether/Agora"/>
       <id>https://github.com/newo-ether/Agora</id>
-      <updated>2026-12-26T09:03:19.000Z</updated>
+      <updated>2026-12-27T08:48:26.000Z</updated>
       <summary>Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control.</summary>
     </entry>
     <entry>
@@ -80,7 +80,7 @@
       <title>Linoleic/VirtualStage</title>
       <link href="https://github.com/Linoleic/VirtualStage"/>
       <id>https://github.com/Linoleic/VirtualStage</id>
-      <updated>2026-12-25T10:13:12.000Z</updated>
+      <updated>2026-12-26T16:27:39.000Z</updated>
       <summary>An Android background virtual-display keep-alive tool powered by Root + LSPosed or Shizuku(lite version).</summary>
     </entry>
     <entry>
@@ -94,8 +94,8 @@
       <title>chongyangzhang92-hub/codex-go</title>
       <link href="https://github.com/chongyangzhang92-hub/codex-go"/>
       <id>https://github.com/chongyangzhang92-hub/codex-go</id>
-      <updated>2026-12-26T04:21:09.000Z</updated>
-      <summary>Native ARM64 Codex CLI + background Android virtual screen (no PC, no cloud phone, no Root). Off-Wi-Fi continuity after pairing (Android 12+ auto-pair) · 16 provider profiles (ChatGPT OAuth-&gt;Skydive) + BYOK · 67 locales · Dec 25-27 FREE UNLIMITED built-in frontier models.</summary>
+      <updated>2026-12-26T16:37:26.000Z</updated>
+      <summary>Run Codex CLI on Android. Get Skydive-style live screen sharing and voice control with any supported model. No ChatGPT sign-in required. Let an AI agent use apps on virtual screens while you keep using your phone. Watch the 20-second Taobao demo with captions in 9 languages.</summary>
     </entry>
     <entry>
       <title>saroo98/klipino</title>
@@ -129,7 +129,7 @@
       <title>OmerKurdi79/MiniApp-Runner-Release</title>
       <link href="https://github.com/OmerKurdi79/MiniApp-Runner-Release"/>
       <id>https://github.com/OmerKurdi79/MiniApp-Runner-Release</id>
-      <updated>2026-12-26T00:06:34.000Z</updated>
+      <updated>2026-12-27T06:08:54.000Z</updated>
       <summary>Offline-first Android MiniApp host engine (~100 KB HTML/JS apps with native ExoPlayer, FFmpeg, MediaStore, Notifications, Widgets, Termux &amp; Shizuku bridges)</summary>
     </entry>
     <entry>
