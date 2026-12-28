@@ -3,14 +3,28 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-27T09:33:39.124Z</updated>
+  <updated>2026-12-28T10:30:00.948Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>Leon-Ning-san/SimRegion</title>
+      <link href="https://github.com/Leon-Ning-san/SimRegion"/>
+      <id>https://github.com/Leon-Ning-san/SimRegion</id>
+      <updated>2026-12-27T08:58:13.000Z</updated>
+      <summary>免 Root 修改 Android SIM 国家码 · 适配 Android 17+ 与双卡安全还原 · 硬件规格书美学 + AI 原生审计 CLI | No-root SIM country ISO override for Android 17+ via Shizuku.</summary>
+    </entry>
+    <entry>
+      <title>arcanosatan666/Charge-6</title>
+      <link href="https://github.com/arcanosatan666/Charge-6"/>
+      <id>https://github.com/arcanosatan666/Charge-6</id>
+      <updated>2026-12-28T08:09:16.000Z</updated>
+      <summary>Free Android charging animation app with 16-color gradients, Liquid Glass and Shizuku extras. Animação de carregamento para Android.</summary>
+    </entry>
     <entry>
       <title>sunraku-dev7/handset-store</title>
       <link href="https://github.com/sunraku-dev7/handset-store"/>
       <id>https://github.com/sunraku-dev7/handset-store</id>
-      <updated>2026-12-27T04:42:38.000Z</updated>
+      <updated>2026-12-28T04:58:49.000Z</updated>
       <summary>Open-source Android app store, subscription savings scanner, Shizuku debloater, and community hub built with Kotlin and Jetpack Compose (GPL-3.0)</summary>
     </entry>
     <entry>
@@ -45,8 +59,8 @@
       <title>wyrtensi/wystore</title>
       <link href="https://github.com/wyrtensi/wystore"/>
       <id>https://github.com/wyrtensi/wystore</id>
-      <updated>2026-12-25T22:53:33.000Z</updated>
-      <summary>Единый магазин приложений для Android и Android TV: RuStore, зарубежные приложения (Wy Store Library), GitHub Releases и F-Droid — без входа, рекламы и аналитики, с поддержкой Shizuku и Root.</summary>
+      <updated>2026-12-28T10:24:57.000Z</updated>
+      <summary>Российские приложения — и даже больше. Открытый магазин для Android и Android TV: RuStore, недоступные в РФ зарубежные приложения (Wy Store Library), GitHub и F-Droid — без входа и рекламы.</summary>
     </entry>
     <entry>
       <title>AndreyPavlenko/Fermata</title>
@@ -59,14 +73,14 @@
       <title>monetcarlos2026/MonetSU</title>
       <link href="https://github.com/monetcarlos2026/MonetSU"/>
       <id>https://github.com/monetcarlos2026/MonetSU</id>
-      <updated>2026-12-27T08:08:21.000Z</updated>
-      <summary>MonetSU · Android ADB / Root 完整开源授权管理器，采用超级莫奈 iOS27 液态玻璃控件，支持无线调试、电脑 ADB 和 Root 启动，提供应用授权、ADB 插件、应用冻结、超级外置工具、自动化接入、已连接的 WIFI 作为热点共享网络技术和终端工具，兼容 Shizuku 和 Dhizuku API</summary>
+      <updated>2026-12-28T09:00:18.000Z</updated>
+      <summary>MonetSU · Android ADB / Root 完整开源授权管理器，采用超级莫奈类 iOS27 实时液态玻璃渲染控件，支持无线调试、电脑 ADB 和 Root 启动，提供应用授权、ADB 插件、应用冻结、超级外置工具、自动化接入、已连接的 WIFI 作为热点共享网络技术和终端工具，兼容 Shizuku 和 Dhizuku API</summary>
     </entry>
     <entry>
       <title>newo-ether/Agora</title>
       <link href="https://github.com/newo-ether/Agora"/>
       <id>https://github.com/newo-ether/Agora</id>
-      <updated>2026-12-27T08:48:26.000Z</updated>
+      <updated>2026-12-28T08:59:46.000Z</updated>
       <summary>Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control.</summary>
     </entry>
     <entry>
@@ -94,14 +108,14 @@
       <title>chongyangzhang92-hub/codex-go</title>
       <link href="https://github.com/chongyangzhang92-hub/codex-go"/>
       <id>https://github.com/chongyangzhang92-hub/codex-go</id>
-      <updated>2026-12-26T16:37:26.000Z</updated>
+      <updated>2026-12-28T08:05:04.000Z</updated>
       <summary>Run Codex CLI on Android. Get Skydive-style live screen sharing and voice control with any supported model. No ChatGPT sign-in required. Let an AI agent use apps on virtual screens while you keep using your phone. Watch the 20-second Taobao demo with captions in 9 languages.</summary>
     </entry>
     <entry>
       <title>saroo98/klipino</title>
       <link href="https://github.com/saroo98/klipino"/>
       <id>https://github.com/saroo98/klipino</id>
-      <updated>2026-12-25T00:38:29.000Z</updated>
+      <updated>2026-12-27T15:41:28.000Z</updated>
       <summary>The most powerful offline clipboard manager for Android, customisable down to the smallest detail. Save text and pictures, instantly search your history and paste with any keyboard. 100% free forever. No ads, no telemetry, no internet permission.</summary>
     </entry>
     <entry>
@@ -129,7 +143,7 @@
       <title>OmerKurdi79/MiniApp-Runner-Release</title>
       <link href="https://github.com/OmerKurdi79/MiniApp-Runner-Release"/>
       <id>https://github.com/OmerKurdi79/MiniApp-Runner-Release</id>
-      <updated>2026-12-27T06:08:54.000Z</updated>
+      <updated>2026-12-28T06:30:24.000Z</updated>
       <summary>Offline-first Android MiniApp host engine (~100 KB HTML/JS apps with native ExoPlayer, FFmpeg, MediaStore, Notifications, Widgets, Termux &amp; Shizuku bridges)</summary>
     </entry>
     <entry>
@@ -201,19 +215,5 @@
       <id>https://github.com/binhmod/FPSViewer</id>
       <updated>2026-05-21T05:40:14.000Z</updated>
       <summary>FPS viewer overlay with graph</summary>
-    </entry>
-    <entry>
-      <title>weijievpl/whale-vc</title>
-      <link href="https://github.com/weijievpl/whale-vc"/>
-      <id>https://github.com/weijievpl/whale-vc</id>
-      <updated>2026-12-18T20:44:03.000Z</updated>
-      <summary>鲸变 WhaleVC · 安卓本地实时 AI 变声器：RVC 全程在手机上推理、不上传音频（可选高通 QNN NPU 加速），经 Shizuku 免 Root / Root 虚拟麦注入微信/QQ/抖音/游戏；声学去电音、个人声纹自动移调、11 个内置合规音色、120Hz 液态玻璃三种界面材质、快捷磁贴。GPL-3.0</summary>
-    </entry>
-    <entry>
-      <title>N-Station/root_toolkit</title>
-      <link href="https://github.com/N-Station/root_toolkit"/>
-      <id>https://github.com/N-Station/root_toolkit</id>
-      <updated>2026-12-18T00:25:49.000Z</updated>
-      <summary>轻量级 Android 10+ Root / Shizuku / ADB 工具箱：应用管理、冰箱、独立私人 DNS / NTP / 204、电池曲线与监控、系统调度、分区备份Traffic level Android 10+ Root / Shizuku / ADB Tool box: usage management, ice box, independent private DNS / NTP / 204, power line supply control, system level, partition management</summary>
     </entry>
 </feed>
