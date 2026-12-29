@@ -3,14 +3,42 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-28T10:30:00.948Z</updated>
+  <updated>2026-12-29T10:08:23.378Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>HuzaifaKhalid1311/DropSauce</title>
+      <link href="https://github.com/HuzaifaKhalid1311/DropSauce"/>
+      <id>https://github.com/HuzaifaKhalid1311/DropSauce</id>
+      <updated>2026-12-28T21:19:38.000Z</updated>
+      <summary>A comic and novel reading app designed with Material Expressive that works with a wide range of extensions</summary>
+    </entry>
+    <entry>
+      <title>arjunwalker435/crystaldiskinfo-9-shizuku</title>
+      <link href="https://github.com/arjunwalker435/crystaldiskinfo-9-shizuku"/>
+      <id>https://github.com/arjunwalker435/crystaldiskinfo-9-shizuku</id>
+      <updated>2026-12-28T12:09:08.000Z</updated>
+      <summary>Crystaldiskinfo 9 Shizuku reads S.M.A.R.T. drive data and reports disk health on Windows using Shizuku elevated permissions.</summary>
+    </entry>
+    <entry>
+      <title>reyzzxx/efira</title>
+      <link href="https://github.com/reyzzxx/efira"/>
+      <id>https://github.com/reyzzxx/efira</id>
+      <updated>2026-12-28T20:02:58.000Z</updated>
+      <summary>A mobile network monitor for Android that reads straight from the modem: every carrier, signalling, maps, logs.</summary>
+    </entry>
+    <entry>
+      <title>zimiaonei/lynkco-shizuku-auto</title>
+      <link href="https://github.com/zimiaonei/lynkco-shizuku-auto"/>
+      <id>https://github.com/zimiaonei/lynkco-shizuku-auto</id>
+      <updated>2026-12-28T15:53:20.000Z</updated>
+      <summary>Lynk &amp; Co daily sign-in &amp; post share automation (Android Shizuku APK + Python/Termux)</summary>
+    </entry>
     <entry>
       <title>Leon-Ning-san/SimRegion</title>
       <link href="https://github.com/Leon-Ning-san/SimRegion"/>
       <id>https://github.com/Leon-Ning-san/SimRegion</id>
-      <updated>2026-12-27T08:58:13.000Z</updated>
+      <updated>2026-12-28T14:39:02.000Z</updated>
       <summary>免 Root 修改 Android SIM 国家码 · 适配 Android 17+ 与双卡安全还原 · 硬件规格书美学 + AI 原生审计 CLI | No-root SIM country ISO override for Android 17+ via Shizuku.</summary>
     </entry>
     <entry>
@@ -24,7 +52,7 @@
       <title>sunraku-dev7/handset-store</title>
       <link href="https://github.com/sunraku-dev7/handset-store"/>
       <id>https://github.com/sunraku-dev7/handset-store</id>
-      <updated>2026-12-28T04:58:49.000Z</updated>
+      <updated>2026-12-29T05:45:01.000Z</updated>
       <summary>Open-source Android app store, subscription savings scanner, Shizuku debloater, and community hub built with Kotlin and Jetpack Compose (GPL-3.0)</summary>
     </entry>
     <entry>
@@ -59,7 +87,7 @@
       <title>wyrtensi/wystore</title>
       <link href="https://github.com/wyrtensi/wystore"/>
       <id>https://github.com/wyrtensi/wystore</id>
-      <updated>2026-12-28T10:24:57.000Z</updated>
+      <updated>2026-12-28T18:31:36.000Z</updated>
       <summary>Российские приложения — и даже больше. Открытый магазин для Android и Android TV: RuStore, недоступные в РФ зарубежные приложения (Wy Store Library), GitHub и F-Droid — без входа и рекламы.</summary>
     </entry>
     <entry>
@@ -73,21 +101,21 @@
       <title>monetcarlos2026/MonetSU</title>
       <link href="https://github.com/monetcarlos2026/MonetSU"/>
       <id>https://github.com/monetcarlos2026/MonetSU</id>
-      <updated>2026-12-28T09:00:18.000Z</updated>
-      <summary>MonetSU · Android ADB / Root 完整开源授权管理器，采用超级莫奈类 iOS27 实时液态玻璃渲染控件，支持无线调试、电脑 ADB 和 Root 启动，提供应用授权、ADB 插件、应用冻结、超级外置工具、自动化接入、已连接的 WIFI 作为热点共享网络技术和终端工具，兼容 Shizuku 和 Dhizuku API</summary>
+      <updated>2026-12-29T09:12:28.000Z</updated>
+      <summary>MonetSU · Android ADB / Root · 一款完整遵循规范的开源授权管理器，采用超级莫奈类 iOS27 实时液态玻璃渲染控件，支持无线调试、电脑 ADB 和 Root 启动，提供应用授权、ADB 插件、应用冻结、超级外置工具、自动化接入、已连接的 WIFI 作为热点共享网络技术和终端工具，兼容 Shizuku 和 Dhizuku API</summary>
     </entry>
     <entry>
       <title>newo-ether/Agora</title>
       <link href="https://github.com/newo-ether/Agora"/>
       <id>https://github.com/newo-ether/Agora</id>
-      <updated>2026-12-28T08:59:46.000Z</updated>
+      <updated>2026-12-28T15:43:29.000Z</updated>
       <summary>Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control.</summary>
     </entry>
     <entry>
       <title>lab-ok/galaxy-goat</title>
       <link href="https://github.com/lab-ok/galaxy-goat"/>
       <id>https://github.com/lab-ok/galaxy-goat</id>
-      <updated>2026-12-26T05:26:30.000Z</updated>
+      <updated>2026-12-29T07:31:49.000Z</updated>
       <summary>GOAT = Galaxy Optimization Advanced Tool. Galaxy tweaks without root — match Fold screen DPI, lock refresh rate, hide the status bar, debloat &amp; more via Shizuku. English / 한국어</summary>
     </entry>
     <entry>
@@ -108,14 +136,14 @@
       <title>chongyangzhang92-hub/codex-go</title>
       <link href="https://github.com/chongyangzhang92-hub/codex-go"/>
       <id>https://github.com/chongyangzhang92-hub/codex-go</id>
-      <updated>2026-12-28T08:05:04.000Z</updated>
+      <updated>2026-12-29T05:36:26.000Z</updated>
       <summary>Run Codex CLI on Android. Get Skydive-style live screen sharing and voice control with any supported model. No ChatGPT sign-in required. Let an AI agent use apps on virtual screens while you keep using your phone. Watch the 20-second Taobao demo with captions in 9 languages.</summary>
     </entry>
     <entry>
       <title>saroo98/klipino</title>
       <link href="https://github.com/saroo98/klipino"/>
       <id>https://github.com/saroo98/klipino</id>
-      <updated>2026-12-27T15:41:28.000Z</updated>
+      <updated>2026-12-29T01:07:31.000Z</updated>
       <summary>The most powerful offline clipboard manager for Android, customisable down to the smallest detail. Save text and pictures, instantly search your history and paste with any keyboard. 100% free forever. No ads, no telemetry, no internet permission.</summary>
     </entry>
     <entry>
@@ -143,8 +171,8 @@
       <title>OmerKurdi79/MiniApp-Runner-Release</title>
       <link href="https://github.com/OmerKurdi79/MiniApp-Runner-Release"/>
       <id>https://github.com/OmerKurdi79/MiniApp-Runner-Release</id>
-      <updated>2026-12-28T06:30:24.000Z</updated>
-      <summary>Offline-first Android MiniApp host engine (~100 KB HTML/JS apps with native ExoPlayer, FFmpeg, MediaStore, Notifications, Widgets, Termux &amp; Shizuku bridges)</summary>
+      <updated>2026-12-29T08:57:05.000Z</updated>
+      <summary>Offline-first Android MiniApp host engine (~100 KB HTML/JS apps with ExoPlayer, FFmpeg, TorrServer, Overlays, MediaStore, Widgets, Termux, Shizuku &amp; per-app permissions)</summary>
     </entry>
     <entry>
       <title>joroizin/myna-call-recorder</title>
@@ -187,33 +215,5 @@
       <id>https://github.com/yelinlinzlc/Scalpel</id>
       <updated>2026-12-18T05:22:10.000Z</updated>
       <summary>面向 Root / Shizuku 用户的 Android 系统透视与调校工具：进程、网络、应用、设备、终端一屏剖开。纯本地、不申请联网权限、MIT 开源。个人练手项目。</summary>
-    </entry>
-    <entry>
-      <title>Rish shell</title>
-      <link href="pages/RISH.md"/>
-      <id>pages/RISH.md</id>
-      <updated>2026-12-19T08:43:32.752Z</updated>
-      <summary>d)</summary>
-    </entry>
-    <entry>
-      <title>TrimGuard</title>
-      <link href="https://play.google.com/store/apps/details?id=zret.cacgimrt"/>
-      <id>https://play.google.com/store/apps/details?id=zret.cacgimrt</id>
-      <updated>2026-12-19T08:43:32.752Z</updated>
-      <summary>Clears the cache of all apps with one tap through pm trim-caches and Shizuku. Shows the cache size of each app, sorts by it, and has a 4×1 widget and a per-brand Shizuku setup guide.</summary>
-    </entry>
-    <entry>
-      <title>Imtiaz-Official/Smart-Edge</title>
-      <link href="https://github.com/Imtiaz-Official/Smart-Edge"/>
-      <id>https://github.com/Imtiaz-Official/Smart-Edge</id>
-      <updated>2026-12-23T14:47:26.000Z</updated>
-      <summary></summary>
-    </entry>
-    <entry>
-      <title>binhmod/FPSViewer</title>
-      <link href="https://github.com/binhmod/FPSViewer"/>
-      <id>https://github.com/binhmod/FPSViewer</id>
-      <updated>2026-05-21T05:40:14.000Z</updated>
-      <summary>FPS viewer overlay with graph</summary>
     </entry>
 </feed>
