@@ -3,36 +3,43 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-29T10:08:23.378Z</updated>
+  <updated>2026-12-30T10:00:26.589Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>NarYuki/Droidmony</title>
+      <link href="https://github.com/NarYuki/Droidmony"/>
+      <id>https://github.com/NarYuki/Droidmony</id>
+      <updated>2026-12-30T09:18:37.000Z</updated>
+      <summary>HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root</summary>
+    </entry>
     <entry>
       <title>HuzaifaKhalid1311/DropSauce</title>
       <link href="https://github.com/HuzaifaKhalid1311/DropSauce"/>
       <id>https://github.com/HuzaifaKhalid1311/DropSauce</id>
-      <updated>2026-12-28T21:19:38.000Z</updated>
+      <updated>2026-12-29T15:13:25.000Z</updated>
       <summary>A comic and novel reading app designed with Material Expressive that works with a wide range of extensions</summary>
     </entry>
     <entry>
       <title>arjunwalker435/crystaldiskinfo-9-shizuku</title>
       <link href="https://github.com/arjunwalker435/crystaldiskinfo-9-shizuku"/>
       <id>https://github.com/arjunwalker435/crystaldiskinfo-9-shizuku</id>
-      <updated>2026-12-28T12:09:08.000Z</updated>
+      <updated>2026-12-29T22:13:07.000Z</updated>
       <summary>Crystaldiskinfo 9 Shizuku reads S.M.A.R.T. drive data and reports disk health on Windows using Shizuku elevated permissions.</summary>
     </entry>
     <entry>
       <title>reyzzxx/efira</title>
       <link href="https://github.com/reyzzxx/efira"/>
       <id>https://github.com/reyzzxx/efira</id>
-      <updated>2026-12-28T20:02:58.000Z</updated>
+      <updated>2026-12-30T00:08:17.000Z</updated>
       <summary>A mobile network monitor for Android that reads straight from the modem: every carrier, signalling, maps, logs.</summary>
     </entry>
     <entry>
       <title>zimiaonei/lynkco-shizuku-auto</title>
       <link href="https://github.com/zimiaonei/lynkco-shizuku-auto"/>
       <id>https://github.com/zimiaonei/lynkco-shizuku-auto</id>
-      <updated>2026-12-28T15:53:20.000Z</updated>
-      <summary>Lynk &amp; Co daily sign-in &amp; post share automation (Android Shizuku APK + Python/Termux)</summary>
+      <updated>2026-12-30T02:32:33.000Z</updated>
+      <summary>领克自动签到 · 轻云签 CloudCheck｜支持每日签到、文章分享和车况查询。可在 Android、iPhone、Windows 上使用，或通过 Docker 自建服务。</summary>
     </entry>
     <entry>
       <title>Leon-Ning-san/SimRegion</title>
@@ -52,7 +59,7 @@
       <title>sunraku-dev7/handset-store</title>
       <link href="https://github.com/sunraku-dev7/handset-store"/>
       <id>https://github.com/sunraku-dev7/handset-store</id>
-      <updated>2026-12-29T05:45:01.000Z</updated>
+      <updated>2026-12-30T06:34:36.000Z</updated>
       <summary>Open-source Android app store, subscription savings scanner, Shizuku debloater, and community hub built with Kotlin and Jetpack Compose (GPL-3.0)</summary>
     </entry>
     <entry>
@@ -66,7 +73,7 @@
       <title>wingedpanther/openshelf</title>
       <link href="https://github.com/wingedpanther/openshelf"/>
       <id>https://github.com/wingedpanther/openshelf</id>
-      <updated>2026-12-24T15:18:02.000Z</updated>
+      <updated>2026-12-29T16:16:32.000Z</updated>
       <summary>An app store for Android TV that installs open-source TV apps from GitHub releases</summary>
     </entry>
     <entry>
@@ -87,7 +94,7 @@
       <title>wyrtensi/wystore</title>
       <link href="https://github.com/wyrtensi/wystore"/>
       <id>https://github.com/wyrtensi/wystore</id>
-      <updated>2026-12-28T18:31:36.000Z</updated>
+      <updated>2026-12-29T13:58:09.000Z</updated>
       <summary>Российские приложения — и даже больше. Открытый магазин для Android и Android TV: RuStore, недоступные в РФ зарубежные приложения (Wy Store Library), GitHub и F-Droid — без входа и рекламы.</summary>
     </entry>
     <entry>
@@ -101,14 +108,14 @@
       <title>monetcarlos2026/MonetSU</title>
       <link href="https://github.com/monetcarlos2026/MonetSU"/>
       <id>https://github.com/monetcarlos2026/MonetSU</id>
-      <updated>2026-12-29T09:12:28.000Z</updated>
-      <summary>MonetSU · Android ADB / Root · 一款完整遵循规范的开源授权管理器，采用超级莫奈类 iOS27 实时液态玻璃渲染控件，支持无线调试、电脑 ADB 和 Root 启动，提供应用授权、ADB 插件、应用冻结、超级外置工具、自动化接入、已连接的 WIFI 作为热点共享网络技术和终端工具，兼容 Shizuku 和 Dhizuku API</summary>
+      <updated>2026-12-30T09:51:23.000Z</updated>
+      <summary>MonetSU · Android ADB / Root · 一款完整遵循规范的免费开源授权管理器，采用超级莫奈类 iOS27 实时液态玻璃渲染控件，支持无线调试、电脑 ADB 和 Root 启动，提供应用授权、ADB 插件、应用冻结、超级外置工具、自动化接入、已连接的 WIFI 作为热点共享网络技术和终端工具，兼容 Shizuku 和 Dhizuku API</summary>
     </entry>
     <entry>
       <title>newo-ether/Agora</title>
       <link href="https://github.com/newo-ether/Agora"/>
       <id>https://github.com/newo-ether/Agora</id>
-      <updated>2026-12-28T15:43:29.000Z</updated>
+      <updated>2026-12-30T08:53:32.000Z</updated>
       <summary>Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control.</summary>
     </entry>
     <entry>
@@ -136,14 +143,14 @@
       <title>chongyangzhang92-hub/codex-go</title>
       <link href="https://github.com/chongyangzhang92-hub/codex-go"/>
       <id>https://github.com/chongyangzhang92-hub/codex-go</id>
-      <updated>2026-12-29T05:36:26.000Z</updated>
+      <updated>2026-12-30T08:37:37.000Z</updated>
       <summary>Run Codex CLI on Android. Get Skydive-style live screen sharing and voice control with any supported model. No ChatGPT sign-in required. Let an AI agent use apps on virtual screens while you keep using your phone. Watch the 20-second Taobao demo with captions in 9 languages.</summary>
     </entry>
     <entry>
       <title>saroo98/klipino</title>
       <link href="https://github.com/saroo98/klipino"/>
       <id>https://github.com/saroo98/klipino</id>
-      <updated>2026-12-29T01:07:31.000Z</updated>
+      <updated>2026-12-30T08:43:15.000Z</updated>
       <summary>The most powerful offline clipboard manager for Android, customisable down to the smallest detail. Save text and pictures, instantly search your history and paste with any keyboard. 100% free forever. No ads, no telemetry, no internet permission.</summary>
     </entry>
     <entry>
@@ -171,8 +178,8 @@
       <title>OmerKurdi79/MiniApp-Runner-Release</title>
       <link href="https://github.com/OmerKurdi79/MiniApp-Runner-Release"/>
       <id>https://github.com/OmerKurdi79/MiniApp-Runner-Release</id>
-      <updated>2026-12-29T08:57:05.000Z</updated>
-      <summary>Offline-first Android MiniApp host engine (~100 KB HTML/JS apps with ExoPlayer, FFmpeg, TorrServer, Overlays, MediaStore, Widgets, Termux, Shizuku &amp; per-app permissions)</summary>
+      <updated>2026-12-30T08:56:02.000Z</updated>
+      <summary>Offline-first Android MiniApp host engine (~100 KB HTML/JS apps with ExoPlayer, FFmpeg, headless plugins, Overlays, MediaStore, Widgets, Termux, Shizuku &amp; per-app permissions)</summary>
     </entry>
     <entry>
       <title>joroizin/myna-call-recorder</title>
@@ -208,12 +215,5 @@
       <id>https://github.com/UFOAlastor/RGDDS-ScreenSwap</id>
       <updated>2026-12-12T07:55:52.000Z</updated>
       <summary>One-tap dual-screen app swapper for Anbernic RG DDS (powered by Shizuku, no root required). / 安博尼克 RG DDS 双屏应用一键互换工具（基于 Shizuku，免 Root）。</summary>
-    </entry>
-    <entry>
-      <title>yelinlinzlc/Scalpel</title>
-      <link href="https://github.com/yelinlinzlc/Scalpel"/>
-      <id>https://github.com/yelinlinzlc/Scalpel</id>
-      <updated>2026-12-18T05:22:10.000Z</updated>
-      <summary>面向 Root / Shizuku 用户的 Android 系统透视与调校工具：进程、网络、应用、设备、终端一屏剖开。纯本地、不申请联网权限、MIT 开源。个人练手项目。</summary>
     </entry>
 </feed>
