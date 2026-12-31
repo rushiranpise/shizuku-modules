@@ -3,28 +3,49 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-30T10:00:26.589Z</updated>
+  <updated>2026-12-31T09:55:26.958Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>lilixu3/danmu-api-android</title>
+      <link href="https://github.com/lilixu3/danmu-api-android"/>
+      <id>https://github.com/lilixu3/danmu-api-android</id>
+      <updated>2026-12-31T06:49:18.000Z</updated>
+      <summary>基于 huangxd-/danmu_api 的安卓 App：内置 Node.js，本机一键启用弹幕 API 服务</summary>
+    </entry>
+    <entry>
+      <title>bjendaik/DexAdvanced</title>
+      <link href="https://github.com/bjendaik/DexAdvanced"/>
+      <id>https://github.com/bjendaik/DexAdvanced</id>
+      <updated>2026-12-30T14:36:06.000Z</updated>
+      <summary>Modular, non-root toolkit for Samsung DeX (Android 12+, Shizuku). Display Control, Multi Monitor, Phone Mirroring, DeX Web, Battery Protection, S Pen Air Mouse, Camera Viewer, DeX Live Wallpaper, Cursor Effects and Workspace Manager. Independent Stable/DEV module OTA.</summary>
+    </entry>
+    <entry>
+      <title>kizaki-R/Dejima</title>
+      <link href="https://github.com/kizaki-R/Dejima"/>
+      <id>https://github.com/kizaki-R/Dejima</id>
+      <updated>2026-12-30T16:28:30.000Z</updated>
+      <summary>讓陸版安卓手機在海外正常當主力機：改善 FCM 推播延遲，啟用 Google 助理、Gemini 與畫圈搜尋。Fixes push notifications, Google Assistant and Circle to Search on China-ROM Android phones (HyperOS, MagicOS, ColorOS). Works with Shizuku, root or LSPosed.</summary>
+    </entry>
     <entry>
       <title>NarYuki/Droidmony</title>
       <link href="https://github.com/NarYuki/Droidmony"/>
       <id>https://github.com/NarYuki/Droidmony</id>
-      <updated>2026-12-30T09:18:37.000Z</updated>
+      <updated>2026-12-31T09:35:35.000Z</updated>
       <summary>HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root</summary>
     </entry>
     <entry>
       <title>HuzaifaKhalid1311/DropSauce</title>
       <link href="https://github.com/HuzaifaKhalid1311/DropSauce"/>
       <id>https://github.com/HuzaifaKhalid1311/DropSauce</id>
-      <updated>2026-12-29T15:13:25.000Z</updated>
+      <updated>2026-12-30T19:43:09.000Z</updated>
       <summary>A comic and novel reading app designed with Material Expressive that works with a wide range of extensions</summary>
     </entry>
     <entry>
       <title>arjunwalker435/crystaldiskinfo-9-shizuku</title>
       <link href="https://github.com/arjunwalker435/crystaldiskinfo-9-shizuku"/>
       <id>https://github.com/arjunwalker435/crystaldiskinfo-9-shizuku</id>
-      <updated>2026-12-29T22:13:07.000Z</updated>
+      <updated>2026-12-31T00:23:25.000Z</updated>
       <summary>Crystaldiskinfo 9 Shizuku reads S.M.A.R.T. drive data and reports disk health on Windows using Shizuku elevated permissions.</summary>
     </entry>
     <entry>
@@ -38,7 +59,7 @@
       <title>zimiaonei/lynkco-shizuku-auto</title>
       <link href="https://github.com/zimiaonei/lynkco-shizuku-auto"/>
       <id>https://github.com/zimiaonei/lynkco-shizuku-auto</id>
-      <updated>2026-12-30T02:32:33.000Z</updated>
+      <updated>2026-12-30T14:15:00.000Z</updated>
       <summary>领克自动签到 · 轻云签 CloudCheck｜支持每日签到、文章分享和车况查询。可在 Android、iPhone、Windows 上使用，或通过 Docker 自建服务。</summary>
     </entry>
     <entry>
@@ -73,14 +94,14 @@
       <title>wingedpanther/openshelf</title>
       <link href="https://github.com/wingedpanther/openshelf"/>
       <id>https://github.com/wingedpanther/openshelf</id>
-      <updated>2026-12-29T16:16:32.000Z</updated>
+      <updated>2026-12-30T10:44:20.000Z</updated>
       <summary>An app store for Android TV that installs open-source TV apps from GitHub releases</summary>
     </entry>
     <entry>
       <title>ken-0819/GVoice-Air</title>
       <link href="https://github.com/ken-0819/GVoice-Air"/>
       <id>https://github.com/ken-0819/GVoice-Air</id>
-      <updated>2026-12-27T03:15:09.000Z</updated>
+      <updated>2026-12-30T11:20:26.000Z</updated>
       <summary>GVoice Air｜全品牌 Android（Android 8–17）免 Root / Root 多 AI 语音快捷唤起、官方助手拦截与无障碍保活工具</summary>
     </entry>
     <entry>
@@ -94,7 +115,7 @@
       <title>wyrtensi/wystore</title>
       <link href="https://github.com/wyrtensi/wystore"/>
       <id>https://github.com/wyrtensi/wystore</id>
-      <updated>2026-12-29T13:58:09.000Z</updated>
+      <updated>2026-12-30T13:10:45.000Z</updated>
       <summary>Российские приложения — и даже больше. Открытый магазин для Android и Android TV: RuStore, недоступные в РФ зарубежные приложения (Wy Store Library), GitHub и F-Droid — без входа и рекламы.</summary>
     </entry>
     <entry>
@@ -108,14 +129,14 @@
       <title>monetcarlos2026/MonetSU</title>
       <link href="https://github.com/monetcarlos2026/MonetSU"/>
       <id>https://github.com/monetcarlos2026/MonetSU</id>
-      <updated>2026-12-30T09:51:23.000Z</updated>
-      <summary>MonetSU · Android ADB / Root · 一款完整遵循规范的免费开源授权管理器，采用超级莫奈类 iOS27 实时液态玻璃渲染控件，支持无线调试、电脑 ADB 和 Root 启动，提供应用授权、ADB 插件、应用冻结、超级外置工具、自动化接入、已连接的 WIFI 作为热点共享网络技术和终端工具，兼容 Shizuku 和 Dhizuku API</summary>
+      <updated>2026-12-30T16:26:58.000Z</updated>
+      <summary>MonetSU · 独立原生授权 API · 免费开源 Android 开发调试与授权管理器，无需安装 Shizuku，兼容 Shizuku API 与部分 Dhizuku API，支持无线调试、电脑 ADB、Root、授权服务自动启动与离线重启、应用授权、应用冻结、ADB 插件、超级外置工具、自动化、Wi-Fi 热点共享及终端工具，采用实时iOS27.4液态玻璃（Liquid Glass）UX 设计</summary>
     </entry>
     <entry>
       <title>newo-ether/Agora</title>
       <link href="https://github.com/newo-ether/Agora"/>
       <id>https://github.com/newo-ether/Agora</id>
-      <updated>2026-12-30T08:53:32.000Z</updated>
+      <updated>2026-12-31T05:52:49.000Z</updated>
       <summary>Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control.</summary>
     </entry>
     <entry>
@@ -143,14 +164,14 @@
       <title>chongyangzhang92-hub/codex-go</title>
       <link href="https://github.com/chongyangzhang92-hub/codex-go"/>
       <id>https://github.com/chongyangzhang92-hub/codex-go</id>
-      <updated>2026-12-30T08:37:37.000Z</updated>
+      <updated>2026-12-31T07:25:48.000Z</updated>
       <summary>Run Codex CLI on Android. Get Skydive-style live screen sharing and voice control with any supported model. No ChatGPT sign-in required. Let an AI agent use apps on virtual screens while you keep using your phone. Watch the 20-second Taobao demo with captions in 9 languages.</summary>
     </entry>
     <entry>
       <title>saroo98/klipino</title>
       <link href="https://github.com/saroo98/klipino"/>
       <id>https://github.com/saroo98/klipino</id>
-      <updated>2026-12-30T08:43:15.000Z</updated>
+      <updated>2026-12-30T12:06:39.000Z</updated>
       <summary>The most powerful offline clipboard manager for Android, customisable down to the smallest detail. Save text and pictures, instantly search your history and paste with any keyboard. 100% free forever. No ads, no telemetry, no internet permission.</summary>
     </entry>
     <entry>
@@ -164,7 +185,7 @@
       <title>barry-ran/QuickDesk</title>
       <link href="https://github.com/barry-ran/QuickDesk"/>
       <id>https://github.com/barry-ran/QuickDesk</id>
-      <updated>2026-12-22T02:12:51.000Z</updated>
+      <updated>2026-12-31T07:24:40.000Z</updated>
       <summary>QuickDesk is the first AI-native remote desktop — an open-source, free application with a built-in MCP (Model Context Protocol) Server that lets any AI agent see and control remote computers.</summary>
     </entry>
     <entry>
@@ -194,26 +215,5 @@
       <id>https://github.com/BEKO2210/ordo</id>
       <updated>2026-12-18T14:10:25.000Z</updated>
       <summary>MaterialFiles fork with music and video players, an encrypted vault, storage analysis, a 30-day trash and on-device AI file commands; Shizuku or root for protected folders</summary>
-    </entry>
-    <entry>
-      <title>IndiTheo/VirtuMic</title>
-      <link href="https://github.com/IndiTheo/VirtuMic"/>
-      <id>https://github.com/IndiTheo/VirtuMic</id>
-      <updated>2026-12-19T04:16:20.000Z</updated>
-      <summary>Virtual microphone for Android that allows to spoof microphone audio input.</summary>
-    </entry>
-    <entry>
-      <title>mohnish-ydv/mohnish-island</title>
-      <link href="https://github.com/mohnish-ydv/mohnish-island"/>
-      <id>https://github.com/mohnish-ydv/mohnish-island</id>
-      <updated>2026-12-19T07:05:04.000Z</updated>
-      <summary>Dynamic Island-style live-activity pill for music, charging, calls, navigation and notifications; optional Shizuku hides system banners and enables silent-mode, brightness and call-hold controls</summary>
-    </entry>
-    <entry>
-      <title>UFOAlastor/RGDDS-ScreenSwap</title>
-      <link href="https://github.com/UFOAlastor/RGDDS-ScreenSwap"/>
-      <id>https://github.com/UFOAlastor/RGDDS-ScreenSwap</id>
-      <updated>2026-12-12T07:55:52.000Z</updated>
-      <summary>One-tap dual-screen app swapper for Anbernic RG DDS (powered by Shizuku, no root required). / 安博尼克 RG DDS 双屏应用一键互换工具（基于 Shizuku，免 Root）。</summary>
     </entry>
 </feed>
