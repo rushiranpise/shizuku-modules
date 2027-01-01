@@ -3,9 +3,44 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2026-12-31T09:55:26.958Z</updated>
+  <updated>2027-01-01T10:22:36.872Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>zeeekh35k/call-recorder</title>
+      <link href="https://github.com/zeeekh35k/call-recorder"/>
+      <id>https://github.com/zeeekh35k/call-recorder</id>
+      <updated>2026-12-31T10:59:25.000Z</updated>
+      <summary>通话录音 — Record Android calls through Shizuku — no root needed</summary>
+    </entry>
+    <entry>
+      <title>Y8765/ShizuShot</title>
+      <link href="https://github.com/Y8765/ShizuShot"/>
+      <id>https://github.com/Y8765/ShizuShot</id>
+      <updated>2027-01-01T09:36:52.000Z</updated>
+      <summary>Bypass FLAG_SECURE on Android to take screenshots and record your screen in apps that block capture, such as WhatsApp, Telegram, and Incognito browsers, powered by Shizuku with no root required.</summary>
+    </entry>
+    <entry>
+      <title>adrielGGmotion/android-toolbox</title>
+      <link href="https://github.com/adrielGGmotion/android-toolbox"/>
+      <id>https://github.com/adrielGGmotion/android-toolbox</id>
+      <updated>2027-01-01T05:08:02.000Z</updated>
+      <summary>134 small tools for Android in one app. Uses Shizuku, needs no root and no internet.</summary>
+    </entry>
+    <entry>
+      <title>AhmetCanArslan/FYIWSS</title>
+      <link href="https://github.com/AhmetCanArslan/FYIWSS"/>
+      <id>https://github.com/AhmetCanArslan/FYIWSS</id>
+      <updated>2026-12-31T18:56:00.000Z</updated>
+      <summary>Take screenshot of FLAG_SECURE'd screens on Android with the help of Shizuku</summary>
+    </entry>
+    <entry>
+      <title>yunyu614/lc-store</title>
+      <link href="https://github.com/yunyu614/lc-store"/>
+      <id>https://github.com/yunyu614/lc-store</id>
+      <updated>2026-12-31T21:25:38.000Z</updated>
+      <summary>聚合 32 个应用源的全新 Android 应用商店：多源搜软件、历史旧版回退、开源应用与 LSPosed 工坊、自动更新检测、换机清单导入导出</summary>
+    </entry>
     <entry>
       <title>lilixu3/danmu-api-android</title>
       <link href="https://github.com/lilixu3/danmu-api-android"/>
@@ -31,7 +66,7 @@
       <title>NarYuki/Droidmony</title>
       <link href="https://github.com/NarYuki/Droidmony"/>
       <id>https://github.com/NarYuki/Droidmony</id>
-      <updated>2026-12-31T09:35:35.000Z</updated>
+      <updated>2027-01-01T07:07:27.000Z</updated>
       <summary>HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root</summary>
     </entry>
     <entry>
@@ -45,7 +80,7 @@
       <title>arjunwalker435/crystaldiskinfo-9-shizuku</title>
       <link href="https://github.com/arjunwalker435/crystaldiskinfo-9-shizuku"/>
       <id>https://github.com/arjunwalker435/crystaldiskinfo-9-shizuku</id>
-      <updated>2026-12-31T00:23:25.000Z</updated>
+      <updated>2027-01-01T00:27:59.000Z</updated>
       <summary>Crystaldiskinfo 9 Shizuku reads S.M.A.R.T. drive data and reports disk health on Windows using Shizuku elevated permissions.</summary>
     </entry>
     <entry>
@@ -80,7 +115,7 @@
       <title>sunraku-dev7/handset-store</title>
       <link href="https://github.com/sunraku-dev7/handset-store"/>
       <id>https://github.com/sunraku-dev7/handset-store</id>
-      <updated>2026-12-30T06:34:36.000Z</updated>
+      <updated>2027-01-01T07:13:46.000Z</updated>
       <summary>Open-source Android app store, subscription savings scanner, Shizuku debloater, and community hub built with Kotlin and Jetpack Compose (GPL-3.0)</summary>
     </entry>
     <entry>
@@ -101,7 +136,7 @@
       <title>ken-0819/GVoice-Air</title>
       <link href="https://github.com/ken-0819/GVoice-Air"/>
       <id>https://github.com/ken-0819/GVoice-Air</id>
-      <updated>2026-12-30T11:20:26.000Z</updated>
+      <updated>2026-12-31T13:41:02.000Z</updated>
       <summary>GVoice Air｜全品牌 Android（Android 8–17）免 Root / Root 多 AI 语音快捷唤起、官方助手拦截与无障碍保活工具</summary>
     </entry>
     <entry>
@@ -115,7 +150,7 @@
       <title>wyrtensi/wystore</title>
       <link href="https://github.com/wyrtensi/wystore"/>
       <id>https://github.com/wyrtensi/wystore</id>
-      <updated>2026-12-30T13:10:45.000Z</updated>
+      <updated>2026-12-31T13:29:12.000Z</updated>
       <summary>Российские приложения — и даже больше. Открытый магазин для Android и Android TV: RuStore, недоступные в РФ зарубежные приложения (Wy Store Library), GitHub и F-Droid — без входа и рекламы.</summary>
     </entry>
     <entry>
@@ -129,14 +164,14 @@
       <title>monetcarlos2026/MonetSU</title>
       <link href="https://github.com/monetcarlos2026/MonetSU"/>
       <id>https://github.com/monetcarlos2026/MonetSU</id>
-      <updated>2026-12-30T16:26:58.000Z</updated>
-      <summary>MonetSU · 独立原生授权 API · 免费开源 Android 开发调试与授权管理器，无需安装 Shizuku，兼容 Shizuku API 与部分 Dhizuku API，支持无线调试、电脑 ADB、Root、授权服务自动启动与离线重启、应用授权、应用冻结、ADB 插件、超级外置工具、自动化、Wi-Fi 热点共享及终端工具，采用实时iOS27.4液态玻璃（Liquid Glass）UX 设计</summary>
+      <updated>2026-12-31T10:16:25.000Z</updated>
+      <summary>MonetSU · 独立原生授权 API · 免费开源 Android 开发调试与授权管理器，无需安装 Shizuku，兼容 Root 模式运行、Shizuku API 与部分 Dhizuku API，支持无线调试、电脑 ADB、Root、授权服务自动启动与离线重启、应用授权、应用冻结、ADB 插件、超级外置工具、自动化、Wi-Fi 热点共享及终端工具，采用实时 iOS 27.4 液态玻璃（Liquid Glass）UX 设计，比 Shizuku 及其他衍生品更漂亮更稳定</summary>
     </entry>
     <entry>
       <title>newo-ether/Agora</title>
       <link href="https://github.com/newo-ether/Agora"/>
       <id>https://github.com/newo-ether/Agora</id>
-      <updated>2026-12-31T05:52:49.000Z</updated>
+      <updated>2026-12-31T19:31:12.000Z</updated>
       <summary>Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control.</summary>
     </entry>
     <entry>
@@ -164,7 +199,7 @@
       <title>chongyangzhang92-hub/codex-go</title>
       <link href="https://github.com/chongyangzhang92-hub/codex-go"/>
       <id>https://github.com/chongyangzhang92-hub/codex-go</id>
-      <updated>2026-12-31T07:25:48.000Z</updated>
+      <updated>2026-12-31T17:44:47.000Z</updated>
       <summary>Run Codex CLI on Android. Get Skydive-style live screen sharing and voice control with any supported model. No ChatGPT sign-in required. Let an AI agent use apps on virtual screens while you keep using your phone. Watch the 20-second Taobao demo with captions in 9 languages.</summary>
     </entry>
     <entry>
@@ -180,40 +215,5 @@
       <id>https://github.com/musaddiqbaluch/QuickSlate</id>
       <updated>2026-12-19T12:16:43.000Z</updated>
       <summary>QuickSlate is a lightweight Android Quick Settings tile utility toolkit providing fast, offline system tools, shortcuts, and utilities directly from the notification shade. Built for speed and minimalism, it enables instant system-level actions without opening apps, background services, or internet </summary>
-    </entry>
-    <entry>
-      <title>barry-ran/QuickDesk</title>
-      <link href="https://github.com/barry-ran/QuickDesk"/>
-      <id>https://github.com/barry-ran/QuickDesk</id>
-      <updated>2026-12-31T07:24:40.000Z</updated>
-      <summary>QuickDesk is the first AI-native remote desktop — an open-source, free application with a built-in MCP (Model Context Protocol) Server that lets any AI agent see and control remote computers.</summary>
-    </entry>
-    <entry>
-      <title>ken-0819/SIM-Air</title>
-      <link href="https://github.com/ken-0819/SIM-Air"/>
-      <id>https://github.com/ken-0819/SIM-Air</id>
-      <updated>2026-12-19T06:38:46.000Z</updated>
-      <summary>SIM Air（原 NRFR Pro）｜Android 双卡 SIM 国家码与运营商信息管理工具。支持 Shizuku 免 Root 或原生 Root，可按卡槽设置、还原配置并在重启后自动恢复。</summary>
-    </entry>
-    <entry>
-      <title>OmerKurdi79/MiniApp-Runner-Release</title>
-      <link href="https://github.com/OmerKurdi79/MiniApp-Runner-Release"/>
-      <id>https://github.com/OmerKurdi79/MiniApp-Runner-Release</id>
-      <updated>2026-12-30T08:56:02.000Z</updated>
-      <summary>Offline-first Android MiniApp host engine (~100 KB HTML/JS apps with ExoPlayer, FFmpeg, headless plugins, Overlays, MediaStore, Widgets, Termux, Shizuku &amp; per-app permissions)</summary>
-    </entry>
-    <entry>
-      <title>joroizin/myna-call-recorder</title>
-      <link href="https://github.com/joroizin/myna-call-recorder"/>
-      <id>https://github.com/joroizin/myna-call-recorder</id>
-      <updated>2026-12-16T17:06:23.000Z</updated>
-      <summary>Call recorder that works without root through an accessibility service. With Shizuku it can instead record both sides from the call audio itself. No internet permission.</summary>
-    </entry>
-    <entry>
-      <title>BEKO2210/ordo</title>
-      <link href="https://github.com/BEKO2210/ordo"/>
-      <id>https://github.com/BEKO2210/ordo</id>
-      <updated>2026-12-18T14:10:25.000Z</updated>
-      <summary>MaterialFiles fork with music and video players, an encrypted vault, storage analysis, a 30-day trash and on-device AI file commands; Shizuku or root for protected folders</summary>
     </entry>
 </feed>
