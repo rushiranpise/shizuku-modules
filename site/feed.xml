@@ -3,9 +3,37 @@
   <title>Shizuku Apps Directory — New Apps</title>
   <link href="https://rushiranpise.github.io/shizuku-modules/"/>
   <link href="https://rushiranpise.github.io/shizuku-modules/feed.xml" rel="self"/>
-  <updated>2027-01-01T10:22:36.872Z</updated>
+  <updated>2027-01-02T09:41:53.082Z</updated>
   <id>https://rushiranpise.github.io/shizuku-modules/</id>
   <subtitle>Newly discovered Android apps that use Shizuku</subtitle>
+    <entry>
+      <title>lhjyxy/GitApps</title>
+      <link href="https://github.com/lhjyxy/GitApps"/>
+      <id>https://github.com/lhjyxy/GitApps</id>
+      <updated>2027-01-02T00:53:04.000Z</updated>
+      <summary>GitApps — 面向全球用户的 Android 开源应用商店：多语言界面、全界面自动翻译、用母语搜外语应用、下载安装更新一条龙；在中国大陆也无需魔法直连 GitHub，体验同样出色。| A global Android app store for GitHub open-source apps: multilingual UI, auto-translation, native-language search, install &amp; updates — and it works great in mainland China without a VPN.</summary>
+    </entry>
+    <entry>
+      <title>Nessuno6/open-carplay-sender</title>
+      <link href="https://github.com/Nessuno6/open-carplay-sender"/>
+      <id>https://github.com/Nessuno6/open-carplay-sender</id>
+      <updated>2027-01-02T09:37:13.000Z</updated>
+      <summary>Open-source Android-to-CarPlay sender with Samsung One UI car launcher, live embedded map, swappable split screen, full car audio, and beta auto-updates</summary>
+    </entry>
+    <entry>
+      <title>xiongxiaobai16/HamerDesk</title>
+      <link href="https://github.com/xiongxiaobai16/HamerDesk"/>
+      <id>https://github.com/xiongxiaobai16/HamerDesk</id>
+      <updated>2027-01-01T17:30:24.000Z</updated>
+      <summary>No root required. Turn any Android phone or tablet into a computer with one tap — plug the device into a monitor and it becomes a small Android desktop.</summary>
+    </entry>
+    <entry>
+      <title>mk-forge/private-forge</title>
+      <link href="https://github.com/mk-forge/private-forge"/>
+      <id>https://github.com/mk-forge/private-forge</id>
+      <updated>2026-12-29T18:36:21.000Z</updated>
+      <summary>Rootless Android app that flips Private DNS based on the connected Wi-Fi with minimal battery usage.</summary>
+    </entry>
     <entry>
       <title>zeeekh35k/call-recorder</title>
       <link href="https://github.com/zeeekh35k/call-recorder"/>
@@ -14,18 +42,18 @@
       <summary>通话录音 — Record Android calls through Shizuku — no root needed</summary>
     </entry>
     <entry>
-      <title>Y8765/ShizuShot</title>
-      <link href="https://github.com/Y8765/ShizuShot"/>
-      <id>https://github.com/Y8765/ShizuShot</id>
-      <updated>2027-01-01T09:36:52.000Z</updated>
-      <summary>Bypass FLAG_SECURE on Android to take screenshots and record your screen in apps that block capture, such as WhatsApp, Telegram, and Incognito browsers, powered by Shizuku with no root required.</summary>
-    </entry>
-    <entry>
       <title>adrielGGmotion/android-toolbox</title>
       <link href="https://github.com/adrielGGmotion/android-toolbox"/>
       <id>https://github.com/adrielGGmotion/android-toolbox</id>
-      <updated>2027-01-01T05:08:02.000Z</updated>
+      <updated>2027-01-02T03:40:34.000Z</updated>
       <summary>134 small tools for Android in one app. Uses Shizuku, needs no root and no internet.</summary>
+    </entry>
+    <entry>
+      <title>Y8765/ShizuShot</title>
+      <link href="https://github.com/Y8765/ShizuShot"/>
+      <id>https://github.com/Y8765/ShizuShot</id>
+      <updated>2027-01-01T12:12:49.000Z</updated>
+      <summary>Bypass FLAG_SECURE on Android to take screenshots and record your screen in apps that block capture, such as WhatsApp, Telegram, and Incognito browsers, powered by Shizuku with no root required.</summary>
     </entry>
     <entry>
       <title>AhmetCanArslan/FYIWSS</title>
@@ -38,42 +66,42 @@
       <title>yunyu614/lc-store</title>
       <link href="https://github.com/yunyu614/lc-store"/>
       <id>https://github.com/yunyu614/lc-store</id>
-      <updated>2026-12-31T21:25:38.000Z</updated>
-      <summary>聚合 32 个应用源的全新 Android 应用商店：多源搜软件、历史旧版回退、开源应用与 LSPosed 工坊、自动更新检测、换机清单导入导出</summary>
+      <updated>2027-01-01T14:09:31.000Z</updated>
+      <summary>聚合 32 个内置应用源的全新 Android 应用商店：多源搜软件、历史旧版回退、开源应用与 LSPosed 工坊、更新检测与提醒、换机清单导入导出</summary>
     </entry>
     <entry>
       <title>lilixu3/danmu-api-android</title>
       <link href="https://github.com/lilixu3/danmu-api-android"/>
       <id>https://github.com/lilixu3/danmu-api-android</id>
-      <updated>2026-12-31T06:49:18.000Z</updated>
+      <updated>2027-01-02T07:13:26.000Z</updated>
       <summary>基于 huangxd-/danmu_api 的安卓 App：内置 Node.js，本机一键启用弹幕 API 服务</summary>
     </entry>
     <entry>
       <title>bjendaik/DexAdvanced</title>
       <link href="https://github.com/bjendaik/DexAdvanced"/>
       <id>https://github.com/bjendaik/DexAdvanced</id>
-      <updated>2026-12-30T14:36:06.000Z</updated>
+      <updated>2027-01-02T06:42:57.000Z</updated>
       <summary>Modular, non-root toolkit for Samsung DeX (Android 12+, Shizuku). Display Control, Multi Monitor, Phone Mirroring, DeX Web, Battery Protection, S Pen Air Mouse, Camera Viewer, DeX Live Wallpaper, Cursor Effects and Workspace Manager. Independent Stable/DEV module OTA.</summary>
     </entry>
     <entry>
       <title>kizaki-R/Dejima</title>
       <link href="https://github.com/kizaki-R/Dejima"/>
       <id>https://github.com/kizaki-R/Dejima</id>
-      <updated>2026-12-30T16:28:30.000Z</updated>
+      <updated>2027-01-02T03:41:41.000Z</updated>
       <summary>讓陸版安卓手機在海外正常當主力機：改善 FCM 推播延遲，啟用 Google 助理、Gemini 與畫圈搜尋。Fixes push notifications, Google Assistant and Circle to Search on China-ROM Android phones (HyperOS, MagicOS, ColorOS). Works with Shizuku, root or LSPosed.</summary>
     </entry>
     <entry>
       <title>NarYuki/Droidmony</title>
       <link href="https://github.com/NarYuki/Droidmony"/>
       <id>https://github.com/NarYuki/Droidmony</id>
-      <updated>2027-01-01T07:07:27.000Z</updated>
+      <updated>2027-01-02T09:30:40.000Z</updated>
       <summary>HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root</summary>
     </entry>
     <entry>
       <title>HuzaifaKhalid1311/DropSauce</title>
       <link href="https://github.com/HuzaifaKhalid1311/DropSauce"/>
       <id>https://github.com/HuzaifaKhalid1311/DropSauce</id>
-      <updated>2026-12-30T19:43:09.000Z</updated>
+      <updated>2027-01-01T15:25:51.000Z</updated>
       <summary>A comic and novel reading app designed with Material Expressive that works with a wide range of extensions</summary>
     </entry>
     <entry>
@@ -115,14 +143,14 @@
       <title>sunraku-dev7/handset-store</title>
       <link href="https://github.com/sunraku-dev7/handset-store"/>
       <id>https://github.com/sunraku-dev7/handset-store</id>
-      <updated>2027-01-01T07:13:46.000Z</updated>
+      <updated>2027-01-02T09:05:22.000Z</updated>
       <summary>Open-source Android app store, subscription savings scanner, Shizuku debloater, and community hub built with Kotlin and Jetpack Compose (GPL-3.0)</summary>
     </entry>
     <entry>
       <title>fcaronte/CarWeb</title>
       <link href="https://github.com/fcaronte/CarWeb"/>
       <id>https://github.com/fcaronte/CarWeb</id>
-      <updated>2026-12-26T13:14:06.000Z</updated>
+      <updated>2027-01-02T09:26:33.000Z</updated>
       <summary>Modern Android Auto browser, built by blending an old functional hack with a new UI. Developed entirely through endless arguments with Gemini. Download at https://github.com/fcaronte/CarWeb/releases</summary>
     </entry>
     <entry>
@@ -150,7 +178,7 @@
       <title>wyrtensi/wystore</title>
       <link href="https://github.com/wyrtensi/wystore"/>
       <id>https://github.com/wyrtensi/wystore</id>
-      <updated>2026-12-31T13:29:12.000Z</updated>
+      <updated>2027-01-01T13:57:31.000Z</updated>
       <summary>Российские приложения — и даже больше. Открытый магазин для Android и Android TV: RuStore, недоступные в РФ зарубежные приложения (Wy Store Library), GitHub и F-Droid — без входа и рекламы.</summary>
     </entry>
     <entry>
@@ -171,7 +199,7 @@
       <title>newo-ether/Agora</title>
       <link href="https://github.com/newo-ether/Agora"/>
       <id>https://github.com/newo-ether/Agora</id>
-      <updated>2026-12-31T19:31:12.000Z</updated>
+      <updated>2027-01-02T07:32:08.000Z</updated>
       <summary>Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control.</summary>
     </entry>
     <entry>
@@ -185,35 +213,7 @@
       <title>Linoleic/VirtualStage</title>
       <link href="https://github.com/Linoleic/VirtualStage"/>
       <id>https://github.com/Linoleic/VirtualStage</id>
-      <updated>2026-12-26T16:27:39.000Z</updated>
+      <updated>2027-01-02T08:56:25.000Z</updated>
       <summary>An Android background virtual-display keep-alive tool powered by Root + LSPosed or Shizuku(lite version).</summary>
-    </entry>
-    <entry>
-      <title>yessGlory17/android-vision</title>
-      <link href="https://github.com/yessGlory17/android-vision"/>
-      <id>https://github.com/yessGlory17/android-vision</id>
-      <updated>2026-12-19T19:42:19.000Z</updated>
-      <summary>Real Android apps as floating 3D windows in your room. Just a phone and a cardboard VR headset.</summary>
-    </entry>
-    <entry>
-      <title>chongyangzhang92-hub/codex-go</title>
-      <link href="https://github.com/chongyangzhang92-hub/codex-go"/>
-      <id>https://github.com/chongyangzhang92-hub/codex-go</id>
-      <updated>2026-12-31T17:44:47.000Z</updated>
-      <summary>Run Codex CLI on Android. Get Skydive-style live screen sharing and voice control with any supported model. No ChatGPT sign-in required. Let an AI agent use apps on virtual screens while you keep using your phone. Watch the 20-second Taobao demo with captions in 9 languages.</summary>
-    </entry>
-    <entry>
-      <title>saroo98/klipino</title>
-      <link href="https://github.com/saroo98/klipino"/>
-      <id>https://github.com/saroo98/klipino</id>
-      <updated>2026-12-30T12:06:39.000Z</updated>
-      <summary>The most powerful offline clipboard manager for Android, customisable down to the smallest detail. Save text and pictures, instantly search your history and paste with any keyboard. 100% free forever. No ads, no telemetry, no internet permission.</summary>
-    </entry>
-    <entry>
-      <title>musaddiqbaluch/QuickSlate</title>
-      <link href="https://github.com/musaddiqbaluch/QuickSlate"/>
-      <id>https://github.com/musaddiqbaluch/QuickSlate</id>
-      <updated>2026-12-19T12:16:43.000Z</updated>
-      <summary>QuickSlate is a lightweight Android Quick Settings tile utility toolkit providing fast, offline system tools, shortcuts, and utilities directly from the notification shade. Built for speed and minimalism, it enables instant system-level actions without opening apps, background services, or internet </summary>
     </entry>
 </feed>
